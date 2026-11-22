@@ -3719,76 +3719,88 @@
       }
     },
     {
-      "id": "observed:01_sat_truth_ja",
+      "id": "observed:01_sat_truth_ja_bc6117393ce45ec1",
       "type": "observed_document",
-      "key": "01_sat_truth_ja",
+      "key": "01_sat_truth_ja_bc6117393ce45ec1",
       "path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md",
       "title": {
         "ja": "分析と生成のあいだ――存在境界と体系の展開",
         "en": "分析と生成のあいだ――存在境界と体系の展開"
       },
       "state": "observed_unregistered",
-      "identity_source": "path_fallback"
+      "identity_source": "path_fallback_sha256"
     },
     {
-      "id": "observed:01_sat_truth_transcendent_source",
+      "id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "type": "observed_document",
-      "key": "01_sat_truth_transcendent_source",
-      "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
-      "title": {
-        "ja": "応用形而上学体系",
-        "en": "応用形而上学体系"
-      },
-      "state": "observed_unregistered",
-      "identity_source": "path_fallback"
-    },
-    {
-      "id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
-      "type": "observed_document",
-      "key": "01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "key": "01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
       "title": {
         "ja": "AMP Introduction / AMP入門",
         "en": "AMP Introduction / AMP入門"
       },
       "state": "observed_unregistered",
-      "identity_source": "path_fallback"
+      "identity_source": "path_fallback_sha256"
     },
     {
-      "id": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "id": "observed:01_sat_truth_transcendent_source_cbe8f77dbdceb896",
       "type": "observed_document",
-      "key": "01_sat_truth_transcendent_source_formation_history_ja",
+      "key": "01_sat_truth_transcendent_source_cbe8f77dbdceb896",
+      "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
+      "title": {
+        "ja": "応用形而上学体系",
+        "en": "応用形而上学体系"
+      },
+      "state": "observed_unregistered",
+      "identity_source": "path_fallback_sha256"
+    },
+    {
+      "id": "observed:01_sat_truth_transcendent_source_ebd94140d809fb1b",
+      "type": "observed_document",
+      "key": "01_sat_truth_transcendent_source_ebd94140d809fb1b",
+      "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
+      "title": {
+        "ja": "応用形而上学体系　解説書",
+        "en": "応用形而上学体系　解説書"
+      },
+      "state": "observed_unregistered",
+      "identity_source": "path_fallback_sha256"
+    },
+    {
+      "id": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
+      "type": "observed_document",
+      "key": "01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
       "title": {
         "ja": "生成形而上学の形成史",
         "en": "生成形而上学の形成史"
       },
       "state": "observed_unregistered",
-      "identity_source": "path_fallback"
+      "identity_source": "path_fallback_sha256"
     },
     {
-      "id": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "id": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "type": "observed_document",
-      "key": "01_sat_truth_transcendental_analysis_formation_history_ja",
+      "key": "01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
       "title": {
         "ja": "監査と計算哲学の形成史",
         "en": "監査と計算哲学の形成史"
       },
       "state": "observed_unregistered",
-      "identity_source": "path_fallback"
+      "identity_source": "path_fallback_sha256"
     },
     {
-      "id": "observed:01_sat_truth_transcendental_analysis_ja",
+      "id": "observed:01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
       "type": "observed_document",
-      "key": "01_sat_truth_transcendental_analysis_ja",
+      "key": "01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
       "path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md",
       "title": {
         "ja": "命題体系のα・β監査――計算と読み方",
         "en": "命題体系のα・β監査――計算と読み方"
       },
       "state": "observed_unregistered",
-      "identity_source": "path_fallback"
+      "identity_source": "path_fallback_sha256"
     },
     {
       "id": "term:ai_usefulness_as_boundary_function",
@@ -7861,7 +7873,7 @@
     {
       "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "markdown",
@@ -7897,7 +7909,7 @@
     {
       "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "related_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "manifest",
@@ -8279,7 +8291,7 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_ja",
+      "to": "observed:01_sat_truth_ja_bc6117393ce45ec1",
       "provenance": [
         {
           "source_type": "markdown",
@@ -8296,24 +8308,7 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/README.md",
-          "locator": "L160"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/README.md",
-          "locator": "L77"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_readme",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "markdown",
@@ -8330,7 +8325,41 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "to": "observed:01_sat_truth_transcendent_source_cbe8f77dbdceb896",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L160"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L77"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "observed:01_sat_truth_transcendent_source_ebd94140d809fb1b",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L160"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L77"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "provenance": [
         {
           "source_type": "markdown",
@@ -8347,7 +8376,7 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "to": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "provenance": [
         {
           "source_type": "markdown",
@@ -8364,7 +8393,7 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendental_analysis_ja",
+      "to": "observed:01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
       "provenance": [
         {
           "source_type": "markdown",
@@ -32286,7 +32315,7 @@
     {
       "from": "doc:scientific_ontology_concept_network",
       "relation": "concept_network_reference",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "concept_network",
@@ -33167,7 +33196,7 @@
     {
       "from": "doc:scientific_ontology_concept_network",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "markdown",
@@ -34055,7 +34084,7 @@
     {
       "from": "doc:scientific_ontology_concept_network_en",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "markdown",
@@ -36384,7 +36413,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_ja",
+      "from": "observed:01_sat_truth_ja_bc6117393ce45ec1",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -36396,24 +36425,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source",
-      "relation": "placed_in",
-      "to": "layer:sat_truth",
-      "provenance": [
-        {
-          "source_type": "filesystem",
-          "source_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
-          "locator": "layer placement"
-        },
-        {
-          "source_type": "filesystem",
-          "source_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
-          "locator": "layer placement"
-        }
-      ]
-    },
-    {
-      "from": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "from": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -36425,7 +36437,31 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_cbe8f77dbdceb896",
+      "relation": "placed_in",
+      "to": "layer:sat_truth",
+      "provenance": [
+        {
+          "source_type": "filesystem",
+          "source_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
+      "from": "observed:01_sat_truth_transcendent_source_ebd94140d809fb1b",
+      "relation": "placed_in",
+      "to": "layer:sat_truth",
+      "provenance": [
+        {
+          "source_type": "filesystem",
+          "source_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
       "to": "doc:01_sat_truth_boundary_realism_principle",
       "provenance": [
@@ -36447,7 +36483,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
       "to": "doc:01_sat_truth_four_axioms_of_existence",
       "provenance": [
@@ -36469,7 +36505,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
       "to": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
       "provenance": [
@@ -36486,7 +36522,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
       "to": "doc:05_research_notes_metaphysical_approach_formation_supply_line_ja",
       "provenance": [
@@ -36518,7 +36554,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
       "to": "doc:glossary",
       "provenance": [
@@ -36530,9 +36566,9 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_ja",
+      "to": "observed:01_sat_truth_ja_bc6117393ce45ec1",
       "provenance": [
         {
           "source_type": "markdown",
@@ -36552,46 +36588,9 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L106"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L144"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L154"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L211"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L54"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L60"
-        }
-      ]
-    },
-    {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "markdown",
@@ -36611,9 +36610,58 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "to": "observed:01_sat_truth_transcendent_source_cbe8f77dbdceb896",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L106"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L144"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L211"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L54"
+        }
+      ]
+    },
+    {
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
+      "relation": "links_to",
+      "to": "observed:01_sat_truth_transcendent_source_ebd94140d809fb1b",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L154"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L211"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "locator": "L60"
+        }
+      ]
+    },
+    {
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
+      "relation": "links_to",
+      "to": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "provenance": [
         {
           "source_type": "markdown",
@@ -36628,7 +36676,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -36640,7 +36688,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:04_applications_so_reflexive_philosophical_research_00_research_context_and_roadmap_ja",
       "provenance": [
@@ -36652,7 +36700,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:04_applications_so_reflexive_philosophical_research_volumes_volume_01_deregistry_to_judgment_transparency_01_chronicle_ja",
       "provenance": [
@@ -36664,7 +36712,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:05_research_notes_generative_metaphysics_audit_theory_ja",
       "provenance": [
@@ -36676,7 +36724,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:05_research_notes_metaphysical_approach_alpha_audit_structure_ja",
       "provenance": [
@@ -36688,7 +36736,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:05_research_notes_metaphysical_approach_beta_audit_implementation_history_ja",
       "provenance": [
@@ -36700,7 +36748,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:05_research_notes_metaphysical_approach_intelligence_development_audit_ja",
       "provenance": [
@@ -36712,7 +36760,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:correctness_individuality_absence_and_cut",
       "provenance": [
@@ -36729,7 +36777,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:negentropy_economy_and_meaning_generation",
       "provenance": [
@@ -36741,7 +36789,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:negentropy_economy_principles",
       "provenance": [
@@ -36753,7 +36801,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
       "to": "doc:semantic_network_topology_commensuration_bandwidth",
       "provenance": [
@@ -36765,9 +36813,9 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendental_analysis_ja",
+      "to": "observed:01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
       "provenance": [
         {
           "source_type": "markdown",
@@ -36777,7 +36825,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -36789,7 +36837,7 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendental_analysis_ja",
+      "from": "observed:01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -37997,27 +38045,31 @@
     "unresolved_concept_references": [],
     "observed_unregistered_documents": [
       {
-        "node_id": "observed:01_sat_truth_ja",
+        "node_id": "observed:01_sat_truth_ja_bc6117393ce45ec1",
         "path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
       },
       {
-        "node_id": "observed:01_sat_truth_transcendent_source",
-        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
-      },
-      {
-        "node_id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction",
+        "node_id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
         "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
       },
       {
-        "node_id": "observed:01_sat_truth_transcendent_source_formation_history_ja",
+        "node_id": "observed:01_sat_truth_transcendent_source_cbe8f77dbdceb896",
+        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
+      },
+      {
+        "node_id": "observed:01_sat_truth_transcendent_source_ebd94140d809fb1b",
+        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md"
+      },
+      {
+        "node_id": "observed:01_sat_truth_transcendent_source_formation_history_ja_0aec7eee97a07b56",
         "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md"
       },
       {
-        "node_id": "observed:01_sat_truth_transcendental_analysis_formation_history_ja",
+        "node_id": "observed:01_sat_truth_transcendental_analysis_formation_history_ja_c49a4c10323edd05",
         "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md"
       },
       {
-        "node_id": "observed:01_sat_truth_transcendental_analysis_ja",
+        "node_id": "observed:01_sat_truth_transcendental_analysis_ja_75bdf5be3d6f832f",
         "path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
       }
     ],

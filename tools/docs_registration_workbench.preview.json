@@ -5,7 +5,7 @@
       "manifest_path": "tools/docs_manifest.yml",
       "manifest_sha256": "eef6e7d136adc3dbf1fbf3855e325bac18dc286d6ba30578dc23668c8a36fa0e",
       "graph_path": "tools/docs_graph.json",
-      "graph_sha256": "2f6dc9a00f1d65a9620fc279b49b68f4f0eed3ca4708515770132c09f59c8a32",
+      "graph_sha256": "27c6d071769fd88428fa74f7b617ee54de0a4daec783caaa412801deb8d878dc",
       "revision_proposals_path": "tools/docs_revision_proposals.yml",
       "revision_proposals_sha256": "e3854091b43f8f84de454861a30c69a6a10185d87652f6a905c5f3d166e3d564",
       "preview_contract": "manifest-backed Developer read model; browser writes no canonical YAML"

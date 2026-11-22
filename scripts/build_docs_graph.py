@@ -213,17 +213,32 @@ def observed_markdown_paths(root: Path, config: Mapping[str, Any], dedicated_pat
     return sorted(path for path in paths if path not in dedicated_paths and not is_excluded_graph_path(path))
 
 
+def observed_path_key(path_value: str) -> str:
+    """Stable, path-disambiguated audit key; never a manifest/public document ID.
+
+    The ASCII-only fallback slug collapses different Japanese filenames to the
+    same value. A digest of the full POSIX repository path disambiguates them;
+    make_observed_node additionally rejects a hypothetical digest collision.
+    """
+    digest = hashlib.sha256(path_value.encode("utf-8")).hexdigest()[:16]
+    return f"{fallback_doc_id(path_value)}_{digest}"
+
+
 def make_observed_node(builder: GraphBuilder, root: Path, path_value: str) -> str:
-    node_id = f"observed:{fallback_doc_id(path_value)}"
-    if node_id not in builder.nodes:
+    key = observed_path_key(path_value)
+    node_id = f"observed:{key}"
+    existing = builder.nodes.get(node_id)
+    if existing is not None and (existing.get("type") != "observed_document" or existing.get("path") != path_value):
+        raise ValueError(f"Observed document ID collision: {node_id}: {existing.get('path')!r} vs {path_value!r}")
+    if existing is None:
         builder.add_node(
             node_id,
             "observed_document",
-            key=fallback_doc_id(path_value),
+            key=key,
             path=path_value,
             title=markdown_title(root / path_value),
             state="observed_unregistered",
-            identity_source="path_fallback",
+            identity_source="path_fallback_sha256",
         )
         builder.add_diag("observed_unregistered_documents", {"node_id": node_id, "path": path_value})
     return node_id

@@ -24,6 +24,8 @@ except ModuleNotFoundError as exc:  # pragma: no cover - operational guidance
         "python -m pip install -r requirements-public-check.txt"
     ) from exc
 
+from build_public_graph import public_projection
+
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "tools" / "dn6_release_gate.yml"
 REPORT = ROOT / "tools" / "DN6_RELEASE_GATE_REPORT.ja.md"
@@ -95,10 +97,17 @@ def gate_data_checks(root: Path, cfg: dict[str, Any]) -> list[dict[str, Any]]:
         "detail": "none" if not found_graph_top else ", ".join(found_graph_top),
     })
 
+    # The public graph is a projection, not a full copy of the audit graph.
+    # Unregistered observations and their incident edges must remain internal.
+    expected_public_graph = public_projection(graph)
     checks.append({
         "label": "public-graph-semantic-parity",
-        "pass": public_graph.get("nodes") == graph.get("nodes") and public_graph.get("edges") == graph.get("edges"),
-        "detail": f"public={len(public_graph.get('nodes', []))}/{len(public_graph.get('edges', []))}, canonical={len(graph.get('nodes', []))}/{len(graph.get('edges', []))}",
+        "pass": public_graph == expected_public_graph,
+        "detail": (
+            f"public={len(public_graph.get('nodes', []))}/{len(public_graph.get('edges', []))}, "
+            f"expected_projection={len(expected_public_graph['nodes'])}/{len(expected_public_graph['edges'])}, "
+            f"internal={len(graph.get('nodes', []))}/{len(graph.get('edges', []))}"
+        ),
     })
 
     provisional_ids = {
@@ -282,6 +291,8 @@ def main() -> int:
             ],
         ),
         ("public-graph-fresh", [sys.executable, "scripts/build_public_graph.py", "--check"]),
+        ("observed-identity-regression", [sys.executable, "scripts/test_build_docs_graph_observed_ids.py"]),
+        ("dn6-projection-regression", [sys.executable, "scripts/test_check_dn6_public_graph_projection.py"]),
         ("public-catalog-fresh", [sys.executable, "scripts/build_public_catalog.py", "--check"]),
         ("search-browse-regression", [sys.executable, "scripts/query_docs.py", "test"]),
         ("graph-regression", [sys.executable, "scripts/query_docs.py", "graph-test"]),
