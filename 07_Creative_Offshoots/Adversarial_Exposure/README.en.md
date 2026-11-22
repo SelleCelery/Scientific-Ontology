@@ -30,7 +30,7 @@ The “natural-disaster designation” is limited by the essay to a private chan
 | Stopping Correctness on Autopilot | [Essay in Japanese](自動運転された正しさを止めるために.ja.md) | [Essay](Stopping_Correctness_on_Autopilot.en.md) |
 | Appendix A: Cross-collation and accumulated residuals | [Audit in Japanese](付録A_監査記録_自動運転された正しさを止めるために.ja.md) | [Audit record](Appendix_A_Audit_Record_Cross_Collation_and_Residual_Accumulation.en.md) |
 
-Return to the [current Japanese definition owner](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md) or its [English commensuration](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md). The full authoritative text is not copied into this directory. This guide has a [Japanese authoritative version](README.md) and an [English counterpart](README.en.md).
+Return to the [current Japanese definition owner](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) or its [English commensuration](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md). The full authoritative text is not copied into this directory. This guide has a [Japanese authoritative version](README.md) and an [English counterpart](README.en.md).
 
 Readers may move from the essay to the appendix, or from the appendix's residuals back to the core. Q1–Q14 remain in the text rather than being compressed into a single pass/fail judgment or aggregate score. Correctness versus Action Authorization, Action Closure versus Claim Closure, Actuate, Proxy / Successor Return, and Irrecoverable Residual remain distinctions or candidates raised by this encounter.
 

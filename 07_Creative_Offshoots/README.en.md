@@ -49,7 +49,7 @@ The audit appendix published here records structural collation with heterogeneou
 
 Included are essays, commensuration through expression, exposure to heterogeneous subjects, objections and self-criticism, and records of the residuals that return. This is not merely a fiction shelf, a shelter for unfinished documents, or a collection of endorsements of SO.
 
-There is no second authoritative copy of the foundational text. The present audit refers to [Correctness, Individuality, Absence, and Cut](../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md). Its summary, candidate formulas, and residuals do not rewrite that text. A combined working copy containing the source and appendix is not registered as another definition owner.
+There is no second authoritative copy of the foundational text. The present audit refers to [Correctness, Individuality, Absence, and Cut](../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md). Its summary, candidate formulas, and residuals do not rewrite that text. A combined working copy containing the source and appendix is not registered as another definition owner.
 
 Moving private source bytes, private personal histories, one-off execution packs, or raw runs into 07 does not make them publishable. Preserving provenance and redistributing full source text are separate decisions.
 

@@ -25,6 +25,7 @@ import dataclasses
 import fnmatch
 import json
 import re
+import subprocess
 import sys
 import urllib.parse
 import urllib.request
@@ -779,7 +780,9 @@ def extract_markdown_links(text: str) -> List[Tuple[str, int, bool]]:
             raw = raw.split(" ", 1)[0]
         links.append((raw, line_number_for_offset(visible_text, match.start(2)), is_image))
 
-    ref_pattern = re.compile(r"^\s{0,3}\[[^\]]+\]:\s+(\S+)", re.MULTILINE)
+    # CommonMark reference links and footnote definitions share the [label]: shape.
+    # A footnote [^label]: contains prose, not a destination to resolve.
+    ref_pattern = re.compile(r"^\s{0,3}\[(?!\^)[^\]\n]+\]:\s+(\S+)", re.MULTILINE)
     for match in ref_pattern.finditer(visible_text):
         links.append((match.group(1).strip(), line_number_for_offset(visible_text, match.start(1)), False))
     return links
@@ -1496,6 +1499,47 @@ def check_release_metadata(root: Path, excluded_paths: Optional[set[str]] = None
     return issues
 
 
+def _published_release_tag(root: Path, release_data: Dict[str, Any]) -> Optional[str]:
+    """Return the published release tag if it is available locally.
+
+    Publication evidence is tied to the release snapshot, not to paths in
+    today's working tree. A missing tag must not be interpreted as evidence
+    that a historical release never contained a file.
+    """
+    release = release_data.get("release", {})
+    if not isinstance(release, dict) or release.get("status") != "published":
+        return None
+    version = str(release.get("version", ""))
+    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+        return None
+    tag = "v" + version
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(root), "rev-parse", "--verify", "--quiet", "refs/tags/" + tag],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False,
+            timeout=15,
+        )
+        return tag if result.returncode == 0 else None
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+
+
+def _published_tag_contains_path(root: Path, tag: str, rel: str) -> bool:
+    """Verify a path in a published Git tree, without changing any refs."""
+    path = rel.rstrip("/")
+    if not path or path.startswith("/") or "\\" in path or ".." in path.split("/"):
+        return False
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(root), "cat-file", "-e", f"{tag}:{path}"],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False,
+            timeout=15,
+        )
+        return result.returncode == 0
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+
+
 def check_release_state_consistency(
     root: Path,
     manifest: Optional[Manifest],
@@ -1532,6 +1576,9 @@ def check_release_state_consistency(
     public_scope = data.get("public_scope", {}) if isinstance(data, dict) else {}
     inclusions = public_scope.get("guaranteed_inclusions", []) if isinstance(public_scope, dict) else []
     manifest_by_path = manifest.document_by_path if manifest is not None else {}
+    release_info = data.get("release", {}) if isinstance(data, dict) else {}
+    is_published = isinstance(release_info, dict) and release_info.get("status") == "published"
+    published_tag = _published_release_tag(root, data) if is_published else None
 
     for item in inclusions if isinstance(inclusions, list) else []:
         if not isinstance(item, dict) or item.get("status") != "included":
@@ -1545,6 +1592,38 @@ def check_release_state_consistency(
                 "Add a repository-relative path to every guaranteed inclusion.",
             ))
             continue
+        english = str(item.get("english_commensuration", "")).strip()
+
+        if is_published:
+            # An already published release is an immutable snapshot. The old
+            # path may have moved in the working tree; its historical inclusion
+            # must be checked against the published tag instead.
+            if published_tag is None:
+                issues.append(Issue(
+                    "error", rel, 1, "PUBLISHED_RELEASE_TAG_UNAVAILABLE",
+                    f"Cannot verify historical inclusion without tag v{release_info.get('version')}: {rel}",
+                    "Fetch the published release tag/history (for CI use fetch-depth: 0); do not alter historical release-state paths.",
+                ))
+                continue
+            if not _published_tag_contains_path(root, published_tag, rel):
+                issues.append(Issue(
+                    "error", rel, 1, "PUBLISHED_RELEASE_INCLUDED_PATH_NOT_FOUND",
+                    f"Historical guaranteed inclusion is absent from {published_tag}: {rel}",
+                    "Inspect the published tag and release provenance; do not rewrite historical release facts to fit current paths.",
+                ))
+                continue
+            if english:
+                checked += 1
+                if not _published_tag_contains_path(root, published_tag, english):
+                    issues.append(Issue(
+                        "error", english, 1, "PUBLISHED_RELEASE_ENGLISH_NOT_FOUND",
+                        f"Historical English commensuration is absent from {published_tag}: {english}",
+                        "Inspect published release evidence and the English correspondence.",
+                    ))
+            # The active manifest and current local paths are checked by
+            # check_manifest, independently of this historical attestation.
+            continue
+
         abs_path = root / rel
         if not abs_path.exists():
             issues.append(Issue(
@@ -1554,7 +1633,6 @@ def check_release_state_consistency(
             ))
             continue
 
-        english = str(item.get("english_commensuration", "")).strip()
         if english:
             checked += 1
             if not (root / english).exists():

@@ -253,7 +253,7 @@ AMPは、境界凝集そのものを最終的に定義する体系ではなく�
 
 ## 10. 関連文書
 
-- [`AMP_Introduction.md`](./AMP_Introduction.md)
+- [`AMP入門（旧稿）`](./Transcendent_Source/Arcive/AMP_Introduction.md)
 - [`Four_Axioms_of_Existence.md`](./Four_Axioms_of_Existence.md)
 - `03_Tam_Goodness/Boundary_Ethics_Model.md`
 - `05_Research_Notes/Cross_Domain_Ontological_Notes/Return_Ethics_and_Retaliation_Conversion.ja.md`
@@ -529,7 +529,7 @@ What this document claims is that, in the public framework of Scientific Ontolog
 
 ## 10. Related Documents
 
-- `01_Sat_Truth/AMP_Introduction.md`
+- `01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md`
 - `01_Sat_Truth/Four_Axioms_of_Existence.md`
 - `03_Tam_Goodness/Boundary_Ethics_Model.md`
 - `05_Research_Notes/Cross_Domain_Ontological_Notes/Return_Ethics_and_Retaliation_Conversion.ja.md`

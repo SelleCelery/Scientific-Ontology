@@ -33,4 +33,4 @@ This guide has a [Japanese authoritative version](README.md) and an [English cou
 
 This batch preserves the existing essay and English commensuration, adding language return paths and directory navigation. Literary narration is not unconditionally promoted to evidence. Points of incomprehension and objections return to [research in 05](../../05_Research_Notes/README.md) or the definition owner.
 
-The [Japanese authoritative definition of correctness](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md) and its [English commensuration](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md) remain available. Newly emerging differences between source and commensuration are recorded and re-collated rather than silently reconciled.
+The [Japanese authoritative definition of correctness](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) and its [English commensuration](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md) remain available. Newly emerging differences between source and commensuration are recorded and re-collated rather than silently reconciled.

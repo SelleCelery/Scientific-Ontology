@@ -956,7 +956,7 @@ For revisions that matter to the research history, it is therefore useful to ret
 
 This does not require obsolete or mistaken wording to remain inside the current body text. Exact historical bytes may instead be retained by version history such as Git. What matters is that the research can **trace back to why the current wording has its present form**.
 
-Nor does this section immediately freeze revision traces into a mandatory schema or controlled enum. At the present stage, the project observes actual revision cases while connecting them to the finding / response / return structure of the [`Repository Assessment Protocol`](../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.en.md). Non-normative examples for physics- and cosmology-adjacent Research Notes are kept in the [`Physical and Cosmological Notes README`](../05_Research_Notes/Physical_Cosmological_Notes/README.md).
+Nor does this section immediately freeze revision traces into a mandatory schema or controlled enum. At the present stage, the project observes actual revision cases while connecting them to the finding / response / return structure of the [`Repository Assessment Protocol`](../../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.en.md). Non-normative examples for physics- and cosmology-adjacent Research Notes are kept in the [`Physical and Cosmological Notes README`](../../05_Research_Notes/Physical_Cosmological_Notes/README.md).
 
 > **Revision is not an operation that makes the former state never have existed. It is a history-bearing return in which a difference entered, the current state reopened, and the research records what changed and what remained.**
 

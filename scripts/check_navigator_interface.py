@@ -7,6 +7,8 @@ import re
 import sys
 from pathlib import Path
 
+from build_public_graph import public_projection
+
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_CONTENT = ROOT / "navigator" / "public-content.json"
 PUBLIC_HTML = ROOT / "navigator" / "index.html"
@@ -227,8 +229,10 @@ def main() -> int:
     public_graph = json.loads(PUBLIC_GRAPH.read_text(encoding="utf-8"))
     if "source" in public_graph or "diagnostics" in public_graph:
         return fail("public graph exposes canonical source hashes or developer diagnostics")
-    if public_graph.get("nodes") != graph.get("nodes") or public_graph.get("edges") != graph.get("edges"):
-        return fail("public graph semantic projection differs from canonical graph nodes/edges")
+    expected_public_graph = public_projection(graph)
+    if (public_graph.get("nodes") != expected_public_graph.get("nodes")
+            or public_graph.get("edges") != expected_public_graph.get("edges")):
+        return fail("public graph does not match the registered-only projection of the canonical graph")
     exposed = {
         str(node.get("path") or "")
         for node in public_graph.get("nodes", [])

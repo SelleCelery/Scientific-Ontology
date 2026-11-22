@@ -82,8 +82,7 @@ This directory does not pre-emptively establish the v6 Applied Metaphysics autho
 - [`光の読み方とそれに伴うアポリアの再配置.ja.md`](光の読み方とそれに伴うアポリアの再配置.ja.md) / [`EN`](Reading_Light_and_Relocating_Its_Aporias.en.md)
   - Physics-adjacent research that repositions readings of light, space, time, and causality through finite communication, intrinsic time, and history while preserving non-identity with standard physics.
 
-- [`応用形而上学体系_概説書_検討稿.ja.md`](応用形而上学体系_概説書_検討稿.ja.md) / [`EN`](Applied_Metaphysics_System_Overview.en.md)
-  - An overview of the generative route in the candidate authoritative text *Applied Metaphysics System*. It makes the present reconstruction direction visible without establishing the v6 authoritative text.
+- The [Japanese overview in 01](../../01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md) and its [English commensuration](../../01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md) are maintained under `01_Sat_Truth/Transcendent_Source`. This research directory retains formative comparisons and independent research lines.
 
 ### 3.2 Engineering Research on Correctness
 
@@ -146,7 +145,7 @@ The methods of α and β are retained as research assets. Their presence does no
 ### 5.1 Main upstream documents
 
 - [`../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md`](../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md)
-- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 - [`../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md`](../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md)
 - [`../../00_Overview/Physics_Correspondence_Policy.ja.md`](../../00_Overview/Physics_Correspondence_Policy.ja.md)
 - [`../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md`](../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md)

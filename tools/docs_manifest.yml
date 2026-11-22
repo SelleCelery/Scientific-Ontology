@@ -378,7 +378,7 @@ documents:
   role_ja: "Sat層の基底配置文書"
   role_en: "Foundational positioning document for the Sat layer"
   related:
-  - "01_Sat_Truth/AMP_Introduction.md"
+  - "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
   - "01_Sat_Truth/Four_Axioms_of_Existence.md"
 
   registration_state: registered
@@ -3080,7 +3080,7 @@ documents:
     review_state: unreviewed
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: 01_Sat_Truth/AMP_Introduction.md
+- path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
   doc_id: 01_sat_truth_amp_introduction
   document_type: assertion_document
   title_ja: AMP入門
@@ -3089,7 +3089,7 @@ documents:
   status: Introduction
   scope: AMP
   public_profile: P1-P2
-  state: public
+  state: legacy
   registration_state: provisional
   role_ja: 存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である
   role_en: It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary
@@ -3099,7 +3099,7 @@ documents:
     role: integrated_japanese_authoritative
     counterpart_path:
     coverage: not_applicable
-    authoritative_path: 01_Sat_Truth/AMP_Introduction.md
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
   discovery:
     topics:
     - boundary
@@ -3130,11 +3130,11 @@ documents:
     primary_question:
       ja:
       en:
-  document_role: theory_model
+  document_role: historical_record
   catalog_document: true
   assessment:
-    applicability: current_claim
-    review_state: unreviewed
+    applicability: not_applicable
+    review_state: not_applicable
     protocol:
       id: claim-classification-pilot
       revision: 2026-08-23-b
@@ -8209,7 +8209,7 @@ documents:
     review_state: not_applicable
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: 01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md
+- path: 01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md
   doc_id: 01_sat_truth_correctness_individuality_absence_and_cut_en
   document_type: assertion_document
   document_role: theory_model
@@ -8227,9 +8227,9 @@ documents:
   language_relation:
     language: en
     role: commensuration
-    counterpart_path: 01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md
     coverage: full
-    authoritative_path: 01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md
   assessment:
     applicability: commensuration_only
     review_state: unreviewed
@@ -8248,7 +8248,7 @@ documents:
     visibility: canonical
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: 01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md
+- path: 01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md
   doc_id: correctness_individuality_absence_and_cut
   document_type: assertion_document
   document_role: theory_model
@@ -8266,9 +8266,9 @@ documents:
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: 01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md
     coverage: full
-    authoritative_path: 01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md
   assessment:
     applicability: current_claim
     review_state: unreviewed
@@ -8763,7 +8763,7 @@ documents:
   assessment:
     applicability: current_claim
     review_state: unreviewed
-- path: "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+- path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
   doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja
   document_type: "research_note"
   document_role: research_note
@@ -8777,9 +8777,9 @@ documents:
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md"
+    counterpart_path: "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md"
     coverage: full
-    authoritative_path: "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+    authoritative_path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
   assessment:
     applicability: current_claim
     review_state: unreviewed
@@ -9680,7 +9680,7 @@ documents:
   assessment:
     applicability: commensuration_only
     review_state: unreviewed
-- path: "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md"
+- path: "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md"
   doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_en
   document_type: "research_note"
   document_role: research_note
@@ -9694,9 +9694,9 @@ documents:
   language_relation:
     language: en
     role: commensuration
-    counterpart_path: "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+    counterpart_path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
     coverage: full
-    authoritative_path: "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+    authoritative_path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
   assessment:
     applicability: commensuration_only
     review_state: unreviewed
@@ -9935,6 +9935,126 @@ documents:
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
 
+- path: 01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md
+  doc_id: 01_sat_truth_generative_metaphysics_formation_history_ja
+  document_type: research_record
+  document_role: historical_record
+  catalog_document: true
+  title_ja: 生成形而上学の形成史
+  title_en: Formation History of Generative Metaphysics
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
+  doc_id: 01_sat_truth_applied_metaphysics_generative_record_ja
+  document_type: assertion_document
+  document_role: theory_model
+  catalog_document: true
+  title_ja: 応用形而上学体系・生成記録稿
+  title_en: 'Applied Metaphysics System: Generative Record'
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
+  assessment:
+    applicability: current_claim
+    review_state: unreviewed
+- path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
+  doc_id: 01_sat_truth_applied_metaphysics_commentary_ja
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 応用形而上学体系・解説書
+  title_en: 'Applied Metaphysics System: Commentary'
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
+  assessment:
+    applicability: current_claim
+    review_state: unreviewed
+- path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
+  doc_id: 01_sat_truth_audit_computational_philosophy_formation_history_ja
+  document_type: research_record
+  document_role: historical_record
+  catalog_document: true
+  title_ja: 監査と計算哲学の形成史
+  title_en: Formation History of Audit and Computational Philosophy
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
+  doc_id: 01_sat_truth_proposition_alpha_beta_audit_interpretation_ja
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 命題体系のαβ監査・計算と読み方
+  title_en: 'Proposition-System Alpha Beta Audit: Computation and Reading'
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
+  assessment:
+    applicability: current_claim
+    review_state: unreviewed
+- path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
+  doc_id: 01_sat_truth_between_analysis_and_generation_ja
+  document_type: root_document
+  document_role: research_note
+  catalog_document: true
+  title_ja: 分析と生成のあいだ・存在境界と体系の展開
+  title_en: Between Analysis and Generation
+  layer: 01_Sat_Truth
+  status: Draft / placement under review
+  state: planned
+  registration_state: provisional
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
+  assessment:
+    applicability: current_claim
+    review_state: unreviewed
 managed_assets:
 - asset_id: euclid_book1_48_reference_spine_research_ja
   path: "05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md"
@@ -10777,6 +10897,18 @@ retired_documents:
   replacement_path:
     05_Research_Notes/Cross_Domain_Ontological_Notes/Return_Ethics_and_Retaliation_Conversion.ja.md
   replacement_doc_id: return_ethics_and_retaliation_conversion
+  restore_automatically: false
+- doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja
+  path: 05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md
+  reason: moved_to_01_transcendent_source
+  replacement_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md
+  replacement_doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja
+  restore_automatically: false
+- doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_en
+  path: 05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md
+  reason: moved_to_01_transcendent_source
+  replacement_path: 01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md
+  replacement_doc_id: 05_research_notes_metaphysical_approach_applied_metaphysics_overview_en
   restore_automatically: false
 external_artifacts:
 - artifact_id: dssi_core_a

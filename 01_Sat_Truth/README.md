@@ -2,7 +2,7 @@
 
 > Layer: 01_Sat_Truth
 > Status: README
-> Scope: network structure / conditions of existence, observation, meaning, knowledge, and provisional correctness / boundary epistemological critique
+> Scope: conditions of existence, observation, meaning, knowledge, and correctness / generative source and analytical audit
 > Language: ja+en
 > Public profile: P0-P2
 > Authority: Directory navigation and maintenance contract; not a concept-definition owner
@@ -17,6 +17,8 @@
 
 そのため、形而上学、公理、境界実在性、意味成立、境界認識批判が置かれる。
 
+01の共通基礎から、二つの研究経路を区別する。`Transcendent_Source`は分化から関係・持続・観測へ降りる生成の記述と形成史料を扱い、`Transcendental_Analysis`は成立済みの命題を支える条件と失効・再審理を遡る。二つの経路が接触する位置は[『分析と生成のあいだ』](./分析と生成のあいだ_存在境界と体系の展開.ja.md)に置く。いずれの研究経路も、単独で全体系の定義を所有するものではない。
+
 ### 構造上の位置
 
 ```text
@@ -27,7 +29,9 @@
   ├─ 公開用公理
   ├─ 意味成立条件
   ├─ 境界認識批判
-  └─ 正しさの成立・失効・再照合条件
+  ├─ Transcendent_Source：生成記録・形成史・概説・旧稿
+  ├─ Transcendental_Analysis：正しさ・αβ監査・形成史
+  └─ 分析と生成のあいだ：二経路の接触
   ↓
 02 Raj / Beauty：通信内容と読みの生成
   ↓
@@ -47,7 +51,7 @@
 含むもの：
 
 - 境界実在性の原則
-- AMPの公開上の位置づけ
+- AMPの形成史料上の位置づけ
 - 存在の四大表公理
 - 意味生成モデル
 - 境界認識批判と注解
@@ -55,7 +59,7 @@
 
 含まないもの：
 
-- 非公開AMP CoreまたはITSの内容
+- 旧AMP・ITSの内容を現在の確定的な公理や物理学上の実証結果として扱うこと
 - 宇宙の最終公理を所有するとの主張
 - 強い物理対応仮説
 - 社会・AIへの具体的実装
@@ -64,12 +68,16 @@
 ## 4. Documents / 文書一覧
 
 1. [`Boundary_Realism_Principle.md`](./Boundary_Realism_Principle.md)
-2. [`AMP_Introduction.md`](./AMP_Introduction.md)
+2. [`AMP入門（形成史料）`](./Transcendent_Source/Arcive/AMP_Introduction.md)
 3. [`Four_Axioms_of_Existence.md`](./Four_Axioms_of_Existence.md)
 4. [`Meaning_Generation_Model.md`](./Meaning_Generation_Model.md)
 5. [`Boundary_Epistemological_Critique.ja.md`](./Boundary_Epistemological_Critique.ja.md) / [`en`](./Boundary_Epistemological_Critique.en.md)
-6. [`正しさ・個性・無・切断_論理通信トポロジー.ja.md`](./正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+6. [`正しさ・個性・無・切断（日本語正本）`](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [`英語通約`](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 7. [`Boundary_Epistemological_Critique_Annotations.ja.md`](./Boundary_Epistemological_Critique_Annotations.ja.md) / [`en`](./Boundary_Epistemological_Critique_Annotations.en.md)
+8. [応用形而上学体系・生成記録](./Transcendent_Source/応用形而上学体系_生成記録稿.md) / [解説書](./Transcendent_Source/応用形而上学体系_解説書.md)
+9. [応用形而上学体系・概説](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [英語通約](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)
+10. [生成形而上学の形成史](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)
+11. [命題体系のαβ監査](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)
 
 ## 5. Maintenance Notes / 運用メモ
 
@@ -96,6 +104,8 @@ Before communication content, it asks what may count as existence, contact, obse
 
 This is why metaphysics, axioms, Boundary Realism, conditions of meaning, and Boundary Epistemological Critique belong here.
 
+Two research routes have distinct responsibilities: `Transcendent_Source` traces generative conditions and formative source materials; `Transcendental_Analysis` audits supporting conditions, losses, and reopening of propositions. [Analysis and Generation](./分析と生成のあいだ_存在境界と体系の展開.ja.md) connects them without giving either route universal authority.
+
 ## 1. Structural Position
 
 ```text
@@ -106,7 +116,9 @@ Private origins and highly compressed roots
   ├─ Public axioms
   ├─ Conditions of meaning
   ├─ Boundary Epistemological Critique
-  └─ conditions of provisional correctness and reopening
+  ├─ Transcendent_Source: generative records and history
+  ├─ Transcendental_Analysis: correctness and audit
+  └─ contact between generative and analytical routes
   ↓
 02 Raj / Beauty: communication content and generation of reading
   ↓
@@ -122,7 +134,7 @@ This README is not a replacement for standard science, law, policy, or establish
 Included:
 
 - Boundary Realism Principle;
-- public positioning of AMP;
+- historical positioning of AMP;
 - Four Axioms of Existence;
 - Meaning Generation Model;
 - Boundary Epistemological Critique and annotations;
@@ -130,7 +142,7 @@ Included:
 
 Not included:
 
-- private AMP Core or ITS contents;
+- automatic adoption of historical AMP/ITS as current canon or verified physical description;
 - a claim to possess the final axioms of the universe;
 - strong physics-correspondence hypotheses;
 - concrete social or AI implementation;
@@ -139,12 +151,16 @@ Not included:
 ## 3. Documents and Recommended Reading Order
 
 1. [`Boundary_Realism_Principle.md`](./Boundary_Realism_Principle.md)
-2. [`AMP_Introduction.md`](./AMP_Introduction.md)
+2. [`AMP入門（形成史料）`](./Transcendent_Source/Arcive/AMP_Introduction.md)
 3. [`Four_Axioms_of_Existence.md`](./Four_Axioms_of_Existence.md)
 4. [`Meaning_Generation_Model.md`](./Meaning_Generation_Model.md)
 5. [`Boundary_Epistemological_Critique.ja.md`](./Boundary_Epistemological_Critique.ja.md) / [`en`](./Boundary_Epistemological_Critique.en.md)
-6. [`正しさ・個性・無・切断_論理通信トポロジー.ja.md`](./正しさ・個性・無・切断_論理通信トポロジー.ja.md) — Japanese authoritative; English commensuration pending
+6. [Japanese authoritative correctness model](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [English commensuration](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 7. [`Boundary_Epistemological_Critique_Annotations.ja.md`](./Boundary_Epistemological_Critique_Annotations.ja.md) / [`en`](./Boundary_Epistemological_Critique_Annotations.en.md)
+8. [Generative record](./Transcendent_Source/応用形而上学体系_生成記録稿.md) / [commentary](./Transcendent_Source/応用形而上学体系_解説書.md)
+9. [Generative overview (JA)](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [EN](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)
+10. [Generative formation history](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)
+11. [Proposition audit](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [audit formation history](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)
 
 ## 4. Return and Maintenance
 

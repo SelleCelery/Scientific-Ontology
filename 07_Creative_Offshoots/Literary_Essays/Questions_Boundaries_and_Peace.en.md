@@ -333,7 +333,7 @@ That is what they mean.
 
 This is not, however, a rule for turning “I am tired, so I will stop” into correctness. What matters is what we actually managed to examine, and how far. What counts as sufficient search remains an open question within this framework, too.
 
-What I am describing here is an attitude toward correctness, not the full set of judgment conditions. A willingness to keep searching does not by itself establish that the present answer holds. The detailed account distinguishes the tenability of the judgment itself, actual search and its stopping conditions, and reopenability; readers can return to the [English commensuration of the canonical account of correctness](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md), governed by its Japanese authoritative text.
+What I am describing here is an attitude toward correctness, not the full set of judgment conditions. A willingness to keep searching does not by itself establish that the present answer holds. The detailed account distinguishes the tenability of the judgment itself, actual search and its stopping conditions, and reopenability; readers can return to the [English commensuration of the canonical account of correctness](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md), governed by its Japanese authoritative text.
 
 ---
 

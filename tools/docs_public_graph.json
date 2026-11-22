@@ -583,23 +583,6 @@
       "identity_source": "explicit"
     },
     {
-      "id": "doc:01_sat_truth_amp_introduction",
-      "type": "document",
-      "key": "01_sat_truth_amp_introduction",
-      "path": "01_Sat_Truth/AMP_Introduction.md",
-      "title": {
-        "ja": "AMP入門",
-        "en": "AMP Introduction"
-      },
-      "layer": "01_Sat_Truth",
-      "state": "public",
-      "role": {
-        "ja": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
-        "en": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible"
-      },
-      "identity_source": "explicit"
-    },
-    {
       "id": "doc:01_sat_truth_boundary_realism_principle",
       "type": "document",
       "key": "01_sat_truth_boundary_realism_principle",
@@ -620,7 +603,7 @@
       "id": "doc:01_sat_truth_correctness_individuality_absence_and_cut_en",
       "type": "document",
       "key": "01_sat_truth_correctness_individuality_absence_and_cut_en",
-      "path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+      "path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
       "title": {
         "ja": "正しさ・個性・無・切断",
         "en": "Correctness, Individuality, Absence, and Cut"
@@ -1402,7 +1385,7 @@
       "id": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
       "type": "document",
       "key": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
-      "path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
+      "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
       "title": {
         "ja": "応用形而上学体系　概説",
         "en": "Overview of the Applied Metaphysics System"
@@ -1419,7 +1402,7 @@
       "id": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
       "type": "document",
       "key": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
-      "path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
+      "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
       "title": {
         "ja": "応用形而上学体系　概説",
         "en": "Overview of the Applied Metaphysics System"
@@ -2575,7 +2558,7 @@
       "id": "doc:correctness_individuality_absence_and_cut",
       "type": "document",
       "key": "correctness_individuality_absence_and_cut",
-      "path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+      "path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
       "title": {
         "ja": "正しさ・個性・無・切断",
         "en": "Correctness, Individuality, Absence, and Cut"
@@ -7784,78 +7767,6 @@
       ]
     },
     {
-      "from": "doc:01_sat_truth_amp_introduction",
-      "relation": "belongs_to_topic",
-      "to": "topic:boundary",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/AMP_Introduction.md].discovery.topics"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_amp_introduction",
-      "relation": "belongs_to_topic",
-      "to": "topic:epistemology",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/AMP_Introduction.md].discovery.topics"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_amp_introduction",
-      "relation": "belongs_to_topic",
-      "to": "topic:ethics",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/AMP_Introduction.md].discovery.topics"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_amp_introduction",
-      "relation": "belongs_to_topic",
-      "to": "topic:meaning",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/AMP_Introduction.md].discovery.topics"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_amp_introduction",
-      "relation": "placed_in",
-      "to": "layer:sat_truth",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "layer placement"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_boundary_realism_principle",
-      "relation": "links_to",
-      "to": "doc:01_sat_truth_amp_introduction",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Boundary_Realism_Principle.md",
-          "locator": "L256"
-        }
-      ]
-    },
-    {
       "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "links_to",
       "to": "doc:01_sat_truth_four_axioms_of_existence",
@@ -7882,18 +7793,6 @@
     {
       "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "related_to",
-      "to": "doc:01_sat_truth_amp_introduction",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/Boundary_Realism_Principle.md].related"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_boundary_realism_principle",
-      "relation": "related_to",
       "to": "doc:01_sat_truth_four_axioms_of_existence",
       "provenance": [
         {
@@ -7910,7 +7809,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
           "locator": "L959"
         }
       ]
@@ -7922,7 +7821,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
           "locator": "L959"
         }
       ]
@@ -7934,7 +7833,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
           "locator": "L8"
         }
       ]
@@ -8038,34 +7937,34 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "doc:01_sat_truth_amp_introduction",
+      "to": "doc:01_sat_truth_boundary_realism_principle",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L142"
+          "locator": "L153"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L67"
+          "locator": "L70"
         }
       ]
     },
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
-      "to": "doc:01_sat_truth_boundary_realism_principle",
+      "to": "doc:01_sat_truth_correctness_individuality_absence_and_cut_en",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L141"
+          "locator": "L158"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L66"
+          "locator": "L75"
         }
       ]
     },
@@ -8077,12 +7976,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L143"
+          "locator": "L155"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L68"
+          "locator": "L72"
         }
       ]
     },
@@ -8094,12 +7993,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L153"
+          "locator": "L169"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L78"
+          "locator": "L86"
         }
       ]
     },
@@ -8111,12 +8010,46 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L154"
+          "locator": "L170"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L79"
+          "locator": "L87"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L161"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L78"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L161"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L78"
         }
       ]
     },
@@ -8128,12 +8061,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L155"
+          "locator": "L171"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L80"
+          "locator": "L88"
         }
       ]
     },
@@ -8145,12 +8078,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L145"
+          "locator": "L157"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L70"
+          "locator": "L74"
         }
       ]
     },
@@ -8162,12 +8095,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L147"
+          "locator": "L159"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L72"
+          "locator": "L76"
         }
       ]
     },
@@ -8179,12 +8112,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L147"
+          "locator": "L159"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L72"
+          "locator": "L76"
         }
       ]
     },
@@ -8196,12 +8129,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L145"
+          "locator": "L157"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L70"
+          "locator": "L74"
         }
       ]
     },
@@ -8213,12 +8146,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L146"
+          "locator": "L158"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L71"
+          "locator": "L75"
         }
       ]
     },
@@ -8230,12 +8163,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L144"
+          "locator": "L156"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L69"
+          "locator": "L73"
         }
       ]
     },
@@ -14183,7 +14116,7 @@
     {
       "from": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
       "relation": "placed_in",
-      "to": "layer:research_notes",
+      "to": "layer:sat_truth",
       "provenance": [
         {
           "source_type": "manifest",
@@ -14195,7 +14128,7 @@
     {
       "from": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
       "relation": "placed_in",
-      "to": "layer:research_notes",
+      "to": "layer:sat_truth",
       "provenance": [
         {
           "source_type": "manifest",
@@ -14476,7 +14409,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L170"
+          "locator": "L168"
         }
       ]
     },
@@ -14488,7 +14421,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L168"
+          "locator": "L166"
         }
       ]
     },
@@ -14500,7 +14433,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L104"
+          "locator": "L102"
         }
       ]
     },
@@ -14512,7 +14445,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L104"
+          "locator": "L102"
         }
       ]
     },
@@ -14524,7 +14457,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L112"
+          "locator": "L110"
         }
       ]
     },
@@ -14536,7 +14469,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L112"
+          "locator": "L110"
         }
       ]
     },
@@ -14572,7 +14505,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L116"
+          "locator": "L114"
         }
       ]
     },
@@ -14584,7 +14517,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L116"
+          "locator": "L114"
         }
       ]
     },
@@ -14644,7 +14577,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L120"
+          "locator": "L118"
         }
       ]
     },
@@ -14656,7 +14589,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L120"
+          "locator": "L118"
         }
       ]
     },
@@ -14692,7 +14625,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L108"
+          "locator": "L106"
         }
       ]
     },
@@ -14704,7 +14637,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L108"
+          "locator": "L106"
         }
       ]
     },
@@ -14752,7 +14685,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L124"
+          "locator": "L122"
         }
       ]
     },
@@ -14764,7 +14697,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L124"
+          "locator": "L122"
         }
       ]
     },
@@ -14776,7 +14709,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L166"
+          "locator": "L164"
         }
       ]
     },
@@ -14788,7 +14721,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L167"
+          "locator": "L165"
         }
       ]
     },
@@ -14800,7 +14733,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.md",
-          "locator": "L169"
+          "locator": "L167"
         }
       ]
     },
@@ -14824,7 +14757,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L152"
+          "locator": "L151"
         }
       ]
     },
@@ -14836,7 +14769,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L150"
+          "locator": "L149"
         }
       ]
     },
@@ -14848,7 +14781,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L92"
+          "locator": "L91"
         }
       ]
     },
@@ -14860,7 +14793,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L92"
+          "locator": "L91"
         }
       ]
     },
@@ -14872,7 +14805,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L98"
+          "locator": "L97"
         }
       ]
     },
@@ -14884,7 +14817,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L98"
+          "locator": "L97"
         }
       ]
     },
@@ -14920,7 +14853,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L101"
+          "locator": "L100"
         }
       ]
     },
@@ -14932,7 +14865,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L101"
+          "locator": "L100"
         }
       ]
     },
@@ -14992,7 +14925,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L104"
+          "locator": "L103"
         }
       ]
     },
@@ -15004,7 +14937,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L104"
+          "locator": "L103"
         }
       ]
     },
@@ -15040,7 +14973,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L95"
+          "locator": "L94"
         }
       ]
     },
@@ -15052,7 +14985,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L95"
+          "locator": "L94"
         }
       ]
     },
@@ -15088,7 +15021,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L107"
+          "locator": "L106"
         }
       ]
     },
@@ -15100,7 +15033,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L107"
+          "locator": "L106"
         }
       ]
     },
@@ -15112,7 +15045,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L148"
+          "locator": "L147"
         }
       ]
     },
@@ -15124,7 +15057,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L149"
+          "locator": "L148"
         }
       ]
     },
@@ -15136,7 +15069,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Metaphysical_Approach/README.en.md",
-          "locator": "L151"
+          "locator": "L150"
         }
       ]
     },
@@ -15897,12 +15830,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L326"
+          "locator": "L325"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L414"
+          "locator": "L413"
         },
         {
           "source_type": "markdown",
@@ -15924,12 +15857,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L326"
+          "locator": "L325"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L415"
+          "locator": "L414"
         },
         {
           "source_type": "markdown",
@@ -15946,7 +15879,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L282"
+          "locator": "L281"
         },
         {
           "source_type": "markdown",
@@ -15968,7 +15901,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L371"
+          "locator": "L370"
         },
         {
           "source_type": "markdown",
@@ -15990,7 +15923,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L369"
+          "locator": "L368"
         },
         {
           "source_type": "markdown",
@@ -16012,7 +15945,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L370"
+          "locator": "L369"
         },
         {
           "source_type": "markdown",
@@ -16034,7 +15967,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L372"
+          "locator": "L371"
         },
         {
           "source_type": "markdown",
@@ -16051,7 +15984,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L278"
+          "locator": "L277"
         },
         {
           "source_type": "markdown",
@@ -16068,7 +16001,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L279"
+          "locator": "L278"
         },
         {
           "source_type": "markdown",
@@ -16085,12 +16018,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L214"
+          "locator": "L213"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L439"
+          "locator": "L437"
         }
       ]
     },
@@ -16107,12 +16040,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L214"
+          "locator": "L213"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L439"
+          "locator": "L437"
         }
       ]
     },
@@ -16129,7 +16062,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L352"
+          "locator": "L351"
         }
       ]
     },
@@ -16146,7 +16079,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L356"
+          "locator": "L355"
         }
       ]
     },
@@ -16163,7 +16096,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L359"
+          "locator": "L358"
         }
       ]
     },
@@ -16180,7 +16113,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L355"
+          "locator": "L354"
         },
         {
           "source_type": "markdown",
@@ -16197,7 +16130,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L283"
+          "locator": "L282"
         },
         {
           "source_type": "markdown",
@@ -16214,12 +16147,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L216"
+          "locator": "L215"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L441"
+          "locator": "L439"
         }
       ]
     },
@@ -16236,29 +16169,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L216"
+          "locator": "L215"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L441"
-        }
-      ]
-    },
-    {
-      "from": "doc:05_research_notes_research_notes_index",
-      "relation": "links_to",
-      "to": "doc:05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L213"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L438"
+          "locator": "L439"
         }
       ]
     },
@@ -16271,16 +16187,6 @@
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
           "locator": "L109"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L213"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L438"
         }
       ]
     },
@@ -16292,12 +16198,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L217"
+          "locator": "L216"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L442"
+          "locator": "L440"
         }
       ]
     },
@@ -16314,12 +16220,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L217"
+          "locator": "L216"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L442"
+          "locator": "L440"
         }
       ]
     },
@@ -16336,7 +16242,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L434"
+          "locator": "L433"
         }
       ]
     },
@@ -16358,7 +16264,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L434"
+          "locator": "L433"
         }
       ]
     },
@@ -16375,7 +16281,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L436"
+          "locator": "L435"
         }
       ]
     },
@@ -16397,7 +16303,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L436"
+          "locator": "L435"
         }
       ]
     },
@@ -16409,12 +16315,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L218"
+          "locator": "L217"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L443"
+          "locator": "L441"
         }
       ]
     },
@@ -16426,12 +16332,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L218"
+          "locator": "L217"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L443"
+          "locator": "L441"
         }
       ]
     },
@@ -16448,7 +16354,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L437"
+          "locator": "L436"
         }
       ]
     },
@@ -16470,7 +16376,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L437"
+          "locator": "L436"
         }
       ]
     },
@@ -16482,12 +16388,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L215"
+          "locator": "L214"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L440"
+          "locator": "L438"
         }
       ]
     },
@@ -16504,12 +16410,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L215"
+          "locator": "L214"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L440"
+          "locator": "L438"
         }
       ]
     },
@@ -16526,7 +16432,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L435"
+          "locator": "L434"
         }
       ]
     },
@@ -16548,7 +16454,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L435"
+          "locator": "L434"
         }
       ]
     },
@@ -16565,12 +16471,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L284"
+          "locator": "L283"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L334"
+          "locator": "L333"
         },
         {
           "source_type": "markdown",
@@ -16587,12 +16493,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L219"
+          "locator": "L218"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L444"
+          "locator": "L442"
         }
       ]
     },
@@ -16604,12 +16510,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L219"
+          "locator": "L218"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L444"
+          "locator": "L442"
         }
       ]
     },
@@ -16621,7 +16527,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L280"
+          "locator": "L279"
         },
         {
           "source_type": "markdown",
@@ -16638,7 +16544,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L259"
+          "locator": "L258"
         },
         {
           "source_type": "markdown",
@@ -16660,7 +16566,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L405"
+          "locator": "L404"
         }
       ]
     },
@@ -16672,7 +16578,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L281"
+          "locator": "L280"
         },
         {
           "source_type": "markdown",
@@ -16694,7 +16600,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L353"
+          "locator": "L352"
         }
       ]
     },
@@ -16711,7 +16617,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L353"
+          "locator": "L352"
         }
       ]
     },
@@ -16728,7 +16634,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L380"
+          "locator": "L379"
         },
         {
           "source_type": "markdown",
@@ -16750,12 +16656,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L322"
+          "locator": "L321"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L380"
+          "locator": "L379"
         }
       ]
     },
@@ -16772,12 +16678,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L312"
+          "locator": "L311"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L371"
+          "locator": "L370"
         }
       ]
     },
@@ -16794,7 +16700,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L395"
+          "locator": "L394"
         }
       ]
     },
@@ -16811,7 +16717,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L395"
+          "locator": "L394"
         }
       ]
     },
@@ -16835,7 +16741,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L260"
+          "locator": "L259"
         }
       ]
     },
@@ -16852,12 +16758,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L310"
+          "locator": "L309"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L369"
+          "locator": "L368"
         }
       ]
     },
@@ -16874,7 +16780,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L358"
+          "locator": "L357"
         },
         {
           "source_type": "markdown",
@@ -16896,12 +16802,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L299"
+          "locator": "L298"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L358"
+          "locator": "L357"
         }
       ]
     },
@@ -16918,7 +16824,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L352"
+          "locator": "L351"
         }
       ]
     },
@@ -16935,12 +16841,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L311"
+          "locator": "L310"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L370"
+          "locator": "L369"
         }
       ]
     },
@@ -16957,7 +16863,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L383"
+          "locator": "L382"
         }
       ]
     },
@@ -16974,7 +16880,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L383"
+          "locator": "L382"
         }
       ]
     },
@@ -16991,7 +16897,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L393"
+          "locator": "L392"
         }
       ]
     },
@@ -17008,7 +16914,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L393"
+          "locator": "L392"
         }
       ]
     },
@@ -17025,7 +16931,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L406"
+          "locator": "L405"
         }
       ]
     },
@@ -17042,7 +16948,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L406"
+          "locator": "L405"
         }
       ]
     },
@@ -17054,7 +16960,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L307"
+          "locator": "L306"
         }
       ]
     },
@@ -17066,7 +16972,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L262"
+          "locator": "L261"
         },
         {
           "source_type": "markdown",
@@ -17088,7 +16994,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L350"
+          "locator": "L349"
         },
         {
           "source_type": "markdown",
@@ -17110,12 +17016,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L295"
+          "locator": "L294"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L350"
+          "locator": "L349"
         }
       ]
     },
@@ -17132,7 +17038,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L356"
+          "locator": "L355"
         }
       ]
     },
@@ -17149,7 +17055,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L391"
+          "locator": "L390"
         }
       ]
     },
@@ -17166,7 +17072,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L391"
+          "locator": "L390"
         }
       ]
     },
@@ -17178,12 +17084,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L277"
+          "locator": "L276"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L294"
+          "locator": "L293"
         },
         {
           "source_type": "markdown",
@@ -17210,7 +17116,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L359"
+          "locator": "L358"
         }
       ]
     },
@@ -17227,7 +17133,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L426"
+          "locator": "L425"
         }
       ]
     },
@@ -17244,7 +17150,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L426"
+          "locator": "L425"
         }
       ]
     },
@@ -17261,7 +17167,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L351"
+          "locator": "L350"
         },
         {
           "source_type": "markdown",
@@ -17283,12 +17189,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L296"
+          "locator": "L295"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L351"
+          "locator": "L350"
         }
       ]
     },
@@ -17310,12 +17216,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L330"
+          "locator": "L329"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L425"
+          "locator": "L424"
         }
       ]
     },
@@ -17337,7 +17243,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L382"
+          "locator": "L381"
         }
       ]
     },
@@ -17354,12 +17260,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L330"
+          "locator": "L329"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L382"
+          "locator": "L381"
         }
       ]
     },
@@ -17376,7 +17282,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L403"
+          "locator": "L402"
         }
       ]
     },
@@ -17393,7 +17299,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L403"
+          "locator": "L402"
         }
       ]
     },
@@ -17410,7 +17316,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L404"
+          "locator": "L403"
         }
       ]
     },
@@ -17427,7 +17333,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L404"
+          "locator": "L403"
         }
       ]
     },
@@ -17444,7 +17350,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L392"
+          "locator": "L391"
         }
       ]
     },
@@ -17461,7 +17367,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L392"
+          "locator": "L391"
         }
       ]
     },
@@ -17485,7 +17391,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L308"
+          "locator": "L307"
         }
       ]
     },
@@ -17502,12 +17408,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L313"
+          "locator": "L312"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L372"
+          "locator": "L371"
         }
       ]
     },
@@ -17519,7 +17425,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L232"
+          "locator": "L231"
         },
         {
           "source_type": "markdown",
@@ -17541,17 +17447,17 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L261"
+          "locator": "L260"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L318"
+          "locator": "L317"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L457"
+          "locator": "L455"
         }
       ]
     },
@@ -17568,7 +17474,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L394"
+          "locator": "L393"
         }
       ]
     },
@@ -17585,7 +17491,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L394"
+          "locator": "L393"
         }
       ]
     },
@@ -17607,7 +17513,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L423"
+          "locator": "L422"
         }
       ]
     },
@@ -17624,12 +17530,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L330"
+          "locator": "L329"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L423"
+          "locator": "L422"
         }
       ]
     },
@@ -17646,7 +17552,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L381"
+          "locator": "L380"
         },
         {
           "source_type": "markdown",
@@ -17668,12 +17574,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L322"
+          "locator": "L321"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L381"
+          "locator": "L380"
         }
       ]
     },
@@ -17690,7 +17596,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L361"
+          "locator": "L360"
         }
       ]
     },
@@ -17707,7 +17613,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L361"
+          "locator": "L360"
         }
       ]
     },
@@ -17724,7 +17630,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L357"
+          "locator": "L356"
         },
         {
           "source_type": "markdown",
@@ -17746,12 +17652,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L298"
+          "locator": "L297"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L357"
+          "locator": "L356"
         }
       ]
     },
@@ -17768,12 +17674,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L300"
+          "locator": "L299"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L354"
+          "locator": "L353"
         },
         {
           "source_type": "markdown",
@@ -17802,7 +17708,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L314"
+          "locator": "L313"
         }
       ]
     },
@@ -17819,12 +17725,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L297"
+          "locator": "L296"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L355"
+          "locator": "L354"
         }
       ]
     },
@@ -17846,12 +17752,12 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L330"
+          "locator": "L329"
         },
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L424"
+          "locator": "L423"
         }
       ]
     },
@@ -17863,7 +17769,7 @@
         {
           "source_type": "markdown",
           "source_path": "05_Research_Notes/Research_Notes_Index.md",
-          "locator": "L309"
+          "locator": "L308"
         }
       ]
     },
@@ -24353,7 +24259,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
           "locator": "L1338"
         }
       ]
@@ -24365,7 +24271,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
           "locator": "L1008"
         }
       ]
@@ -24377,7 +24283,7 @@
       "provenance": [
         {
           "source_type": "markdown",
-          "source_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+          "source_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
           "locator": "L1008"
         }
       ]
@@ -31519,18 +31425,6 @@
     {
       "from": "doc:scientific_ontology_concept_network",
       "relation": "concept_network_reference",
-      "to": "doc:01_sat_truth_amp_introduction",
-      "provenance": [
-        {
-          "source_type": "concept_network",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L752"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network",
-      "relation": "concept_network_reference",
       "to": "doc:01_sat_truth_boundary_realism_principle",
       "provenance": [
         {
@@ -32394,18 +32288,6 @@
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
           "locator": "L942"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network",
-      "relation": "links_to",
-      "to": "doc:01_sat_truth_amp_introduction",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L752"
         }
       ]
     },
@@ -33284,18 +33166,6 @@
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
           "locator": "L763"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network_en",
-      "relation": "links_to",
-      "to": "doc:01_sat_truth_amp_introduction",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L753"
         }
       ]
     },

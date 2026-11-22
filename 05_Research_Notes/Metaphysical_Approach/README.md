@@ -57,7 +57,7 @@ Metaphysical Approach
 - 分化、持続、機能、構造、差分、固定、回収、時間、観測、自己参照を生成順序から再検討する研究
 - 履歴を不可逆な出来事と、現在から再構成可能な依存関係へ分ける歴史計算モデル
 - 光、因果、距離、空間、時間などを標準物理学と同一視せずに接触させる物理近接仮説
-- 正本候補『応用形而上学体系』へ向かう概説・検討稿
+- 01の生成形而上学の正本候補へ返す研究上の比較・検討
 - 監査が必要になる形而上学的条件の研究
 - α監査・β監査、論理平面、Spine、余剰、有限資源探索の研究
 - LLMと決定的計算を分担させる監査実装仕様候補
@@ -93,9 +93,7 @@ Metaphysical Approach
 
   有限通信、内在時間、履歴から、光・空間・時間・因果の読み方を再配置する物理近接研究。標準物理学との非同一性を保持する。
 
-- [`応用形而上学体系_概説書_検討稿.ja.md`](応用形而上学体系_概説書_検討稿.ja.md) / [`EN`](Applied_Metaphysics_System_Overview.en.md)
-
-  正本候補『応用形而上学体系』の生成経路を概説する検討稿。v6正本を確定する文書ではなく、現在の再構成方向を可視化する。
+- 『応用形而上学体系』の[概説（01の日本語版）](../../01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md)／[英語通約](../../01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)は、01の`Transcendent_Source`に配置する。本ディレクトリでは形成源と物理近接・監査工学の研究を扱う。
 
 ### 3.2 Engineering Research on Correctness
 
@@ -164,7 +162,7 @@ Metaphysical Approach
 ### 5.1 主な上流
 
 - [`../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md`](../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md)
-- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 - [`../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md`](../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md)
 - [`../../00_Overview/Physics_Correspondence_Policy.ja.md`](../../00_Overview/Physics_Correspondence_Policy.ja.md)
 - [`../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md`](../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md)

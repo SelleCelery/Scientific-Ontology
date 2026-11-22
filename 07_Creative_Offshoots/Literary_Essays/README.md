@@ -32,4 +32,4 @@
 
 今回は既存本文と英語通約を保持し、言語上の返路とディレクトリ内の導線を補う。文学的な叙述を無条件に証拠へ昇格させず、理解できなかった点や反論を、[05の研究](../../05_Research_Notes/README.md)または定義ownerへ返す。
 
-[正しさの日本語正本](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [英語通約](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md)を参照できる。原文と通約の差分が新しく生じた場合は、本文の解釈を黙って統一せず、どこに差があるかを記録して再照合する。
+[正しさの日本語正本](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [英語通約](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)を参照できる。原文と通約の差分が新しく生じた場合は、本文の解釈を黙って統一せず、どこに差があるかを記録して再照合する。

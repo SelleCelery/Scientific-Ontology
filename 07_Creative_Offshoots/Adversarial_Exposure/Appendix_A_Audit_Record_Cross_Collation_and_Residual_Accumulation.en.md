@@ -5,7 +5,7 @@
 > Role: cross-application structural audit / residual accumulation
 > Language: English commensurated rendering; Japanese text is authoritative
 > Japanese authoritative source: [Japanese audit record](付録A_監査記録_自動運転された正しさを止めるために.ja.md)
-> Current definition owner: [Correctness, Individuality, Absence, and Cut -- the authoritative model](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md)
+> Current definition owner: [Correctness, Individuality, Absence, and Cut -- the authoritative model](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 > Related application: [Stopping Correctness on Autopilot](Stopping_Correctness_on_Autopilot.en.md)
 > Scope: correctness / action closure / authority / return / actuation / individuality / provenance / proxy return / irreversible residual
 > Authority: A record of this encounter and its residuals, not a replacement definition of the foundational model.

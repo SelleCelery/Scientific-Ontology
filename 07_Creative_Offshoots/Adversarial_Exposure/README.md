@@ -29,7 +29,7 @@
 | 自動運転された正しさを止めるために | [論考](自動運転された正しさを止めるために.ja.md) | [Essay](Stopping_Correctness_on_Autopilot.en.md) |
 | 付録A――相互照合と残差集積 | [監査記録](付録A_監査記録_自動運転された正しさを止めるために.ja.md) | [Audit record](Appendix_A_Audit_Record_Cross_Collation_and_Residual_Accumulation.en.md) |
 
-[正しさ・個性・無・切断の現在の定義owner](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [English commensuration](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md)へ戻れる。正本全文をこのフォルダへ複製しない。案内の対訳は[README.en.md](README.en.md)。
+[正しさ・個性・無・切断の現在の定義owner](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [English commensuration](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)へ戻れる。正本全文をこのフォルダへ複製しない。案内の対訳は[README.en.md](README.en.md)。
 
 論考から読んで付録へ進んでも、付録の残差から元型へ戻ってもよい。Q1–Q14は本文に残し、単一の合否や総合点へ圧縮しない。CorrectnessとAction Authorization、Action ClosureとClaim Closure、Actuate、Proxy / Successor Return、Irrecoverable Residualは、今回の接触で問われた区別・候補として保持する。
 

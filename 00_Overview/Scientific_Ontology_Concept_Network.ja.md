@@ -385,7 +385,7 @@ Sat / Truthは、存在、観測、意味、実在性の基底を置く。
 - [`Boundary Realism Principle / 境界実在性の原則`](../01_Sat_Truth/Boundary_Realism_Principle.md)
 - [`Meaning Generation Model / 意味生成モデル`](../01_Sat_Truth/Meaning_Generation_Model.md)
 - [`Boundary Epistemological Critique / 境界認識批判`](../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md)
-- [`正しさ・個性・無・切断――論理通信トポロジー`](../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [`正しさ・個性・無・切断――論理通信トポロジー`](../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 - [`Four Axioms of Existence / 存在の四大表公理`](../01_Sat_Truth/Four_Axioms_of_Existence.md)
 
 ### 6.2 Raj / Beauty ― 動態と構築
@@ -749,7 +749,7 @@ AMPとITSは、境界実在論が留保した先を、あえて記述する非�
 
 公開体系がどこで閉じていないか、どのアポリアを次に探索するか、どの形式化候補を持つかを供給することである。
 
-- [`AMP Introduction / AMP入門`](../01_Sat_Truth/AMP_Introduction.md)
+- [`AMP入門（旧稿・形成資料）`](../01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md)
 - [`Private Core Not Included`](../99_Private_Core_Not_Included/README.md)
 
 ---
@@ -774,7 +774,7 @@ AMPとITSは、境界実在論が留保した先を、あえて記述する非�
 ### 認識・意味から入る
 
 - [`Meaning Generation Model`](../01_Sat_Truth/Meaning_Generation_Model.md)
-- [`正しさ・個性・無・切断――論理通信トポロジー`](../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [`正しさ・個性・無・切断――論理通信トポロジー`](../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 - [`Entropy-Attributed Difference and Cognitive Axis Formation`](../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md)
 - [`Optional Axiom Modules as Cognitive Bridge`](../03_Tam_Goodness/Optional_Axiom_Modules_as_Cognitive_Bridge.ja.md)
 

@@ -1,7 +1,7 @@
 # 付録A　監査記録――三論点統合論考との相互照合と残差集積
 
 > Role: cross-application structural audit / residual accumulation
-> Current definition owner: [『正しさ・個性・無・切断――論理と通信トポロジーから組み立てる「正しい」の工学的定義』](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+> Current definition owner: [『正しさ・個性・無・切断――論理と通信トポロジーから組み立てる「正しい」の工学的定義』](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 > Related application: [『自動運転された正しさを止めるために――Business、自然災害認定、心の継承をめぐる構造と判断の責任』  ](自動運転された正しさを止めるために.ja.md)
 > Status: Appendix / audit record / non-canonical extension candidate
 > Scope: correctness / action closure / authority / return / actuation / individuality / provenance / proxy return / irreversible residual

@@ -8,7 +8,7 @@
 > Scope: Business / withdrawal / bodily finitude / inheritance of judgment / provenance / self-critique
 > Authority: An external-exposure essay, not a concept-definition owner or a certification of correctness.
 > Related application: [Appendix A: cross-collation and accumulated residuals](Appendix_A_Audit_Record_Cross_Collation_and_Residual_Accumulation.en.md)
-> Derivation: [The correctness model used in the accompanying audit](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md)
+> Derivation: [The correctness model used in the accompanying audit](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 
 The fact that a mechanism keeps operating is not a sufficient reason to keep it operating. Yet the more smoothly a mechanism runs, the easier it becomes to forget that distinction. If it makes a profit, the business appears successful. If a relationship continues, coordination appears to be working. If lessons are passed down, wisdom appears to have been preserved.
 

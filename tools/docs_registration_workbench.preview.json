@@ -3,15 +3,15 @@
     "schema_version": "0.3",
     "source": {
       "manifest_path": "tools/docs_manifest.yml",
-      "manifest_sha256": "f613d8efe826ea66a482671869facd11a6b1f676a492094486a3ce2215be0b50",
+      "manifest_sha256": "eef6e7d136adc3dbf1fbf3855e325bac18dc286d6ba30578dc23668c8a36fa0e",
       "graph_path": "tools/docs_graph.json",
-      "graph_sha256": "e30a629113fbe8cfb3b6c04ce45c5c80895913927469ccd4e6c4eb6312b912ac",
+      "graph_sha256": "2f6dc9a00f1d65a9620fc279b49b68f4f0eed3ca4708515770132c09f59c8a32",
       "revision_proposals_path": "tools/docs_revision_proposals.yml",
       "revision_proposals_sha256": "e3854091b43f8f84de454861a30c69a6a10185d87652f6a905c5f3d166e3d564",
       "preview_contract": "manifest-backed Developer read model; browser writes no canonical YAML"
     },
     "summary": {
-      "provisional_documents": 153,
+      "provisional_documents": 159,
       "registered_documents": 30,
       "registered_revision_proposals": 28
     },
@@ -624,81 +624,6 @@
         }
       },
       {
-        "path": "01_Sat_Truth/AMP_Introduction.md",
-        "doc_id": "01_sat_truth_amp_introduction",
-        "baseline": {
-          "path": "01_Sat_Truth/AMP_Introduction.md",
-          "doc_id": "01_sat_truth_amp_introduction",
-          "document_type": "assertion_document",
-          "title_ja": "AMP入門",
-          "title_en": "AMP Introduction",
-          "layer": "01_Sat_Truth",
-          "status": "Introduction",
-          "scope": "AMP",
-          "public_profile": "P1-P2",
-          "state": "public",
-          "registration_state": "provisional",
-          "role_ja": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
-          "role_en": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible",
-          "language_relation": {
-            "language": "ja+en",
-            "role": "integrated_japanese_authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
-            "authoritative_path": "01_Sat_Truth/AMP_Introduction.md"
-          },
-          "document_role": "theory_model",
-          "catalog_document": true,
-          "assessment": {
-            "applicability": "current_claim",
-            "review_state": "unreviewed",
-            "protocol": {
-              "id": "claim-classification-pilot",
-              "revision": "2026-08-23-b"
-            }
-          },
-          "discovery": {
-            "topics": [
-              "boundary",
-              "epistemology",
-              "meaning",
-              "ethics"
-            ],
-            "aliases": {
-              "ja": [
-                "AMP"
-              ],
-              "en": [
-                "AMP"
-              ]
-            },
-            "reader_questions": {
-              "ja": [
-                "AMPとは何か",
-                "根源的実体とは何か",
-                "精神と自然はどう分離するか",
-                "観測はなぜ分離と接触なのか",
-                "AMPは存在境界論とどう接続するか"
-              ],
-              "en": [
-                "What is AMP?",
-                "What is the primordial entity?",
-                "How are mind and nature separated?",
-                "Why is observation both separation and contact?",
-                "How does AMP connect to Scientific Ontology?"
-              ]
-            },
-            "entry_level": "foundation",
-            "searchable": true,
-            "visibility": "secondary",
-            "primary_question": {
-              "ja": null,
-              "en": null
-            }
-          }
-        }
-      },
-      {
         "path": "01_Sat_Truth/Boundary_Epistemological_Critique.en.md",
         "doc_id": "boundary_epistemological_critique_en",
         "baseline": {
@@ -907,56 +832,6 @@
         }
       },
       {
-        "path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
-        "doc_id": "01_sat_truth_correctness_individuality_absence_and_cut_en",
-        "baseline": {
-          "path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
-          "doc_id": "01_sat_truth_correctness_individuality_absence_and_cut_en",
-          "document_type": "assertion_document",
-          "title_ja": "正しさ・個性・無・切断",
-          "title_en": "Correctness, Individuality, Absence, and Cut",
-          "layer": "01_Sat_Truth",
-          "status": "Foundational epistemic model / active",
-          "scope": "",
-          "public_profile": "",
-          "state": "public",
-          "registration_state": "provisional",
-          "role_ja": "Correctness, Individuality, Absence, and Cut",
-          "role_en": "Correctness, Individuality, Absence, and Cut",
-          "language_relation": {
-            "language": "en",
-            "role": "commensuration",
-            "counterpart_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
-            "coverage": "full",
-            "authoritative_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
-          },
-          "document_role": "theory_model",
-          "catalog_document": true,
-          "assessment": {
-            "applicability": "commensuration_only",
-            "review_state": "unreviewed"
-          },
-          "discovery": {
-            "primary_question": {
-              "ja": null,
-              "en": null
-            },
-            "topics": [],
-            "aliases": {
-              "ja": [],
-              "en": []
-            },
-            "reader_questions": {
-              "ja": [],
-              "en": []
-            },
-            "searchable": true,
-            "visibility": "canonical",
-            "entry_level": ""
-          }
-        }
-      },
-      {
         "path": "01_Sat_Truth/Four_Axioms_of_Existence.md",
         "doc_id": "01_sat_truth_four_axioms_of_existence",
         "baseline": {
@@ -1090,10 +965,415 @@
         }
       },
       {
-        "path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+        "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
+        "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
+          "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
+          "document_type": "research_note",
+          "title_ja": "応用形而上学体系　概説",
+          "title_en": "Overview of the Applied Metaphysics System",
+          "layer": "05_Research_Notes/Metaphysical_Approach",
+          "status": "Research overview / draft / v6 transition preview / non-canonical",
+          "state": "public",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
+        "doc_id": "01_sat_truth_amp_introduction",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
+          "doc_id": "01_sat_truth_amp_introduction",
+          "document_type": "assertion_document",
+          "title_ja": "AMP入門",
+          "title_en": "AMP Introduction",
+          "layer": "01_Sat_Truth",
+          "status": "Introduction",
+          "scope": "AMP",
+          "public_profile": "P1-P2",
+          "state": "legacy",
+          "registration_state": "provisional",
+          "role_ja": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
+          "role_en": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible",
+          "language_relation": {
+            "language": "ja+en",
+            "role": "integrated_japanese_authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable",
+            "protocol": {
+              "id": "claim-classification-pilot",
+              "revision": "2026-08-23-b"
+            }
+          },
+          "discovery": {
+            "topics": [
+              "boundary",
+              "epistemology",
+              "meaning",
+              "ethics"
+            ],
+            "aliases": {
+              "ja": [
+                "AMP"
+              ],
+              "en": [
+                "AMP"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "AMPとは何か",
+                "根源的実体とは何か",
+                "精神と自然はどう分離するか",
+                "観測はなぜ分離と接触なのか",
+                "AMPは存在境界論とどう接続するか"
+              ],
+              "en": [
+                "What is AMP?",
+                "What is the primordial entity?",
+                "How are mind and nature separated?",
+                "Why is observation both separation and contact?",
+                "How does AMP connect to Scientific Ontology?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "secondary",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+        "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+          "document_type": "research_record",
+          "title_ja": "生成形而上学の形成史",
+          "title_en": "Formation History of Generative Metaphysics",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
+        "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
+          "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
+          "document_type": "research_note",
+          "title_ja": "応用形而上学体系　概説",
+          "title_en": "Overview of the Applied Metaphysics System",
+          "layer": "05_Research_Notes/Metaphysical_Approach",
+          "status": "Research overview / draft / v6 transition preview / non-canonical",
+          "state": "public",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
+        "doc_id": "01_sat_truth_applied_metaphysics_generative_record_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
+          "doc_id": "01_sat_truth_applied_metaphysics_generative_record_ja",
+          "document_type": "assertion_document",
+          "title_ja": "応用形而上学体系・生成記録稿",
+          "title_en": "Applied Metaphysics System: Generative Record",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
+          },
+          "document_role": "theory_model",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
+        "doc_id": "01_sat_truth_applied_metaphysics_commentary_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
+          "doc_id": "01_sat_truth_applied_metaphysics_commentary_ja",
+          "document_type": "research_note",
+          "title_ja": "応用形而上学体系・解説書",
+          "title_en": "Applied Metaphysics System: Commentary",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
+        "doc_id": "01_sat_truth_correctness_individuality_absence_and_cut_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
+          "doc_id": "01_sat_truth_correctness_individuality_absence_and_cut_en",
+          "document_type": "assertion_document",
+          "title_ja": "正しさ・個性・無・切断",
+          "title_en": "Correctness, Individuality, Absence, and Cut",
+          "layer": "01_Sat_Truth",
+          "status": "Foundational epistemic model / active",
+          "scope": "",
+          "public_profile": "",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "Correctness, Individuality, Absence, and Cut",
+          "role_en": "Correctness, Individuality, Absence, and Cut",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
+          },
+          "document_role": "theory_model",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "searchable": true,
+            "visibility": "canonical",
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
+        "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
+          "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+          "document_type": "research_record",
+          "title_ja": "監査と計算哲学の形成史",
+          "title_en": "Formation History of Audit and Computational Philosophy",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md",
+        "doc_id": "01_sat_truth_proposition_alpha_beta_audit_interpretation_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md",
+          "doc_id": "01_sat_truth_proposition_alpha_beta_audit_interpretation_ja",
+          "document_type": "research_note",
+          "title_ja": "命題体系のαβ監査・計算と読み方",
+          "title_en": "Proposition-System Alpha Beta Audit: Computation and Reading",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
         "doc_id": "correctness_individuality_absence_and_cut",
         "baseline": {
-          "path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+          "path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
           "doc_id": "correctness_individuality_absence_and_cut",
           "document_type": "assertion_document",
           "title_ja": "正しさ・個性・無・切断",
@@ -1109,9 +1389,9 @@
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
             "coverage": "full",
-            "authoritative_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
           },
           "document_role": "theory_model",
           "catalog_document": true,
@@ -1139,6 +1419,46 @@
             },
             "searchable": true,
             "visibility": "canonical",
+            "entry_level": ""
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md",
+        "doc_id": "01_sat_truth_between_analysis_and_generation_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md",
+          "doc_id": "01_sat_truth_between_analysis_and_generation_ja",
+          "document_type": "root_document",
+          "title_ja": "分析と生成のあいだ・存在境界と体系の展開",
+          "title_en": "Between Analysis and Generation",
+          "layer": "01_Sat_Truth",
+          "status": "Draft / placement under review",
+          "state": "planned",
+          "registration_state": "provisional",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": null,
+            "coverage": "not_applicable",
+            "authoritative_path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
             "entry_level": ""
           }
         }
@@ -5113,46 +5433,6 @@
         }
       },
       {
-        "path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
-        "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
-        "baseline": {
-          "path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
-          "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
-          "document_type": "research_note",
-          "title_ja": "応用形而上学体系　概説",
-          "title_en": "Overview of the Applied Metaphysics System",
-          "layer": "05_Research_Notes/Metaphysical_Approach",
-          "status": "Research overview / draft / v6 transition preview / non-canonical",
-          "state": "public",
-          "registration_state": "provisional",
-          "language_relation": {
-            "language": "en",
-            "role": "commensuration",
-            "counterpart_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
-            "coverage": "full",
-            "authoritative_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
-          },
-          "document_role": "research_note",
-          "catalog_document": true,
-          "assessment": {
-            "applicability": "commensuration_only",
-            "review_state": "unreviewed"
-          },
-          "discovery": {
-            "topics": [],
-            "aliases": {
-              "ja": [],
-              "en": []
-            },
-            "reader_questions": {
-              "ja": [],
-              "en": []
-            },
-            "entry_level": ""
-          }
-        }
-      },
-      {
         "path": "05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Alpha_Audit_Structural_Specification_and_Computer_LLM_Division_of_Labor.en.md",
         "doc_id": "05_research_notes_metaphysical_approach_alpha_audit_structure_en",
         "baseline": {
@@ -5971,46 +6251,6 @@
             "counterpart_path": "05_Research_Notes/Metaphysical_Approach/Historical_Computation_Structure_in_Scientific_Ontology.en.md",
             "coverage": "full",
             "authoritative_path": "05_Research_Notes/Metaphysical_Approach/存在境界論的歴史計算構造.ja.md"
-          },
-          "document_role": "research_note",
-          "catalog_document": true,
-          "assessment": {
-            "applicability": "current_claim",
-            "review_state": "unreviewed"
-          },
-          "discovery": {
-            "topics": [],
-            "aliases": {
-              "ja": [],
-              "en": []
-            },
-            "reader_questions": {
-              "ja": [],
-              "en": []
-            },
-            "entry_level": ""
-          }
-        }
-      },
-      {
-        "path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
-        "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
-        "baseline": {
-          "path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
-          "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
-          "document_type": "research_note",
-          "title_ja": "応用形而上学体系　概説",
-          "title_en": "Overview of the Applied Metaphysics System",
-          "layer": "05_Research_Notes/Metaphysical_Approach",
-          "status": "Research overview / draft / v6 transition preview / non-canonical",
-          "state": "public",
-          "registration_state": "provisional",
-          "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
-            "counterpart_path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
-            "coverage": "full",
-            "authoritative_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
           },
           "document_role": "research_note",
           "catalog_document": true,

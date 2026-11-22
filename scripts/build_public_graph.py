@@ -21,13 +21,25 @@ def load_json(path: Path) -> Any:
 
 
 def public_projection(graph: dict[str, Any]) -> dict[str, Any]:
+    """Publish registered graph nodes; keep unregistered observations in the audit graph.
+
+    ``observed_document`` nodes are diagnostic discoveries, not manifest-backed
+    publication decisions. Exclude both those nodes and their incident edges
+    from the public projection, while leaving the canonical graph untouched.
+    """
+    nodes = [n for n in graph.get("nodes", []) if n.get("type") != "observed_document"]
+    allowed_ids = {n.get("id") for n in nodes}
+    edges = [
+        e for e in graph.get("edges", [])
+        if e.get("from") in allowed_ids and e.get("to") in allowed_ids
+    ]
     return {
         "schema_version": graph.get("schema_version"),
         "public_graph_contract_version": "1.0",
         "principles": graph.get("principles", []),
         "relation_types": graph.get("relation_types", {}),
-        "nodes": graph.get("nodes", []),
-        "edges": graph.get("edges", []),
+        "nodes": nodes,
+        "edges": edges,
     }
 
 

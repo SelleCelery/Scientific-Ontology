@@ -56,7 +56,7 @@ AMP / ITS は、こうした仮説の形成起源または高強度モデルと�
 - [`../../02_Raj_Beauty/Scientific_Ontology_and_Science.md`](../../02_Raj_Beauty/Scientific_Ontology_and_Science.md)
 - [`../../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md`](../../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)
 - [`../../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.ja.md`](../../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.ja.md)
-- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 
 - 標準科学語彙の定義を上書きしない。
 - 構造アナロジー、存在論的再解釈、形式化候補、物理主張候補を区別する。
@@ -166,7 +166,7 @@ Upstream:
 - [`../../02_Raj_Beauty/Scientific_Ontology_and_Science.md`](../../02_Raj_Beauty/Scientific_Ontology_and_Science.md)
 - [`../../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md`](../../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)
 - [`../../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.en.md`](../../90_Repository_Governance/Assessment/Repository_Assessment_Protocol.en.md)
-- [`../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md`](../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md)
+- [`../../01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md`](../../01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 
 - Do not overwrite standard scientific definitions.
 - Distinguish structural analogy, ontological reinterpretation, formalization candidates, and physical-claim candidates.

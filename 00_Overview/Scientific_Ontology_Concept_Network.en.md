@@ -750,7 +750,7 @@ Their role is not to confer authority upon public documents.
 
 Their role is to supply where the public framework remains open, which aporia should be explored next, and which candidates for formalization remain available.
 
-- [`AMP Introduction`](../01_Sat_Truth/AMP_Introduction.md)
+- [`AMP Introduction (historical source)`](../01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md)
 - [`Private Core Not Included`](../99_Private_Core_Not_Included/README.md)
 
 ---

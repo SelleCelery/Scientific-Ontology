@@ -2,7 +2,7 @@
   "schema_version": "0.2",
   "search_spec_version": "0.2",
   "source": {
-    "manifest_sha256": "f613d8efe826ea66a482671869facd11a6b1f676a492094486a3ce2215be0b50",
+    "manifest_sha256": "eef6e7d136adc3dbf1fbf3855e325bac18dc286d6ba30578dc23668c8a36fa0e",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "coverage": "role-aware-current-inventory",
     "visibility_profile": "public"
@@ -1403,274 +1403,6 @@
       }
     },
     {
-      "id": "01_sat_truth_amp_introduction",
-      "id_source": "explicit",
-      "path": "01_Sat_Truth/AMP_Introduction.md",
-      "title": {
-        "ja": "AMP入門",
-        "en": "AMP Introduction"
-      },
-      "layer": "01_Sat_Truth",
-      "document_type": "assertion_document",
-      "status": "Introduction",
-      "state": "public",
-      "registration_state": "provisional",
-      "scope": "AMP",
-      "role": {
-        "ja": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
-        "en": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible"
-      },
-      "language_relation": {
-        "language": "ja+en",
-        "role": "integrated_japanese_authoritative",
-        "counterpart_path": null,
-        "coverage": "not_applicable",
-        "authoritative_path": "01_Sat_Truth/AMP_Introduction.md"
-      },
-      "document_role": "theory_model",
-      "assessment_summary": {
-        "status": "unreviewed",
-        "applicability": "current_claim",
-        "unresolved": []
-      },
-      "artifact_relations": [],
-      "discovery": {
-        "topics": [
-          "boundary",
-          "epistemology",
-          "meaning",
-          "ethics"
-        ],
-        "searchable": true,
-        "visibility": "secondary",
-        "aliases": {
-          "ja": [
-            "AMP"
-          ],
-          "en": [
-            "AMP"
-          ]
-        },
-        "reader_questions": {
-          "ja": [
-            "AMPとは何か",
-            "根源的実体とは何か",
-            "精神と自然はどう分離するか",
-            "観測はなぜ分離と接触なのか",
-            "AMPは存在境界論とどう接続するか"
-          ],
-          "en": [
-            "What is AMP?",
-            "What is the primordial entity?",
-            "How are mind and nature separated?",
-            "Why is observation both separation and contact?",
-            "How does AMP connect to Scientific Ontology?"
-          ]
-        },
-        "entry_level": "foundation"
-      },
-      "concepts": {
-        "owned": [],
-        "imports": [],
-        "exports": []
-      },
-      "relations": {
-        "related": [],
-        "tests": [],
-        "returns_to": [],
-        "delegates": []
-      },
-      "search_fields": {
-        "title": [
-          {
-            "lang": "ja",
-            "text": "AMP入門",
-            "normalized": "amp入門",
-            "compact": "amp入門"
-          },
-          {
-            "lang": "en",
-            "text": "AMP Introduction",
-            "normalized": "amp introduction",
-            "compact": "ampintroduction"
-          }
-        ],
-        "owned_concept": [],
-        "aliases": [
-          {
-            "lang": "ja",
-            "text": "AMP",
-            "normalized": "amp",
-            "compact": "amp"
-          },
-          {
-            "lang": "en",
-            "text": "AMP",
-            "normalized": "amp",
-            "compact": "amp"
-          }
-        ],
-        "topics": [
-          {
-            "lang": "und",
-            "text": "boundary",
-            "normalized": "boundary",
-            "compact": "boundary"
-          },
-          {
-            "lang": "ja",
-            "text": "境界",
-            "normalized": "境界",
-            "compact": "境界"
-          },
-          {
-            "lang": "en",
-            "text": "Boundary",
-            "normalized": "boundary",
-            "compact": "boundary"
-          },
-          {
-            "lang": "und",
-            "text": "epistemology",
-            "normalized": "epistemology",
-            "compact": "epistemology"
-          },
-          {
-            "lang": "ja",
-            "text": "認識論",
-            "normalized": "認識論",
-            "compact": "認識論"
-          },
-          {
-            "lang": "en",
-            "text": "Epistemology",
-            "normalized": "epistemology",
-            "compact": "epistemology"
-          },
-          {
-            "lang": "und",
-            "text": "meaning",
-            "normalized": "meaning",
-            "compact": "meaning"
-          },
-          {
-            "lang": "ja",
-            "text": "意味",
-            "normalized": "意味",
-            "compact": "意味"
-          },
-          {
-            "lang": "en",
-            "text": "Meaning",
-            "normalized": "meaning",
-            "compact": "meaning"
-          },
-          {
-            "lang": "und",
-            "text": "ethics",
-            "normalized": "ethics",
-            "compact": "ethics"
-          },
-          {
-            "lang": "ja",
-            "text": "倫理",
-            "normalized": "倫理",
-            "compact": "倫理"
-          },
-          {
-            "lang": "en",
-            "text": "Ethics",
-            "normalized": "ethics",
-            "compact": "ethics"
-          }
-        ],
-        "reader_questions": [
-          {
-            "lang": "ja",
-            "text": "AMPとは何か",
-            "normalized": "ampとは何か",
-            "compact": "ampとは何か"
-          },
-          {
-            "lang": "ja",
-            "text": "根源的実体とは何か",
-            "normalized": "根源的実体とは何か",
-            "compact": "根源的実体とは何か"
-          },
-          {
-            "lang": "ja",
-            "text": "精神と自然はどう分離するか",
-            "normalized": "精神と自然はどう分離するか",
-            "compact": "精神と自然はどう分離するか"
-          },
-          {
-            "lang": "ja",
-            "text": "観測はなぜ分離と接触なのか",
-            "normalized": "観測はなぜ分離と接触なのか",
-            "compact": "観測はなぜ分離と接触なのか"
-          },
-          {
-            "lang": "ja",
-            "text": "AMPは存在境界論とどう接続するか",
-            "normalized": "ampは存在境界論とどう接続するか",
-            "compact": "ampは存在境界論とどう接続するか"
-          },
-          {
-            "lang": "en",
-            "text": "What is AMP?",
-            "normalized": "what is amp",
-            "compact": "whatisamp"
-          },
-          {
-            "lang": "en",
-            "text": "What is the primordial entity?",
-            "normalized": "what is the primordial entity",
-            "compact": "whatistheprimordialentity"
-          },
-          {
-            "lang": "en",
-            "text": "How are mind and nature separated?",
-            "normalized": "how are mind and nature separated",
-            "compact": "howaremindandnatureseparated"
-          },
-          {
-            "lang": "en",
-            "text": "Why is observation both separation and contact?",
-            "normalized": "why is observation both separation and contact",
-            "compact": "whyisobservationbothseparationandcontact"
-          },
-          {
-            "lang": "en",
-            "text": "How does AMP connect to Scientific Ontology?",
-            "normalized": "how does amp connect to scientific ontology",
-            "compact": "howdoesampconnecttoscientificontology"
-          }
-        ],
-        "role": [
-          {
-            "lang": "ja",
-            "text": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
-            "normalized": "存在境界論 scientific ontology の形而上学的基礎として amp を紹介する公開用入門である",
-            "compact": "存在境界論scientificontologyの形而上学的基礎としてampを紹介する公開用入門である"
-          },
-          {
-            "lang": "en",
-            "text": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible",
-            "normalized": "it is a conceptual foundation for asking how existence observation meaning ethics and boundary become possible",
-            "compact": "itisaconceptualfoundationforaskinghowexistenceobservationmeaningethicsandboundarybecomepossible"
-          }
-        ],
-        "scope": [
-          {
-            "lang": "und",
-            "text": "AMP",
-            "normalized": "amp",
-            "compact": "amp"
-          }
-        ]
-      }
-    },
-    {
       "id": "01_sat_truth_boundary_realism_principle",
       "id_source": "explicit",
       "path": "01_Sat_Truth/Boundary_Realism_Principle.md",
@@ -1723,8 +1455,8 @@
       },
       "relations": {
         "related": [
-          "01_Sat_Truth/AMP_Introduction.md",
-          "01_Sat_Truth/Four_Axioms_of_Existence.md"
+          "01_Sat_Truth/Four_Axioms_of_Existence.md",
+          "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
         ],
         "tests": [],
         "returns_to": [],
@@ -1776,7 +1508,7 @@
     {
       "id": "01_sat_truth_correctness_individuality_absence_and_cut_en",
       "id_source": "explicit",
-      "path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+      "path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
       "title": {
         "ja": "正しさ・個性・無・切断",
         "en": "Correctness, Individuality, Absence, and Cut"
@@ -1794,9 +1526,9 @@
       "language_relation": {
         "language": "en",
         "role": "commensuration",
-        "counterpart_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+        "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
         "coverage": "full",
-        "authoritative_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
+        "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
       },
       "document_role": "theory_model",
       "assessment_summary": {
@@ -9300,7 +9032,7 @@
     {
       "id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
       "id_source": "explicit",
-      "path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
+      "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
       "title": {
         "ja": "応用形而上学体系　概説",
         "en": "Overview of the Applied Metaphysics System"
@@ -9318,9 +9050,9 @@
       "language_relation": {
         "language": "en",
         "role": "commensuration",
-        "counterpart_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
+        "counterpart_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
         "coverage": "full",
-        "authoritative_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+        "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
       },
       "document_role": "research_note",
       "assessment_summary": {
@@ -9380,7 +9112,7 @@
     {
       "id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
       "id_source": "explicit",
-      "path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md",
+      "path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md",
       "title": {
         "ja": "応用形而上学体系　概説",
         "en": "Overview of the Applied Metaphysics System"
@@ -9398,9 +9130,9 @@
       "language_relation": {
         "language": "ja",
         "role": "authoritative",
-        "counterpart_path": "05_Research_Notes/Metaphysical_Approach/Applied_Metaphysics_System_Overview.en.md",
+        "counterpart_path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
         "coverage": "full",
-        "authoritative_path": "05_Research_Notes/Metaphysical_Approach/応用形而上学体系_概説書_検討稿.ja.md"
+        "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
       },
       "document_role": "research_note",
       "assessment_summary": {
@@ -21467,7 +21199,7 @@
     {
       "id": "correctness_individuality_absence_and_cut",
       "id_source": "explicit",
-      "path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
+      "path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md",
       "title": {
         "ja": "正しさ・個性・無・切断",
         "en": "Correctness, Individuality, Absence, and Cut"
@@ -21485,9 +21217,9 @@
       "language_relation": {
         "language": "ja",
         "role": "authoritative",
-        "counterpart_path": "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md",
+        "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md",
         "coverage": "full",
-        "authoritative_path": "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
+        "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
       },
       "document_role": "theory_model",
       "assessment_summary": {
