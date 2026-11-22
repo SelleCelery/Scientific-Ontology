@@ -95,6 +95,26 @@ details{font-size:12px;color:#53677c}details>summary{cursor:pointer;font-weight:
 .matrix-table{min-width:425px}.matrix-table tbody tr{cursor:pointer}.matrix-table tbody tr:hover{background:#31536c}
 @media(max-width:1350px){.model-strip{grid-template-columns:minmax(120px,.8fr) minmax(200px,1.3fr) minmax(165px,1fr) minmax(150px,1fr);gap:7px}.model-title strong{font-size:11px}.model-title small{font-size:9px}.model-strip-info{font-size:9px}}
 @media(max-height:800px){.lower-screen{grid-template-rows:54px 82px 46px 110px minmax(0,1fr) 17px;gap:7px;padding-bottom:9px}.model-strip{padding:4px 9px}.model-presets button{padding:3px 7px}.metric-card{padding:8px 11px}.metric-card .m-main{font-size:clamp(17px,2vw,27px)}.rail-fields{margin-top:1px}}
+
+/* Direct α prerequisites on the cut map, distinct from β-wide candidates. */
+.dot.prerequisite{background:#5baee8;outline:1px solid #a5d6ff;outline-offset:0;position:relative;z-index:1}
+.dot.prerequisite:hover{background:#82c8fa}
+/* Three-metric rankings: measured X, rootness 1/H, and exploratory X/H. */
+.ranking-controls{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1.25fr) minmax(0,.73fr) auto;align-items:end;gap:6px;margin:7px 0 3px}
+.ranking-controls label{display:flex;flex-direction:column;gap:2px;color:#a9c5d7;font-size:10px;min-width:0}
+.ranking-controls select{width:100%;min-width:0;height:29px;border:1px solid #6a91a8;border-radius:5px;background:#dfedf4;color:#1a3c50;padding:3px 4px;font-size:11px}
+.ranking-controls button{height:29px;border:1px solid #6ba99c;background:#296e68;border-radius:5px;color:#fff;white-space:nowrap;padding:3px 7px;font-size:10px}
+.ranking-controls button:hover{background:#35857d}
+.ranking-scroll{overflow:auto;flex:1;min-height:0;margin-top:5px}
+.ranking-table{min-width:415px;font-size:11px}
+.ranking-table th,.ranking-table td{padding:5px 4px}
+.ranking-table th:first-child,.ranking-table td:first-child{text-align:right}
+.ranking-table th:nth-child(2),.ranking-table td:nth-child(2){text-align:left}
+.ranking-table td:nth-child(5),.ranking-table td:nth-child(6){color:#b8dfd8}
+.ranking-table tr.ranking-focused{background:#315d74;outline:1px solid #75bbc5;outline-offset:-1px}
+.ranking-table tr.ranking-focused td:nth-child(3){font-weight:800;color:#f5fdf4}
+#rankingSelectedSummary{font-size:10px}
+@media(max-width:1350px){.ranking-controls{grid-template-columns:1fr 1fr auto;gap:5px}.ranking-controls label:first-child{grid-column:1/2}.ranking-controls label:nth-child(2){grid-column:2/3}.ranking-controls label:nth-child(3){grid-column:1/2}.ranking-controls button{grid-column:3;grid-row:1/3;align-self:end}}
 </style>
 </head>
 <body>
@@ -158,15 +178,21 @@ details{font-size:12px;color:#53677c}details>summary{cursor:pointer;font-weight:
     <div id="modelStripInfo" class="model-strip-info" aria-live="polite">全終端への接続で、拡張後のΣXと切断損失を比較します。</div>
   </div>
   <div class="metric-deck"><div class="metric-card"><div class="m-title">α｜成立条件が残る命題</div><div id="liveNum" class="m-main">—</div><div id="liveDetail" class="m-sub"></div></div><div class="metric-card"><div class="m-title">α｜切断で失われる命題</div><div id="deadNum" class="m-main">—</div><div id="deadDetail" class="m-sub"></div></div><div class="metric-card"><div class="m-title">β｜体系の総エントロピー ΣH</div><div id="entropyAfter" class="m-main">—</div><div id="entropyDetail" class="m-sub"></div></div><div class="metric-card"><div class="m-title">β｜拡張体系の総エクセルギー ΣX</div><div id="exergyAfter" class="m-main">—</div><div id="exergyDetail" class="m-sub"></div><div id="xProjection" class="x-projection"></div></div></div>
- <div class="landscape"><section class="heatmap-panel"><div class="area-head"><strong>465命題の生存・失効マップ</strong><small>横方向は各巻の命題順</small></div><div class="swatches"><span><b style="background:#269a82"></b>成立条件を保持</span><span><b style="background:#ef7f8f"></b>切断により条件喪失</span><span><b style="background:#f9c86d"></b>選択命題</span></div><div id="bookGrid" class="book-grid scrollbar"></div><div class="book-bottom">各マスは一命題です。クリックすると切断対象を切り替えます。「生存」は登録した前提が残ることを表し、数学的な真偽ではありません。</div></section>
- <aside class="lost-panel"><div class="side-tabs" role="group" aria-label="下段の情報切替"><button type="button" data-side-tab="compare" aria-pressed="true">任意命題の比較 <span id="compareCount">4</span></button><button type="button" data-side-tab="lost" aria-pressed="false">失効リスト</button><button type="button" data-side-tab="matrix" aria-pressed="false">x別・順位</button></div>
+ <div class="landscape"><section class="heatmap-panel"><div class="area-head"><strong>465命題の生存・失効マップ</strong><small>横方向は各巻の命題順</small></div><div class="swatches"><span><b style="background:#269a82"></b>成立条件を保持</span><span><b style="background:#ef7f8f"></b>切断により条件喪失</span><span><b style="background:#f9c86d"></b>選択命題</span><span><b style="background:#5baee8"></b><span id="prereqMapCount">α直接前提</span></span></div><div id="bookGrid" class="book-grid scrollbar"></div><div class="book-bottom">各マスは一命題です。クリックで対象を切り替えます。青は選択命題が参照するαの直接前提（定理のみ）。βの広め採録・上流全体は青に含めません。色は数学的な真偽ではありません。</div></section>
+ <aside class="lost-panel"><div class="side-tabs" role="group" aria-label="下段の情報切替"><button type="button" data-side-tab="compare" aria-pressed="true">任意命題の比較 <span id="compareCount">4</span></button><button type="button" data-side-tab="lost" aria-pressed="false">失効リスト</button><button type="button" data-side-tab="matrix" aria-pressed="false">指標ランキング</button></div>
 <div class="tabbody" id="lostTab" hidden><div class="area-head"><strong>失われる命題</strong><small>αのAND参照モデル</small></div><div class="loss-hero" id="lossCount">— <span>／465</span></div><div class="lost-summary" id="lossSummary"></div><div id="lostList" class="cut-list scrollbar"></div></div>
 <div class="tabbody" id="compareTab"><div class="compare-controls"><select id="comparePick" aria-label="比較に追加する命題"></select><button id="compareAdd" type="button">＋追加</button></div>
 <div class="compare-scroll scrollbar"><table class="compare-table"><thead><tr><th>命題</th><th>H</th><th>X拡張</th><th>到達終端</th><th>失効</th><th>ΔΣH</th><th>ΔΣX拡張</th><th>除外</th></tr></thead><tbody id="comparisonBody"></tbody></table></div>
 <p class="compare-note" id="comparisonScope"></p></div>
- <div class="tabbody" id="matrixTab" hidden><div class="area-head"><strong>対象命題の x 別比較</strong><small>順位はΔΣXの損失順</small></div>
-   <div class="compare-scroll scrollbar"><table class="compare-table matrix-table"><thead><tr><th>接続</th><th>x</th><th>拡張ΣX</th><th>切断後ΣX</th><th>損失</th><th>順位</th></tr></thead><tbody id="matrixBody"></tbody></table></div>
-   <p id="matrixNote" class="compare-note">同じαの切断を、異なる仮想空間で測定します。</p>
+ <div class="tabbody" id="matrixTab" hidden><div class="area-head"><strong>全465命題の指標ランキング</strong><small id="rankingSelectedSummary">対象命題の順位：—</small></div>
+   <div class="ranking-controls">
+    <label>指標<select id="rankMetric" aria-label="ランキングの評価指標"><option value="X">X｜後続導出性能</option><option value="root">1/H｜根源性</option><option value="ratio">X/H｜定理化コスパ</option></select></label>
+    <label>接続条件<select id="rankModel" aria-label="ランキングの接続条件"><option value="C1">C1｜独立終端</option><option value="C2">C2｜共有終端</option></select></label>
+    <label>表示<select id="rankLimit" aria-label="ランキングの表示件数"><option value="25">上位25</option><option value="50">上位50</option><option value="465">全465</option></select></label>
+    <button type="button" id="rankJump">対象命題へ</button>
+   </div>
+   <div class="ranking-scroll scrollbar" id="rankingScroll"><table class="compare-table ranking-table"><thead><tr><th>順位</th><th>命題</th><th>指標値</th><th>H</th><th>X(C1)</th><th>X(C2)</th></tr></thead><tbody id="rankBody"></tbody></table></div>
+   <p id="rankingNote" class="compare-note">xは上段の追加仮想ノード数を使用。数値は仮設的な参照グラフ上の比較です。</p>
  </div></aside></div>
  <div class="simfooter" id="footerNote">γは命題の接続指標の試作で、真理値ではありません。N=0では Z=∞、閾値以下は無扱いとしてαの失効を伝播します。ΣHは465命題の暫定経路数。ΣXは記録参照に仮想終端を追加したモデル値です（Hには仮想ノードを算入しません）。</div>
 </section>
@@ -227,6 +253,19 @@ function simCut(id){const dead=descendantsAlpha(id);const h=betaValuesAfterCut(d
 function setDelta(id,base,after,unit){const delta=after-base;const tr=$(id);tr.replaceChildren();const a=document.createElement('span');a.textContent='切断前 '+fmt(base)+' '+unit+' → ';tr.append(a);const b=document.createElement('span');b.className='delta '+(delta<0?'negative':delta>0?'positive':'zero');b.textContent=(delta>0?'+':'')+fmt(delta)+' '+unit+'（'+(delta===0?'変化なし':(base===0?'新規':(delta<0?'−':'+')+pct(Math.abs(delta),base)))+'）';tr.append(b)}
 function makeHeatmap(){const host=$('bookGrid');host.replaceChildren();for(let b=1;b<=13;b++){const arr=PROPS.filter(p=>p.book===b),row=document.createElement('div');row.className='book-row';row.dataset.book=String(b);const label=document.createElement('div');label.className='book-label';label.textContent=`第${BOOKNAMES[b]}巻`;const squares=document.createElement('div');squares.className='squares';squares.style.gridTemplateColumns=`repeat(${arr.length},minmax(0,1fr))`;
  for(const p of arr){const cell=document.createElement('button');cell.type='button';cell.className='dot';cell.dataset.id=p.id;cell.title=p.id+'  '+(p.ja||p.en);cell.setAttribute('aria-label',p.id+'へ切替');cell.addEventListener('click',()=>setSelected(p.id));squares.append(cell)}const count=document.createElement('div');count.className='book-numbers';count.dataset.counter=String(b);row.append(label,squares,count);host.append(row)}}
+// A blue cell marks only a directly recorded alpha premise of the selected proposition.
+// Wide beta concept links and transitive ancestors are intentionally not merged here.
+function markDirectAlphaPremises(p){
+ const direct=new Set(alphaParents[p.id]);
+ for(const cell of document.querySelectorAll('#bookGrid .dot')){
+  const id=cell.dataset.id,isPremise=direct.has(id),isFocus=id===p.id;
+  cell.classList.toggle('prerequisite',isPremise&&!isFocus);
+  cell.title=id+' '+(BYID[id].ja||BYID[id].en)+(isFocus?' [選択命題]':isPremise?' [αの直接前提]':'');
+  cell.setAttribute('aria-label',id+(isFocus?' 選択命題':isPremise?' αの直接前提':'')+'へ切替');
+ }
+ setText('prereqMapCount',`α直接前提 ${direct.size}件`);
+}
+
 function renderSimulation(p){setText('bottomId',p.id);const out=simCut(p.id);if(out.dead.size!==p.lost)console.error('α loss mismatch',p.id,out.dead.size,p.lost);setText('liveNum',fmt(out.alive)+' / 465');setText('deadNum',fmt(out.dead.size)+' / 465');setText('entropyAfter',fmt(out.h));setText('exergyAfter',fmt(out.x));setDelta('liveDetail',465,out.alive,'命題');setDelta('deadDetail',0,out.dead.size,'命題');setDelta('entropyDetail',BASE_H,out.h,'経路');setDelta('exergyDetail',BASE_X,out.x,'到達組');setText('lossCount',fmt(out.dead.size)+' / 465');setText('lossSummary',`選択した ${p.id} と、その命題を登録済みの前提として使う下流命題が、AND参照モデル内で成立条件を失います。数学的な導出不能の証明ではありません。`);
  for(const r of document.querySelectorAll('.book-row')){const b=Number(r.dataset.book);const arr=PROPS.filter(p=>p.book===b);const lost=arr.filter(q=>out.dead.has(q.id)).length;r.querySelector('[data-counter]').textContent=(arr.length-lost)+'/'+arr.length;for(const cell of r.querySelectorAll('.dot')){cell.classList.toggle('dead',out.dead.has(cell.dataset.id));cell.classList.toggle('focus',cell.dataset.id===p.id)}}
  const list=$('lostList');list.replaceChildren();const deadSorted=PROPS.filter(q=>out.dead.has(q.id));for(const dp of deadSorted){const btn=linkButton(dp.id,'');btn.title=dp.id+'：'+(dp.ja||dp.en);list.append(btn)}
@@ -423,6 +462,7 @@ renderSimulation=function(p){
   for(const r of document.querySelectorAll('.book-row')){const b=Number(r.dataset.book),count=PROPS.filter(q=>q.book===b).length;r.querySelector('[data-counter]').textContent=count+'/'+count;for(const cell of r.querySelectorAll('.dot')){cell.classList.remove('dead');cell.classList.toggle('focus',cell.dataset.id===p.id)}}
  }
  renderFutureView(p,cut);
+ markDirectAlphaPremises(p);
  setText('gammaRailN',fmtGamma(gammaActive));setText('gammaRailZ',fmtGamma(impedanceFor(gammaActive)));
  setText('gammaStatus',gammaActive===0?'N=0 → 接続遮断':gammaActive===Infinity?'N=∞ → Z=0':cut?'N≲閾値 → 無扱い':'N>閾値 → 成立条件を保持');
  $('gammaRail').dataset.state=cut?'dead':'live';
@@ -459,18 +499,69 @@ function renderComparison(){
  setText('compareCount',String(arr.length));
  setText('comparisonScope',`ΔΣXは切断後−切断前（負数は損失）。${futureModel}、各接続口x=${futureNodeCount}。α失効とΣHは仮想ノードを除く。終端数は選択命題から到達可能な、元の${TERMINALS.length}終端。`);
 }
+// X is a beta reachability value. Lowercase x denotes the number of virtual sinks per port.
+// These rankings are BEFORE the selected alpha cut; the selected theorem only highlights a row.
+const RANK_METRIC_LABELS={X:'後続導出性能 X',root:'根源性 1/H',ratio:'定理化コスパ X/H'};
+const RANK_CONDITION_LABELS={C1:'C1',C2:'C2'};
+function rankInput(p,x=futureNodeCount){
+ const terminals=terminalReach[p.id].size;
+ return {h:p.h,c1:p.x+x*terminals,c2:p.x+x};
+}
+function rankScore(row,metric,condition){
+ const X=condition==='C1'?row.c1:row.c2;
+ if(metric==='X')return X;
+ if(metric==='root')return 1/row.h;
+ return X/row.h;
+}
+function rankValue(n){
+ if(n===0)return '0';
+ if(Math.abs(n)<0.001)return n.toExponential(3);
+ return n.toLocaleString('ja-JP',{maximumSignificantDigits:6});
+}
+function rankRows(metric,condition,x=futureNodeCount){
+ const rows=PROPS.map(p=>{
+  const values=rankInput(p,x);
+  return {id:p.id, ...values, score:rankScore(values,metric,condition)};
+ });
+ rows.sort((a,b)=>b.score-a.score||INDEX[a.id]-INDEX[b.id]);
+ let last=null,rank=0;
+ for(let i=0;i<rows.length;i++){
+  if(last===null||rows[i].score!==last){rank=i+1;last=rows[i].score}
+  rows[i].rank=rank;
+ }
+ return rows;
+}
 function renderMatrix(){
- const body=$('matrixBody');body.replaceChildren();const pid=selected;
- for(const mode of ['C1','C2'])for(const x of [0,1,10,25]){
-  const ext=extensionResult(pid,mode,x),tr=document.createElement('tr');
-  if(mode===futureModel&&x===futureNodeCount)tr.className='compare-selected';
-  const vals=[mode,String(x),fmt(ext.before),fmt(ext.after),fmt(ext.loss),String(extensionRank(pid,mode,x))];
-  for(const value of vals){const cell=document.createElement('td');cell.textContent=value;tr.append(cell)}
-  tr.title=`${mode}・x=${x}を選択`;
-  tr.addEventListener('click',()=>setExperiment(mode,x));
+ const metric=$('rankMetric').value,condition=$('rankModel').value;
+ const limit=Number($('rankLimit').value),rows=rankRows(metric,condition);
+ const selectedRow=rows.find(row=>row.id===selected);
+ setText('rankingSelectedSummary',`${selected}：${selectedRow.rank}位 / 465`);
+ const scroll=$('rankingScroll'),beforeScroll=scroll.scrollTop;
+ const body=$('rankBody');body.replaceChildren();
+ for(const row of rows.slice(0,limit)){
+  const tr=document.createElement('tr');tr.dataset.rankId=row.id;
+  if(row.id===selected)tr.className='ranking-focused';
+  const rank=document.createElement('td');rank.textContent=String(row.rank);tr.append(rank);
+  const name=document.createElement('td'),button=document.createElement('button');
+  button.type='button';button.textContent=row.id;
+  button.title=(BYID[row.id].ja||BYID[row.id].en)+'（対象命題に設定）';
+  button.addEventListener('click',()=>setSelected(row.id));name.append(button);tr.append(name);
+  for(const value of [rankValue(row.score),fmt(row.h),fmt(row.c1),fmt(row.c2)]){
+   const cell=document.createElement('td');cell.textContent=value;tr.append(cell);
+  }
   body.append(tr);
  }
- setText('matrixNote',`${pid}の切断時（γ=0相当）を固定。各行を押すと条件を設定。順位は465命題の切断損失順（同順位あり）。C1は仮想総数146×x個、C2はx個で追加数が異なります。総Xの絶対値は同じノード予算の比較ではありません。x=0は一致します。`);
+ scroll.scrollTop=beforeScroll;
+ const conditionNote=condition==='C1'?'X(C1)=元のX＋x×到達終端数。':'X(C2)=元のX＋x。';
+ const metricNote=metric==='X'?'Xは登録済みα到達グラフ上の、切断前の後続到達数。':metric==='root'?
+  'Hは暫定広め採録の経路数であり、直接前提の件数ではありません。仮想ノードを含まないため、C1・C2の1/H順位は同一。':
+  'X/Hは計算上の比較指標であり、数学的定理の価値を実証した値ではありません。γの現行試作式とは別で、関係は未検証。';
+ setText('rankingNote',`指標：${RANK_METRIC_LABELS[metric]}／条件：${RANK_CONDITION_LABELS[condition]}／仮想追加 x=${futureNodeCount}。${conditionNote}${metricNote} 同点は同順位。`);
+}
+function jumpToSelectedRank(){
+ if($('rankLimit').value!=='465'){$('rankLimit').value='465';renderMatrix()}
+ const row=[...$('rankBody').children].find(tr=>tr.dataset.rankId===selected);
+ if(row){const scroller=$('rankingScroll'),r=row.getBoundingClientRect(),box=scroller.getBoundingClientRect();scroller.scrollTop+=r.top-box.top-(scroller.clientHeight-row.clientHeight)/2}
 }
 function setExperiment(mode,x){
  if(!['A','C1','C2'].includes(mode)||![0,1,10,25].includes(x))return;
@@ -483,6 +574,8 @@ function initExtendedControls(){
  $('comparePick').value='I.47';$('compareAdd').addEventListener('click',()=>addComparison($('comparePick').value));
  $('compareSelected').addEventListener('click',()=>{addComparison(selected);location.hash='#simulation'});
  document.querySelectorAll('[data-side-tab]').forEach(b=>b.addEventListener('click',()=>setCompareTab(b.dataset.sideTab)));
+ for(const id of ['rankMetric','rankModel','rankLimit'])$(id).addEventListener('change',()=>{ $('rankingScroll').scrollTop=0;renderMatrix() });
+ $('rankJump').addEventListener('click',jumpToSelectedRank);
  $('gammaRange').addEventListener('input',()=>setGamma(gammaFromSlider(Number($('gammaRange').value))));
  $('gammaZero').addEventListener('click',()=>setGamma(0));
  $('gammaAutoApply').addEventListener('click',()=>setGamma(gammaGrammarModel(BYID[selected]).n));
