@@ -53,6 +53,7 @@ format_registry:
     core:
     - "README"
     - "Introduction"
+    - "Guide"
     - "Foundation"
     - "Foundational principle"
     - "Position"

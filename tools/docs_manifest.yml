@@ -7469,6 +7469,107 @@ documents:
     review_state: not_applicable
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
+- path: 06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md
+  doc_id: 06_visual_materials_document_navigator_quick_guide_ja
+  document_type: visual_material
+  title_ja: 文書閲覧Navigator――最初の使い方
+  title_en: 'Document Navigator: Quick Start Guide'
+  layer: 06_Visual_Materials
+  status: Guide
+  scope: Document Navigator reading / search / relationship map / illustrated instructions
+  public_profile: P0-P1
+  state: public
+  registration_state: provisional
+  role_ja: 文書閲覧Navigatorの読む・検索・関係マップの操作を案内する画面付きガイド。理論本文の定義や主張の承認を所有しない。
+  role_en: Illustrated operating guide to reading, searching, and document relationships; does not own canonical definitions or approve claims.
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md
+  discovery:
+    topics:
+    - overview
+    - network
+    aliases:
+      ja:
+      - 文書閲覧Navigator
+      - 文書検索
+      en:
+      - Document Navigator
+      - quick start guide
+    reader_questions:
+      ja:
+      - 文書閲覧Navigatorはどう使うか
+      - 文書はどこから読むか
+      - 検索結果と関係マップはどう読むか
+      en:
+      - How do I use the Document Navigator?
+      - Where do I start reading?
+      - How do I interpret search results and the relationship map?
+    entry_level: foundation
+    searchable: true
+    visibility: secondary
+    primary_question:
+      ja: null
+      en: null
+  document_role: navigation
+  catalog_document: true
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md
+  doc_id: 06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja
+  document_type: visual_material
+  title_ja: ユークリッド『原論』α・β・γ命題Navigator――画面の歩き方と自由な実験
+  title_en: 'Euclid Elements Alpha-Beta-Gamma Proposition Navigator: Guided Exploration'
+  layer: 06_Visual_Materials
+  status: Guide
+  scope: Euclid proposition navigator / alpha-beta-gamma audit / upstream and downstream map / counterfactual cuts and virtual extensions
+  public_profile: P0-P1
+  state: public
+  registration_state: provisional
+  role_ja: 『原論』465命題の参照・切断・保持・仮想後続実験を案内するガイド。計算定義と数学的判定は専用資料へ委ねる。
+  role_en: Illustrated guide to references, cuts, retention, and hypothetical successors among 465 propositions; metric definitions and mathematical adjudication
+    belong to their source documents.
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md
+  discovery:
+    topics:
+    - audit
+    - network
+    aliases:
+      ja:
+      - 命題監査Navigator
+      - ユークリッド原論
+      en:
+      - Euclid proposition navigator
+      - alpha beta gamma audit
+    reader_questions:
+      ja:
+      - ユークリッド命題Navigatorはどう操作するか
+      - 青い前提と赤い失効は何を表すか
+      - 仮想後続xとγをどう試すか
+      en:
+      - How do I use the Euclid proposition Navigator?
+      - What do the blue upstream and red lost nodes mean?
+      - How do I experiment with x and gamma?
+    entry_level: foundation
+    searchable: true
+    visibility: secondary
+    primary_question:
+      ja: null
+      en: null
+  document_role: navigation
+  catalog_document: true
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
 - path: 06_Visual_Materials/Scientific_Ontology_Conceptual_Poster_Note.md
   doc_id: 06_visual_materials_scientific_ontology_conceptual_poster_note
   document_type: visual_material
@@ -8770,7 +8871,7 @@ documents:
   catalog_document: true
   title_ja: "応用形而上学体系　概説"
   title_en: "Overview of the Applied Metaphysics System"
-  layer: "05_Research_Notes/Metaphysical_Approach"
+  layer: "01_Sat_Truth"
   status: "Research overview / draft / v6 transition preview / non-canonical"
   state: public
   registration_state: provisional
@@ -9687,7 +9788,7 @@ documents:
   catalog_document: true
   title_ja: "応用形而上学体系　概説"
   title_en: "Overview of the Applied Metaphysics System"
-  layer: "05_Research_Notes/Metaphysical_Approach"
+  layer: "01_Sat_Truth"
   status: "Research overview / draft / v6 transition preview / non-canonical"
   state: public
   registration_state: provisional
