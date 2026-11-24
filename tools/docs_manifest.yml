@@ -7526,18 +7526,18 @@ documents:
   title_en: 'Euclid Elements Alpha-Beta-Gamma Proposition Navigator: Guided Exploration'
   layer: 06_Visual_Materials
   status: Guide
-  scope: Euclid proposition navigator / alpha-beta-gamma audit / upstream and downstream map / counterfactual cuts and virtual extensions
+  scope: Euclid proposition navigator / alpha-beta-gamma audit / direct prerequisites and downstream map / counterfactual cuts / virtual extensions / three-metric rankings
   public_profile: P0-P1
   state: public
   registration_state: provisional
   role_ja: 『原論』465命題の参照・切断・保持・仮想後続実験を案内するガイド。計算定義と数学的判定は専用資料へ委ねる。
-  role_en: Illustrated guide to references, cuts, retention, and hypothetical successors among 465 propositions; metric definitions and mathematical adjudication
+  role_en: Illustrated guide to direct references, cuts, retention, virtual successors, and X, 1/H, X/H rankings among 465 propositions; metric definitions and mathematical adjudication
     belong to their source documents.
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md
+    coverage: full
     authoritative_path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md
   discovery:
     topics:
@@ -7559,6 +7559,56 @@ documents:
       - How do I use the Euclid proposition Navigator?
       - What do the blue upstream and red lost nodes mean?
       - How do I experiment with x and gamma?
+    entry_level: foundation
+    searchable: true
+    visibility: secondary
+    primary_question:
+      ja: null
+      en: null
+  document_role: navigation
+  catalog_document: true
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md
+  doc_id: 06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_en
+  document_type: visual_material
+  title_ja: ユークリッド『原論』α・β・γ命題Navigator――画面の歩き方と自由な実験
+  title_en: 'Euclid’s Elements: The Alpha–Beta–Gamma Proposition Navigator — Exploring the Screen and Running Your Own Experiments'
+  layer: 06_Visual_Materials
+  status: Guide
+  scope: Euclid proposition navigator / alpha-beta-gamma audit / direct prerequisites and downstream map / counterfactual cuts / virtual extensions / three-metric rankings
+  public_profile: P0-P1
+  state: public
+  registration_state: provisional
+  role_ja: 日本語正本に対応する英語全文通約。465命題の画面操作・αβγ・3指標ランキングを案内し、計算定義や数学的判定は所有しない。
+  role_en: Full English commensuration of the Japanese guide to navigating the 465 propositions, alpha-beta-gamma cut simulations, and three-metric rankings; calculation definitions and mathematical adjudication remain elsewhere.
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md
+    coverage: full
+    authoritative_path: 06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md
+  discovery:
+    topics:
+    - audit
+    - network
+    aliases:
+      ja:
+      - ユークリッド原論命題Navigator
+      - αβγ指標ランキング
+      en:
+      - Euclid proposition navigator
+      - alpha beta gamma metric rankings
+    reader_questions:
+      ja:
+      - ユークリッド命題Navigatorの英語版はどう使うか
+      - 青い直接前提と赤い失効をどう読むか
+      - X、1/H、X/Hの指標順位をどう読み分けるか
+      en:
+      - How do I operate the English Euclid proposition Navigator?
+      - How do blue direct prerequisites differ from red losses?
+      - How do I interpret X, 1/H, and X/H rankings?
     entry_level: foundation
     searchable: true
     visibility: secondary
