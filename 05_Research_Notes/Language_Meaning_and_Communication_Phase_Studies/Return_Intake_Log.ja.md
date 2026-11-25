@@ -4,7 +4,7 @@
 > Status: Registry
 > Lifecycle: Public Living Canonical support
 > Scope: external and internal returns / disposition / recollation conditions
-> Language: Japanese authoritative; English commensuration available through RI-0013; RI-0014-RI-0018 pending
+> Language: Japanese authoritative; English commensuration available through RI-0018
 > Claim strength: S1-S3 / E2 / U0-U1 / P1 / V1
 > Non-claim boundary: 受付項目は正本定義ではない。特にエントロピー等の科学語彙は標準熱力学・情報理論と同一視せず、採否確定前の照合候補として記録する。
 > Version: 1.1.0-rc.1
@@ -241,4 +241,4 @@
 
 ---
 
-[英語通約](./Return_Intake_Log.en.md)。英語版はRI-0013までの部分通約である。
+[英語通約](./Return_Intake_Log.en.md)。英語版はRI-0001〜RI-0018を収録する。

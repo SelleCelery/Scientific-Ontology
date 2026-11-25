@@ -4,12 +4,12 @@
 > Status: Registry
 > Lifecycle: Public Living Canonical support
 > Scope: external and internal returns / disposition / recollation conditions
-> Language: Partial English commensuration through RI-0013; RI-0014-RI-0018 are available only in the Japanese authoritative text
+> Language: English commensurated rendering; entries RI-0001-RI-0018
 > Japanese authoritative source: [Return_Intake_Log.ja.md](./Return_Intake_Log.ja.md)
 > Claim strength: S1-S3 / E2 / U0-U1 / P1 / V1
 > Non-claim boundary: Intake entries are not canonical definitions. In particular, scientific vocabulary such as entropy is not identified with standard thermodynamics or information theory; proposals are recorded as candidates for collation before adoption is settled.
-> Version: 1.0.0-rc.2
-> Last updated: 2026-08-17
+> Version: 1.1.0-rc.1
+> Last updated: 2026-08-19
 > Rule: Returns are accepted continuously but are not automatically integrated into the canonical text.
 
 ## 1. Disposition
@@ -165,6 +165,66 @@ An acceptance qualification is not a disposition. It may be added when `Disposit
 - **Acceptance Qualification**: LOCAL-SCOPE LIMIT
 - **Decision**: Limited the literature heading to the local formation condition and removed safety in general from the Speech term table. Non-destructive segmentation does not guarantee freedom from distress or psychological/clinical safety.
 - **Recheck condition**: Recheck when a document owning qualia in general or psychological/clinical safety is added.
+
+### RI-0014 | The Category Difference Between Sentence Clouds and Bit Probes
+
+- **Date**: 2026-08-19
+- **Source**: User theoretical injection / Sentence and Bit research line
+- **Proposal**: Place a sentence not as a collection of bits but as a locally stable mass of meaning that can unfold into multiple expressions, voices, and readings; distinguish the bit as a unit of commitment on the observation, encoding, and judgment side rather than a constituent material on the object side.
+- **Affected**: Sentence / Bit / Speech / Meaning / AI Language Generation / Physics Correspondence
+- **Disposition**: ACCEPTED
+- **Acceptance Qualification**: LOCAL-SCOPE LIMIT
+- **Decision**: Refined the existing “sentences rather than bits” distinction into the category difference between sentence clouds and bit-like observational commitments. The bit of standard information theory and computer science is not redefined; reversibility is restricted to the selected encoding surface.
+- **Residual**: Who judges sentence identity, over what time span and under what counterexample conditions? How can the boundaries of closed circuits shorter or longer than grammatical sentences be detected reproducibly?
+- **Recheck condition**: Recheck when a procedure for grouping different expressions, translations, and tones of voice as the same sentence and a set of counterexamples distinguishing over-integration are available.
+
+### RI-0015 | Proposal to Use Sentence Loops as Meaning Samples in LLM Learning
+
+- **Date**: 2026-08-19
+- **Source**: User theoretical injection / Sentence and Bit research line
+- **Proposal**: Accumulate sentence loops with origin, history, affective transition, return path, and residuals as meaning samples, rather than only relations between words or tokens, and build typed bridges among the closed circuits.
+- **Affected**: AI Language Generation / Semantic Network / Meaning / Literature
+- **Disposition**: PARTIALLY ACCEPTED
+- **Acceptance Qualification**: LOCAL-SCOPE LIMIT
+- **Decision**: Adopted as a design hypothesis introducing sentence-loop samples for meaning retention, collation, and audit without rejecting token generation. Did not adopt the explanation reducing current LLMs to simple word-to-word maps.
+- **Residual**: Implementation of the sample schema, connection to learning objectives, closed-circuit extraction, detection of misconnections in typed bridges, and comparative effectiveness against existing approaches remain unverified.
+- **Recheck condition**: Recheck when data and evaluation procedures permit comparison of paraphrase retention, separation of identical forms with different meanings, affective-transition retention, retention of non-closure, and return-path recovery.
+
+### RI-0016 | Commensuration of Energy, Handlers, and Commitment Structures in Humans and AI
+
+- **Date**: 2026-08-19
+- **Source**: User theoretical injection / physical-near bridge proposal
+- **Proposal**: Even when energy types and root logic handlers differ between humans and AI, commensurate through the relational structure of energy, commitments within temporal order, subsequent possibilities, and the distribution of unprocessed differences.
+- **Affected**: Sentence and Bit / AI / Cognitive Dynamics / Entropy / Physics Correspondence / Commensuration
+- **Disposition**: PARTIALLY ACCEPTED
+- **Acceptance Qualification**: CLAIM-PHASE SEPARATION
+- **Decision**: Adopted the operational hypothesis comparing relational order across substrates. Human and AI energy, time, tokens, bodies, and subjectivity are not identified; thermodynamic and information-theoretic entropy are separated from the distribution of unclosed differences in processing.
+- **Residual**: The hierarchy and boundaries of root logic handlers, comparable state spaces, invariants, scale transformations, measures before and after commitment, and falsification conditions remain unconstructed.
+- **Recheck condition**: Recheck when formal models for both human and AI systems explicitly specify boundary conditions, measurement objects, preserved relations, and non-corresponding items.
+
+### RI-0017 | Connecting Transparent Ghosts and Boson Closed Loops
+
+- **Date**: 2026-08-19
+- **Source**: User literary rendering / ontological-depth hypothesis
+- **Proposal**: Read the “complex of transparent ghosts” as a sentence cloud and further connect it to a complex of boson closed loops in Scientific Ontology.
+- **Affected**: Literary Ontology / Sentence and Bit / Physics Correspondence / History Field
+- **Disposition**: PARTIALLY ACCEPTED
+- **Acceptance Qualification**: CLAIM-PHASE SEPARATION
+- **Decision**: Adopted the transparent ghost as a literary reading and an ontological-depth rendering in which mediation histories close locally. Did not adopt physical identity with bosons, fields, or closed loops in standard physics; returned this to the depth interface of the technical-side document.
+- **Residual**: Descriptions of correspondence preserving literary polysemy, formal commensuration with standard physics, non-corresponding items, predictive differences, and falsification conditions.
+- **Recheck condition**: Recheck when a physical correspondence table distinguishes a structural mapping from mere similarity of names and identifies when the correspondence fails.
+
+### RI-0018 | A Research Route Using LLMs as Observational Instruments for Meaning Formation
+
+- **Date**: 2026-08-19
+- **Source**: User research-program proposal
+- **Proposal**: Use LLMs not only as agents or practical instruments but also as scientific and optical instruments for observing stability regions, branches, residuals, and false closures of meaning through differences in generation when conditions, languages, voices, and readings are changed.
+- **Affected**: AI Language Generation / Literary Ontology / Research Method / Sentence and Bit
+- **Disposition**: ACCEPTED
+- **Acceptance Qualification**: LOCAL-SCOPE LIMIT
+- **Decision**: Adopted the LLM not as an authority on truth or as the same subject as a human, but as a comparative observational surface making the boundaries of meaning formation visible. No ranking of superiority or inferiority relative to agent research is introduced.
+- **Residual**: Calibration procedures separating reproduction due to training data, model-specific bias, prompt dependence, generation probabilities, and the observer's reading.
+- **Recheck condition**: Recheck when an observational protocol including multiple models, multiple languages, repeated generation, and blinded reading can be designed.
 
 ## 3. Intake Rule
 

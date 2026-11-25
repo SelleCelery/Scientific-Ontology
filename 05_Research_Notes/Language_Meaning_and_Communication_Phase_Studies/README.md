@@ -4,12 +4,12 @@
 > Status: README
 > Lifecycle: Public Living Canonical Candidate / Gate 4
 > Scope: language / meaning / communication phase / grammar / return paths / commensuration / AI language generation / sentence cloud / bit probe / qualia
-> Language: Japanese authoritative; English commensuration pending
+> Language: ja+en; Japanese authoritative; English commensurated rendering
 > Public profile: P1-P2.5
 > Authority: Directory navigation, living-canonical maintenance, and cross-document collation contract; not a general concept-definition owner
 > Version: 1.1.0-rc.1
 > Last updated: 2026-08-19
-> Maintenance: Living canonical. See [`CHANGELOG.md`](./CHANGELOG.md) and [`Return_Intake_Log.md`](Return_Intake_Log.ja.md).
+> Maintenance: Living canonical. See [`CHANGELOG.md`](./CHANGELOG.md) / [`en`](./CHANGELOG.en.md) and [`Return_Intake_Log.ja.md`](Return_Intake_Log.ja.md) / [`en`](Return_Intake_Log.en.md).
 
 ---
 
@@ -78,7 +78,7 @@
 
 ## 3. Documents / 文書一覧
 
-英語通約が現存する個別文書には対文書へのリンクを付す。このREADME自身の英語通約は未作成であり、個別文書の通約状況とは区別する。返りの台帳には[日本語版](Return_Intake_Log.ja.md)と[部分英語通約](Return_Intake_Log.en.md)があり、現行台帳では後者の収録範囲はRI-0001〜RI-0013である。
+英語通約が現存する個別文書には対文書へのリンクを付す。このREADMEの英語通約は後半に収録する。返りの台帳には[日本語版](Return_Intake_Log.ja.md)と[英語通約](Return_Intake_Log.en.md)があり、両版ともRI-0001〜RI-0018を収録する。変更履歴は[日本語版](./CHANGELOG.md)／[英語通約](./CHANGELOG.en.md)を参照する。
 
 1. [`Speech_as_Sequential_Decompression.ja.md`](./Speech_as_Sequential_Decompression.ja.md) / [`en`](./Speech_as_Sequential_Decompression.en.md)
    全体圧、逐次的除圧、残差保持切断、自己聴取。
@@ -109,8 +109,8 @@
 
 ### 3.1 Return Intake-linked Extension / 返り接続型拡張正本
 
-10. [`Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md`](./Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md)
-    センテンスとビットを対象／観測コミットのカテゴリー差として精密化し、センテンス閉回路をLLMの意味標本とする設計仮説、人間とAIの異基盤構造通約を扱う。日本語正本であり、英語通約は保留中である。
+10. [`Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md`](./Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md) / [`en`](./Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md)
+    センテンスとビットを対象／観測コミットのカテゴリー差として精密化し、センテンス閉回路をLLMの意味標本とする設計仮説、人間とAIの異基盤構造通約を扱う。日本語正本を基準とする。
 
 この追加は、Gate 4で確立した九本の中核構造を無言で変更しない。新文書は九本から定義を輸入し、未閉鎖差分をReturn Intakeへ返す拡張研究として運用する。
 
@@ -225,6 +225,216 @@ SO
 - Gate 3 public-collation candidate。
 - 作動的意味再帰、返路統一、Network三位相、認識軸依存不可逆性候補を反映。
 
-# English Commensuration Status
+# English Commensuration
 
-English commensurated rendering is pending. The Japanese text is authoritative at this stage.
+The Japanese text above remains authoritative.
+
+## 1. Directory Role
+
+> **Events occur at boundaries.**
+> **Neither in subjectivity nor in objectivity, but where they intermingle.**
+
+This directory does not treat language as a transparent container conveying completed meaning.
+
+Differences distributed across a Cognitive Field are cut into local orders through boundaries, history, attention, grammar, and port groups. These cuts form propositions, speech, linguistic apperception, and return paths, while producing residuals and residues.
+
+The canonical responsibility for communication in general belongs to HFC and existing communication documents. From the high-density self-reflective phase of language, this research line addresses what communication appears as, where it closes, what it leaves, and how it returns to the next conditions of recognition.
+
+Each Research Notes directory can operate as a local language game with its own objects, vocabulary, operations, collation conditions, non-claim boundaries, residual storage, and upstream return paths. Because language can analyze itself, this directory is a research surface capable of especially dense self-description and re-collation within Scientific Ontology.
+
+High density, however, does not mean completeness. Linguistic segmentation increases resolution while dropping other differences through definition, translation, and propositionization. This research line retains even what falls away in its update history.
+
+### 1.1 Core Pressure Charter
+
+1. Language is not a transparent container conveying completed meaning.
+2. Information pressure distributed across a Cognitive Field is cut into local orders through boundaries, history, attention, grammar, and port groups.
+3. Linguistic meaning does not inhere in a proposition alone. It arises as a movement of collation through the proposition recurs to the collating subject, forms a return path, and changes the next conditions of recognition.
+4. To feel meaning is to receive local return-path closure as felt resolution. Felt resolution, however, is not a guarantee of truth.
+5. Semantic cycling of words is operational recursion, distinct from argumentative circularity.
+6. Emotion is read operationally as a state in which directional differences remain as pressure because return paths cannot close; thought as a state in which a return path for at least part of those differences has formed within the self. These are not general definitions of emotion or thought.
+7. Love as thought has a local usage: forming a return path within the self for differences arising through contact with another person, without involving that person in circuit completion and while retaining that person's history and freedom. It does not own love in general.
+8. Commensuration is not agreement; it preserves differences, residuals, and non-claim boundaries while forming a return path to the original judgment field.
+9. Each language game may close locally, but none has final completeness.
+10. Literature, AI, society, empirical sciences, and physical vocabulary are surfaces of collation, not objects to be silently identified.
+11. The Network document is an intentional integrative core. Distinguish its public operational layer, ontological-depth hypothesis layer, and AMP/theological rendering layer.
+12. Counterexamples, misreadings, creative residuals, and implementation results returned after publication are not automatically integrated into canonical texts. Nor are they ignored as objects of collation.
+
+## 2. Public Scope
+
+### 2.1 Included
+
+- Phase-dependent whole pressure before speech
+- Residual-preserving cutoffs
+- Multilayer grammatical frames
+- Linguistic apperception
+- Linguistic meaning as return-path closure
+- Operational hypotheses concerning return-path states of emotion and thought
+- Local usage of love as thought
+- Collational intension, return-path extension, and false extension
+- Commensuration across grammatical frames
+- Contrastive hypotheses concerning Japanese and English
+- Operational audit of AI generation paths
+- Sentence clouds, bit-like observational commitments, and sentence-loop samples
+- Literary compressed experience and qualia-difference contact
+- Semantic networks, distance, bandwidth, and return expectancy
+- Formalization candidates for cognitive-axis-dependent irreversibility
+- Living Canonical maintenance that accepts post-publication returns and records them in change histories
+
+### 2.2 Excluded
+
+- Unique general definitions of language, emotion, thought, love, or literature
+- Proof of AI consciousness, subjectivity, or qualia
+- Replacement of standard thermodynamics, information theory, or cosmology
+- Proof of “God = network” as an empirical scientific object
+- Essentialist theories of Japanese or English, or of ethnic character
+- Automatic re-import of SOLite fictional settings into SO canonical texts
+- Identification of becoming public canonical with completion of the theory
+
+## 3. Documents
+
+Documents with English commensurations have links to their counterparts. This README contains its English commensuration in its second part. The Return Intake ledger has a [Japanese version](Return_Intake_Log.ja.md) and an [English commensuration](Return_Intake_Log.en.md), both containing RI-0001–RI-0018. See the [Japanese changelog](./CHANGELOG.md) and [English commensuration](./CHANGELOG.en.md) for change history.
+
+1. [Speech_as_Sequential_Decompression.en.md](./Speech_as_Sequential_Decompression.en.md) / [ja](./Speech_as_Sequential_Decompression.ja.md)
+   Whole pressure, sequential decompression, residual-preserving cutoffs, and self-listening.
+
+2. [Grammar_as_a_Meaning_Pressure_Channel.en.md](./Grammar_as_a_Meaning_Pressure_Channel.en.md) / [ja](./Grammar_as_a_Meaning_Pressure_Channel.ja.md)
+   Multilayer grammar of language, discourse, relations, body/gesture, and media/institutions.
+
+3. [Meaning_as_Collation_and_Return_Path.en.md](./Meaning_as_Collation_and_Return_Path.en.md) / [ja](./Meaning_as_Collation_and_Return_Path.ja.md)
+   Operational meaning cycles, linguistic apperception, return-path closure, emotion and thought, and love as thought.
+
+4. [Semantic_Network_Topology_and_Commensuration_Bandwidth.en.md](./Semantic_Network_Topology_and_Commensuration_Bandwidth.en.md) / [ja](./Semantic_Network_Topology_and_Commensuration_Bandwidth.ja.md)
+   Heterogeneous nodes, distance and bandwidth, return expectancy, phase transitions, cognitive-axis-dependent irreversibility, three descriptive phases, and the research line's central collation surface.
+
+5. [Intension_Extension_and_False_Extension.en.md](./Intension_Extension_and_False_Extension.en.md) / [ja](./Intension_Extension_and_False_Extension.ja.md)
+   Intension as the interior of round-trip collation, extension as connection with a return path, and false extension as grounding without a return path.
+
+6. [Commensuration_as_Cross_Grammatical_Collation.en.md](./Commensuration_as_Cross_Grammatical_Collation.en.md) / [ja](./Commensuration_as_Cross_Grammatical_Collation.ja.md)
+   Commensuration retaining differences, residuals, return paths, concept ownership, and claim strength.
+
+7. [Linguistic_Frame_Differences_between_Japanese_and_English.en.md](./Linguistic_Frame_Differences_between_Japanese_and_English.en.md) / [ja](./Linguistic_Frame_Differences_between_Japanese_and_English.ja.md)
+   Contrastive hypotheses and counterexamples concerning determination, suspension, and allocation of responsibility in meaning.
+
+8. [AI_Language_Generation_and_Grammatical_Frames.en.md](./AI_Language_Generation_and_Grammatical_Frames.en.md) / [ja](./AI_Language_Generation_and_Grammatical_Frames.ja.md)
+   Distributed constraint states, sequential generation, and operational estimation of candidate generation-path residuals.
+
+9. [Compressed_Experience_Qualia_and_Literature.en.md](./Compressed_Experience_Qualia_and_Literature.en.md) / [ja](./Compressed_Experience_Qualia_and_Literature.ja.md)
+   Compressed experience, re-unfolding, and qualia-difference contact without defining literature in general.
+
+### 3.1 Return Intake-linked Extension
+
+10. [Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md](./Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md) / [ja](./Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md)
+    Refines sentence and bit as a category difference between object and observational commitment. Addresses the design hypothesis of sentence loops as LLM meaning samples and cross-substrate structural commensuration of humans and AI. The Japanese text remains authoritative.
+
+This addition does not silently change the nine-document core structure established at Gate 4. The new document operates as an extension importing definitions from the nine documents and returning unclosed differences to Return Intake.
+
+## 4. Maintenance Notes
+
+- Distinguish minimum invariants from local usages of high-density terms.
+- Do not declare complete ownership of meaning through a one-word definition.
+- In this research line, use **return path** consistently for the Japanese term 返路.
+- Record residuals and residues produced by definition, translation, and commensuration.
+- Treat contact with empirical sciences as bidirectional commensuration, without presupposing the same methods or evidential force.
+- Manage detailed maintenance through the following sections and the Gate 4 maintenance protocol.
+
+## 5. Living Canonical
+
+A canonical text in this research line is not a permanently fixed final definition.
+
+`Public Living Canonical` means a public reference version meeting these conditions:
+
+- Current concept ownership and non-claim boundaries are explicit.
+- Earlier history remains reachable.
+- Changes and the documents to which they propagated can be traced.
+- External returns can be received without automatic canonization.
+- Unresolved matters are not hidden by well-formed prose.
+
+Updates are managed on three levels: the `Revision History` at the end of each document, the research-line-wide [CHANGELOG](./CHANGELOG.en.md), and the [Return Intake Log](Return_Intake_Log.en.md) recording disposition of returns.
+
+### 5.1 Classes of Change
+
+- **Patch**: typographical errors, links, quotations, and formatting; no conceptual-structure change.
+- **Minor**: updates local definitions, counterexamples, external collation, and return paths; preserves the core pressure charter.
+- **Major**: changes concept ownership, the core pressure charter, the core structure of the nine Gate 4 documents, or major invariants such as meaning and return paths.
+
+### 5.2 Update Principles
+
+1. Place changes in the Return Intake Log first.
+2. Check affected documents and owners.
+3. Update the text.
+4. Update document-specific Revision History and the overall CHANGELOG.
+5. Perform cross-document regression checks across the nine Gate 4 documents and connected extension documents.
+6. Retain reasons and recheck conditions for proposals not adopted.
+
+## 6. Permanent Collation Return Path with SOLite
+
+SOLite is not an easier version of SO, a spokesperson for its canonical texts, or evidence for them. It is a creative domain with SO as its geology, in which AI freely lives as dictionaries, myths, institutions, and communication accidents.
+
+The relation is asymmetric.
+
+```text
+SO
+  ↓ World rendering of concepts
+SOLite
+  ↓ Stories, jokes, character dictionaries, accidents, unexpected residuals
+Return Intake
+  ↓ Explicit collation and adoption/rejection decisions
+SO
+```
+
+- Transformation from SO to SOLite is free.
+- Returns from SOLite to SO are accepted continuously.
+- SOLite's popularity, interest, and character utterances do not constitute grounds for SO.
+- Re-import must pass through the [Return Intake Log](Return_Intake_Log.en.md).
+
+**Automatic integration: no. Permanent collation channel: yes.**
+
+## 7. Upstream and Return Paths
+
+### 7.1 Upstream
+
+- [`Meaning_Generation_Model.md`](../../01_Sat_Truth/Meaning_Generation_Model.md)
+- [`HFC_Introduction.md`](../../02_Raj_Beauty/HFC_Introduction.md)
+- [`Cognitive_Dynamics_Communication_Model.ja.md`](../Cognitive_Dynamics_Communication_Studies/Cognitive_Dynamics_Communication_Model.ja.md)
+- [`Publication_and_Commensuration_Policy.md`](../../90_Repository_Governance/Publication_and_Commensuration_Policy.md)
+- [`Scientific_Terminology_Protocol.md`](../../90_Repository_Governance/Terminology/Scientific_Terminology_Protocol.md)
+
+### 7.2 Main Return Paths
+
+- Candidate revisions to general meaning generation
+- Refinements of linguistic phases, return paths, and communication closure in HFC
+- Returns to cognitive-dynamics models of port groups and sequences
+- Operational concepts for AI personality, DSSI, and consent boundaries
+- Compressed experiences and world-rendering residuals returned from literature and SOLite
+- Implementation, generalization, and re-collation of the SO v5 series
+
+## 8. Detailed Maintenance Rules
+
+- Distinguish minimum invariants from local usages of high-density terms.
+- Do not declare complete ownership of meaning through a one-word definition.
+- In this research line, use **return path** consistently for the Japanese term 返路.
+- Record residuals and residues produced by definition, translation, and commensuration.
+- Treat contact with empirical sciences as bidirectional commensuration, without presupposing the same methods or evidential force.
+- Do not identify the quantity of changes with maturity. Manage updates as a history of functioning return paths, not as instability of canonical texts.
+- When maintenance burdens research, limit required updates to Revision History, CHANGELOG, Return Intake, and regression checks.
+
+## Revision History
+
+### 1.1.0-rc.1 — 2026-08-19
+
+- Added a Japanese canonical candidate addressing sentence clouds, bit probes, and sentence-loop samples.
+- Preserved the nine Gate 4 documents as the core and connected the new document as a Return Intake-linked extension.
+- At this recorded stage, English commensuration, implementation evaluation, and physical-near hypotheses were retained as unclosed differences.
+
+### 1.0.0-rc.1 — 2026-08-08
+
+- Performed Gate 4 `Living Canonicalization`.
+- Integrated nine documents as Public Living Canonical Candidates.
+- Locally organized closure of thought within the self, love as thought, and empathy and affection as affective phases.
+- Introduced document-specific Revision History, overall CHANGELOG, and Return Intake.
+- Connected SOLite as a permanent collation surface without automatic re-import.
+
+### 0.2.0 — 2026-08-07
+
+- Gate 3 public-collation candidate.
+- Reflected operational semantic recursion, unification of return-path terminology, the three Network phases, and cognitive-axis-dependent irreversibility candidates.
