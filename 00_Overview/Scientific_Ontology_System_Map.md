@@ -22,7 +22,7 @@
 
 本文書は個別概念の詳細定義を所有しない。概念の公開定義所有者と文書関係は、[`GLOSSARY.md`](../GLOSSARY.md)および[`tools/docs_manifest.yml`](../tools/docs_manifest.yml)で管理する。
 
-公開対象の判定は、原則としてルートの[`.gitignore`](../.gitignore)に従う。
+公開対象の判定は、ルートの[`.gitignore`](../.gitignore)、manifestの公開状態、公開先ごとの配布条件、Humanの承認を合わせて行う。リポジトリ内の配置、正本採用、登録、公開はそれぞれ別の状態であり、以下の構造図は公開準備中の配置も含む。
 
 ---
 
@@ -71,7 +71,7 @@
 
 ここで`navigator`は公開文書を読むための投影面であり、概念定義や登録判断の所有者ではない。現在の文書同一性、正本・通約関係、概念所有、imports / exports / returnsなどの機械可読な関係は[`tools/docs_manifest.yml`](../tools/docs_manifest.yml)を基準とする。
 
-この区分は成熟度や重要度の序列ではない。04–07は、01–03からの**距離と機能**の違いを表す。v5.1では既存配置の全面移動を行わず、役割境界を先に固定する。
+この区分は成熟度や重要度の序列ではない。04–07は、01–03からの**距離と機能**の違いを表す。v5.1では既存配置の全面移動を行わず、役割境界を先に明示した。v5.2.0に向けた配置では、その区分を維持しつつ、01に生成・分析の二経路とその接触面を置く。
 
 ---
 
@@ -86,7 +86,13 @@ System Mapは、個別ファイルを一つずつ固定する目録ではなく�
 │
 ├─ 00_Overview/                  # 公開地図・運用・主張強度・対応方針
 │
-├─ 01_Sat_Truth/                # 構造規定・応用形而上学・実在性・認識/真理条件
+├─ 01_Sat_Truth/                # 共通基礎・構造規定・実在性・認識/真理条件
+│  ├─ Transcendent_Source/       # 生成方向：生成記録・解説・概説
+│  │  ├─ Arcive/                # 旧AMP形成史料（現行path表記）
+│  │  └─ Formation_History/     # 生成形而上学の形成史
+│  ├─ Transcendental_Analysis/   # 分析方向：正しさ・命題体系のαβ監査
+│  │  └─ Formation_History/     # 監査と計算哲学の形成史
+│  └─ 分析と生成のあいだ_存在境界と体系の展開.ja.md  # 二経路の接触
 ├─ 02_Raj_Beauty/               # 通信・履歴・差分・動態・エネルギー的対応語彙
 ├─ 03_Tam_Goodness/             # 公理・規約・通約・意味構築・返路・倫理
 │
@@ -104,35 +110,38 @@ System Mapは、個別ファイルを一つずつ固定する目録ではなく�
 ├─ 05_Research_Notes/
 │  ├─ Language_Meaning_and_Communication_Phase_Studies/
 │  ├─ Cognitive_Dynamics_Communication_Studies/
-│  ├─ Correctness_Logic_and_Structural_Studies/
 │  ├─ Cross_Domain_Ontological_Notes/
 │  ├─ Physical_Cosmological_Notes/
 │  ├─ Social_Boundary_Notes/
 │  ├─ AI_Personality_Notes/
-│  └─ Literary_Ontological_Notes/
+│  ├─ Literary_Ontological_Notes/
+│  └─ Metaphysical_Approach/     # 形成源・生成・履歴・物理近接研究
+│     └─ Engineering Research on Correctness/  # 監査理論・実装研究
 │
-├─ 06_Visual_Materials/          # 01–05のレンダリング研究
+├─ 06_Visual_Materials/          # 01–05のレンダリング研究・Navigator操作資料
 │
 ├─ 07_Creative_Offshoots/
 │  ├─ Literary_Essays/          # 読み物・表現からの外部接触
 │  └─ Adversarial_Exposure/     # 異質な対象への曝露・監査・残差返送
 │
 ├─ 90_Repository_Governance/
-│  ├─ Publication and Commensuration Policy
-│  ├─ Translation Note
+│  ├─ Publication_and_Commensuration_Policy.md
+│  ├─ Translation_Note.md
 │  ├─ Terminology/
 │  ├─ Assessment/               # candidate protocol; public authorityではない
 │  └─ Release_Update/
 │
 ├─ 99_Private_Core_Not_Included/
 │
-├─ navigator/                   # public/developer projection surface
+├─ navigator/                   # 文書閲覧（Public / Developer）・原論実験Navigator
 ├─ tools/                       # manifest / registry / maintenance / generated read models
+│  ├─ assessment/              # 監査・評価用の研究資材
+│  └─ euclid_13_beta_audit/     # 原論の計算データ
 ├─ scripts/                     # validators / builders / release helpers
 └─ .github/workflows/           # automated checks and deployment
 ```
 
-この図に個別文書が現れないことは、公開対象外であることを意味しない。文書の現在状態はmanifest、各層のREADME、Navigatorのread modelで照合する。逆に、System Mapへ名前があることだけで、定義所有や公開登録が成立するわけでもない。
+この図に個別文書が現れないことは、公開対象外であることを意味しない。文書の現在状態は現物、manifest、各層のREADME、Navigatorのread modelで照合する。逆に、System Mapへ名前があることだけで、正本採用、定義所有、公開登録が成立するわけでもない。`Arcive`は現在の実在ディレクトリ名をそのまま記載しており、ここでは改名しない。
 
 ---
 
@@ -160,6 +169,7 @@ Glossaryは統治文書の一種でもあるが、公開概念の横断入口と
 
 主な役割は次の通りである。
 
+- 著者の研究姿勢と公開宣言：研究目的・記述責務・社会への作用と、個別概念の定義権限との分離。
 - Operational Outline：境界事件、作用、返り、責任分界、可動性という運用方向。
 - Concept Network：概念所有者を横断した関係、読解経路、返路。
 - System Map：リポジトリと公開体系の構造。
@@ -167,7 +177,7 @@ Glossaryは統治文書の一種でもあるが、公開概念の横断入口と
 - Claim Strength Table：主張強度、公開層、検証責任。
 - Physics Correspondence Policy：物理近接語彙との接触条件と誤読防止。
 
-SO自身の判断履歴を監査する`04_Applications/SO_Reflexive_Philosophical_Research`、形式化候補を扱う`05_Research_Notes/Correctness_Logic_and_Structural_Studies`、外部表現との接触を扱う`07_Creative_Offshoots`が構造的に活動し始めた場合、Overviewはそれらを定義し直すのではなく、接続と返路を更新する。
+01の生成・分析の二経路、SO自身の判断履歴を監査する`04_Applications/SO_Reflexive_Philosophical_Research`、形成源と監査工学の研究を扱う`05_Research_Notes/Metaphysical_Approach`、外部表現との接触を扱う`07_Creative_Offshoots`などの責務が変化した場合、Overviewはそれらを定義し直すのではなく、接続と返路を更新する。
 
 ---
 
@@ -180,6 +190,20 @@ SO自身の判断履歴を監査する`04_Applications/SO_Reflexive_Philosophica
 Sat / Truthは、存在境界論が最も大きく境界を取り、構造そのものを規定する位相である。公開上は応用形而上学を主要な探索姿勢とし、Boundary Realismによってその主張可能域を制約する。
 
 存在・実在性だけでなく、認識が成立する条件、真理条件、意味成立、観測、正しさの暫定的成立と再開可能性がここへ派生する。これは「形而上学なら何でも01」という意味ではなく、構造を何によって成立させるかという問いが中心である。
+
+#### 01内部の二経路と接触面
+
+共通基礎は、存在の四大表公理、境界実在性、意味生成モデル、境界認識批判とその注解を引き続き担う。これに加え、現在の配置は次のように読む（文書の正本採用・公開状態は別途審理する）。
+
+| 経路・接触面 | 現在の配置と文書の責務 |
+|---|---|
+| `Transcendent_Source` | 未確定の根源を記述で所有せず、公理Ⅰの空欄と公理Ⅱ「何かが現れるとは、分化が共発することである」から生成を考える。生成記録稿は正本候補、解説書・概説書は読解・検討文書、`Formation_History`は形成史、`Arcive`は旧AMPの形成史料を担う。 |
+| `Transcendental_Analysis` | 成立済みの命題・判断から、その支持関係、失効、再審理条件へ遡る。「正しさ・個性・無・切断」はSOにおける工学的運用定義の正本、「命題体系のαβ監査」は『原論』での計算と読み方、`Formation_History`は監査と計算哲学の形成史を担う。 |
+| `分析と生成のあいだ_存在境界と体系の展開.ja.md` | 二経路を対置し、定義・実装・判断条件を介して接触させる総括。両者の一致や相互導出を前提としない。 |
+
+生成の構想、計算実験、形成史、総括は、それぞれ異なる責務を持つ。01への配置をもって、生成記録や形成史を確立した公理・証明へ昇格させない。監査の計算結果も、観測された参照・切断影響と数学的導出可能性、資源内の探索停止と導出不可能性を区別する。γの測定構想を確立済みの工学成果として扱わない。
+
+各文書への入口は[`01_Sat_Truth/README.md`](../01_Sat_Truth/README.md)を参照する。
 
 ### 6.2 `02_Raj_Beauty` — 通信・差分・動態
 
@@ -227,17 +251,19 @@ Research Notesへの配置は、重要度が低いことや未成熟であるこ
 
 連続的な認識と、実運用で必要になる存在相、ポート、容量、責任への離散化を扱い、組織境界、境界外交、平和仕様へ接続する。
 
-### 8.3 `Correctness_Logic_and_Structural_Studies`
+### 8.3 `Metaphysical_Approach` と `Engineering Research on Correctness`
 
-正しさ、論理、構造表現、閉包、冗長性、frontier、認識軸、有限資源計算などを、既存SO概念を**再定義せず**形式・計算表現へ通約できるか検討する研究線である。
+v5.1.1で整備された[`Metaphysical_Approach`](../05_Research_Notes/Metaphysical_Approach/README.md)は、AMP・ITS・Gödel系の形成源、生成形而上学、歴史計算、物理近接研究を照合する研究面である。形成源は現在の正本の論証根拠ではない。01の生成経路への補給線と、そこから返る未解決事項を保持する。
 
-現時点ではREADMEが研究入口であり、`Spine`を含む形式化候補はcanonical definitionではない。形式化が有用でも、その写像で失われた条件や残差は元の概念所有者へ返す。
+その下の`Engineering Research on Correctness`は、正しさ、論理、構造表現、閉包、冗長性、frontier、認識軸、有限資源計算などを、既存SO概念を**再定義せず**形式・計算表現へ通約できるか検討する研究線である。α・β監査の構造仕様、計算機とLLMの分担、実装モデルの推移、試験的な計算を扱い、01の分析経路へ成果と残差を返す。旧`Correctness_Logic_and_Structural_Studies`は現在の独立ディレクトリではない。
+
+`Spine`を含む形式化候補は、それ自体で正本定義とはならない。形式化が有用でも、その写像で失われた条件や残差は元の概念所有者へ返す。生成研究と監査工学は相互の証明ではない。
 
 ### 8.4 その他の研究線
 
 - `Cross_Domain_Ontological_Notes`：非対称性、返りの倫理、物語、同意境界などの横断読解。
 - `Physical_Cosmological_Notes`：物理・宇宙論近接の高強度仮説と対応候補。
-- `Social_Boundary_Notes`：AI導入、社会境界、価値循環、DSSIに関する研究。
+- `Social_Boundary_Notes`：AI導入、社会境界、価値循環、DSSIに関する研究。EU制度設計との比較通約とロック解体費用の研究もここへ接続する。制度が異議を受け取ることと、構造を変更し資源を回収できることを区別する比較研究であり、EU法上の事実とSO側の仮説を分ける。個別文書の公開状態は登録・承認による。
 - `AI_Personality_Notes`：AI人格、履歴ループ、帰還安定性、論理サンドボックス。
 - `Literary_Ontological_Notes`：文学を証拠化せず、世界制作、履歴、信念、境界の研究面として読む。
 
@@ -249,7 +275,7 @@ DSSIの実装コードはSOリポジトリへ同梱しない。外部公開さ�
 
 ## 9. `06_Visual_Materials` — レンダリング研究
 
-`06_Visual_Materials`は、01–05までの概念・研究を別の知覚・表現形式へ写すレンダリング研究面である。現在の公開成果物は概念ポスターと読解注記を中心とする。
+`06_Visual_Materials`は、01–05までの概念・研究を別の知覚・表現形式へ写すレンダリング研究面である。現在の公開成果物は概念ポスターと読解注記に加え、[文書閲覧Navigator操作案内](../06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md)と[『原論』α・β・γ命題Navigator操作・読解案内](../06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md)を含む。計算・解釈の基準は01の分析経路、操作と画面例は06、実際の閲覧・実験面は`navigator`に置く。
 
 視覚資料は理論本文、実証資料、形式的証明の代替ではない。図にしたことで何が見えやすくなり、何が圧縮され、どの条件・留保・主張強度を本文へ戻さなければならないかまでを扱う。
 
@@ -299,13 +325,15 @@ DSSIの実装コードはSOリポジトリへ同梱しない。外部公開さ�
 | [`tools/Public_Format_Registry.yml`](../tools/Public_Format_Registry.yml) | 文書型、metadata、language format、公開検査構造 |
 | [`tools/docs_manifest.yml`](../tools/docs_manifest.yml) | 文書inventory、正本・通約関係、概念所有、imports / exports / returns / delegations |
 | [`tools/maintenance_rules.yml`](../tools/maintenance_rules.yml) | 用語置換、衝突防止、公開境界、warning条件 |
-| `tools/docs_index.json` / `docs_graph.json` / public projections | manifest等から生成されるread model |
+| `tools/docs_index.json` / `tools/docs_graph.json` / `tools/docs_public_catalog.json` / `tools/docs_public_graph.json` | manifest等から生成されるread model |
 | [`scripts/check_public_format.py`](../scripts/check_public_format.py) | Markdown、リンク、metadata、文書関係の公開前検査 |
 | `scripts/validate_docs_manifest.py` / contract / Navigator checks | manifest契約、文書契約、UI投影の回帰検査 |
 | `.github/workflows/` | push / pull request / deployment時の自動検査 |
-| `navigator/` | Public / Developer readerの投影面。定義所有・登録承認を行うauthorityではない |
+| `navigator/` | Public / Developer文書閲覧面と『原論』の実験Navigator。表示は定義所有・登録承認・数学的証明ではない |
+| `tools/euclid_13_beta_audit/` | 『原論』の参照・αβ計算データ。研究結果の計算条件を照合するための資材 |
+| `scripts/rebuild_document_read_models.py` / `tools/public_site.yml` | read modelの再生成・検査、Pages用配布対象の管理 |
 
-生成read modelとNavigatorは、公開体系を読みやすくするための投影である。表示上の便利さから理論権限を逆流させない。
+生成read modelとNavigatorは、公開体系を読みやすくするための投影である。表示上の便利さから理論権限を逆流させない。GitHubリポジトリとGitHub Pagesは同じ配布境界ではない。Pagesには公開用catalog・graph、文書、許可された閲覧資材を投影し、`_build/pages/`は生成物として手編集しない。公開・登録の変更はmanifestと配布条件へ戻す。
 
 ---
 
@@ -339,9 +367,9 @@ DSSIの実装コードはSOリポジトリへ同梱しない。外部公開さ�
 
 返路は「下位の結果を上位理論へ取り込んで同化する」ためだけにあるのではない。既存定義を変更しない、局所仮説として保持する、公開層へ移さない、理解不能と反証を分離したまま保留する、といった判断も返りの一種である。
 
-SO Reflexive Philosophical Researchは、この返路をSO自身の判断へ適用する。Correctness / Logic / Structural Studiesは、形式化が原概念を取りこぼす地点を返す。Visual Materialsは、レンダリングで失われた条件をsourceへ返す。Creative Offshootsは、共有文法の外へ出たときに発生する通約失敗、反論、反証候補、創造的変形、残差を返す。
+SO Reflexive Philosophical Researchは、この返路をSO自身の判断へ適用する。Metaphysical Approachとその監査工学研究は、生成・分析の各経路へ形成資料、計算結果、形式化による損失、反例・残差を返す。Visual Materialsは、レンダリングで失われた条件をsourceへ返す。Creative Offshootsは、共有文法の外へ出たときに発生する通約失敗、反論、反証候補、創造的変形、残差を返す。
 
-v5.1では役割境界を明示するが、既存文書の全面的な再配置は行わない。カテゴリー混在の監査は後続の独立工程とする。
+v5.1で明示した役割境界を保持する。v5.2.0に向けた01の二経路と05の研究線の接続は、この返路を具体化する。全面的な体系再設計はv6の課題とし、生成と分析の接触は両者の一致を保証しない。
 
 ---
 
@@ -369,7 +397,10 @@ v5.1では役割境界を明示するが、既存文書の全面的な再配置�
 - 認識と意味：Boundary Epistemological Critique → Cognitive Axis Formation → Optional Axiom Modules → Truth Management
 - 倫理・組織・平和：Cognitive Dynamics → Port Allocation → Organizational Boundary → Specification for Peace
 - 判断・自己監査：[`SO_Reflexive_Philosophical_Research`](../04_Applications/SO_Reflexive_Philosophical_Research/README.md) → Judgment Transparency Topology → Historical Attestation
-- 正しさ・形式化：[`Correctness_Logic_and_Structural_Studies`](../05_Research_Notes/Metaphysical_Approach/README.md)
+- 生成・分析・両者の接触：[`01_Sat_Truth/README.md`](../01_Sat_Truth/README.md) → 生成経路・分析経路・総括
+- 正しさ・形式化の研究：[`Metaphysical_Approach`](../05_Research_Notes/Metaphysical_Approach/README.md) → Engineering Research on Correctness
+- 社会境界・制度との比較：[`Social_Boundary_Notes`](../05_Research_Notes/Social_Boundary_Notes/README.md)
+- 計算実験と操作：[`『原論』命題Navigatorガイド`](../06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md)
 - 外部接触・異質系への曝露：[`07_Creative_Offshoots`](../07_Creative_Offshoots/README.md) → [`自動運転された正しさを止めるために`](../07_Creative_Offshoots/Adversarial_Exposure/自動運転された正しさを止めるために.ja.md) / [`問いを閉じず、境界を踏まないために`](../07_Creative_Offshoots/Literary_Essays/Questions_Boundaries_and_Peace.ja.md)
 - 物理近接研究：Physics Correspondence Policy → Physical Cosmological Notes
 - 公開・通約規則：Glossary → Publication and Commensuration Policy → Term Collision Registries
@@ -407,7 +438,7 @@ This document presents the public repository of **Scientific Ontology** from thr
 
 This document does not own the detailed definitions of individual concepts. Human-readable public definition ownership and conceptual lineage are maintained in [`GLOSSARY.md`](../GLOSSARY.md), while machine-readable document relations are maintained in [`tools/docs_manifest.yml`](../tools/docs_manifest.yml).
 
-Public inclusion is governed in principle by the root [`.gitignore`](../.gitignore).
+Public inclusion is determined by the root [`.gitignore`](../.gitignore), publication state in the manifest, destination-specific distribution conditions, and Human approval together. Repository placement, adoption as an authoritative text, registration, and publication are distinct states. The structural map below also describes placements under preparation for publication.
 
 ---
 
@@ -456,7 +487,7 @@ The public repository is most stably read through the following regions.
 
 `navigator` is a projection surface for reading the public documents, not an owner of definitions or registration judgments. Machine-readable document identity, language relations, concept ownership, imports, exports, returns, and delegations are governed by [`tools/docs_manifest.yml`](../tools/docs_manifest.yml).
 
-These regions are not ranks of maturity or importance. Layers 04–07 differ mainly by **distance and function** relative to the archetypal core. v5.1 fixes these role boundaries without performing a comprehensive migration of existing documents.
+These regions are not ranks of maturity or importance. Layers 04–07 differ mainly by **distance and function** relative to the archetypal core. v5.1 made these role boundaries explicit without a comprehensive migration. The placement prepared for v5.2.0 retains these distinctions while providing two generative and analytical routes and their contact surface in 01.
 
 ---
 
@@ -471,7 +502,13 @@ The System Map is not a fixed inventory of every file. It shows **which region i
 │
 ├─ 00_Overview/                  # public maps, operation, claim strength, correspondence policy
 │
-├─ 01_Sat_Truth/                # structural determination, applied metaphysics, reality, cognition/truth conditions
+├─ 01_Sat_Truth/                # shared foundations, structural determination, reality, cognition/truth conditions
+│  ├─ Transcendent_Source/       # generative route: generative record, commentary, overview
+│  │  ├─ Arcive/                # earlier AMP formation material (current path spelling)
+│  │  └─ Formation_History/     # formation history of generative metaphysics
+│  ├─ Transcendental_Analysis/   # analytical route: correctness and proposition-system alpha/beta audit
+│  │  └─ Formation_History/     # formation history of audit and computational philosophy
+│  └─ 分析と生成のあいだ_存在境界と体系の展開.ja.md  # contact between the two routes
 ├─ 02_Raj_Beauty/               # communication, history, difference, dynamics, energetic correspondence vocabulary
 ├─ 03_Tam_Goodness/             # axioms, protocols, commensuration, meaning construction, return, ethics
 │
@@ -489,35 +526,38 @@ The System Map is not a fixed inventory of every file. It shows **which region i
 ├─ 05_Research_Notes/
 │  ├─ Language_Meaning_and_Communication_Phase_Studies/
 │  ├─ Cognitive_Dynamics_Communication_Studies/
-│  ├─ Correctness_Logic_and_Structural_Studies/
 │  ├─ Cross_Domain_Ontological_Notes/
 │  ├─ Physical_Cosmological_Notes/
 │  ├─ Social_Boundary_Notes/
 │  ├─ AI_Personality_Notes/
-│  └─ Literary_Ontological_Notes/
+│  ├─ Literary_Ontological_Notes/
+│  └─ Metaphysical_Approach/     # formation sources, generation, history, physics-adjacent studies
+│     └─ Engineering Research on Correctness/  # audit theory and implementation research
 │
-├─ 06_Visual_Materials/          # rendering research over 01–05
+├─ 06_Visual_Materials/          # rendering research over 01–05 and Navigator usage guides
 │
 ├─ 07_Creative_Offshoots/
 │  ├─ Literary_Essays/          # outward contact through readable expression
 │  └─ Adversarial_Exposure/     # heterogeneous exposure, audit, residual return
 │
 ├─ 90_Repository_Governance/
-│  ├─ Publication and Commensuration Policy
-│  ├─ Translation Note
+│  ├─ Publication_and_Commensuration_Policy.md
+│  ├─ Translation_Note.md
 │  ├─ Terminology/
 │  ├─ Assessment/               # candidate protocol; not public authority
 │  └─ Release_Update/
 │
 ├─ 99_Private_Core_Not_Included/
 │
-├─ navigator/                   # public/developer projection surface
+├─ navigator/                   # public/developer document readers; Euclid experiment viewer
 ├─ tools/                       # manifest / registry / maintenance / generated read models
+│  ├─ assessment/              # assessment research assets
+│  └─ euclid_13_beta_audit/     # Euclid calculation data
 ├─ scripts/                     # validators / builders / release helpers
 └─ .github/workflows/           # automated checks and deployment
 ```
 
-Absence from this diagram does not imply exclusion from publication. Current document state is checked through the manifest, directory READMEs, and Navigator read models. Conversely, mention here does not itself establish definition ownership or registration.
+Absence from this diagram does not imply exclusion from publication. Current document state is collated against the actual files, manifest, directory READMEs, and Navigator read models. Conversely, mention here does not itself establish authoritative adoption, definition ownership, or public registration. `Arcive` retains the spelling of the existing directory; this map does not rename it.
 
 ---
 
@@ -545,6 +585,7 @@ The Glossary is also a governance document, but remains at the root because it i
 
 Its primary responsibilities are:
 
+- Authorial Research Stance and Public Declaration: separates research purpose, descriptive responsibility, and social action from individual concept-definition authority.
 - Operational Outline: boundary events, action, return, responsibility partition, and mobility.
 - Concept Network: cross-owner relations, reading routes, and return paths.
 - System Map: repository and publication architecture.
@@ -552,7 +593,7 @@ Its primary responsibilities are:
 - Claim Strength Table: claim strength, publication layer, and validation responsibility.
 - Physics Correspondence Policy: conditions and safeguards for contact with physics-adjacent vocabulary.
 
-When `04_Applications/SO_Reflexive_Philosophical_Research`, `05_Research_Notes/Correctness_Logic_and_Structural_Studies`, or `07_Creative_Offshoots` becomes structurally active, Overview documents should update the connections and return paths rather than redefining the local material.
+When the responsibilities of the two routes in 01, `04_Applications/SO_Reflexive_Philosophical_Research`, `05_Research_Notes/Metaphysical_Approach`, or `07_Creative_Offshoots` change, Overview documents should update the connections and return paths rather than redefine the local material.
 
 ---
 
@@ -565,6 +606,20 @@ The three layers are not fixed academic disciplines but **archetypal phases** th
 Sat / Truth is the phase in which Scientific Ontology takes its widest boundary and asks what structure is being posited. Publicly, applied metaphysics provides the main exploratory orientation while Boundary Realism constrains the range of responsible claims.
 
 Questions of existence and reality therefore sit alongside the conditions of cognition, truth, meaning, observation, and provisional correctness. This does not mean that every metaphysical speculation belongs in 01; the central question is what makes a structure count as formed and publicly assertable.
+
+#### Two Routes and Their Contact Surface within 01
+
+The Four Axioms of Existence, Boundary Realism, Meaning Generation Model, and Boundary Epistemological Critique with its annotations remain the shared foundations. The current placement can also be read through the following routes; authoritative adoption and publication state are reviewed separately.
+
+| Route or contact surface | Current placement and document responsibilities |
+|---|---|
+| `Transcendent_Source` | Considers generation from the blank Axiom I and Axiom II, “For something to appear is for differentiation to co-arise,” without possessing an undetermined root through description. The generative record is a candidate authoritative text; the commentary and overview support reading and examination; `Formation_History` records formation history, while `Arcive` retains earlier AMP formation material. |
+| `Transcendental_Analysis` | Traces established propositions and judgments back to supporting relations, loss of validity, and conditions of re-adjudication. *Correctness, Individuality, Absence, and Cut* owns SO's operational engineering definition of correctness; the alpha/beta audit text explains calculation and reading in Euclid's *Elements*; `Formation_History` records the formation of audit and computational philosophy. |
+| `分析と生成のあいだ_存在境界と体系の展開.ja.md` | A synthesis juxtaposing the routes and bringing them into contact through definitions, implementation, and conditions of judgment. It does not presuppose agreement or mutual derivation. |
+
+Generative hypotheses, computational experiments, formation histories, and synthesis have distinct responsibilities. Placement in 01 does not promote a generative record or formation history into an established axiom or proof. Audit calculations distinguish recorded references and effects of cuts from mathematical derivability, and resource-bounded search termination from non-derivability. Gamma measurement remains a research proposal rather than an established engineering result.
+
+See [`01_Sat_Truth/README.md`](../01_Sat_Truth/README.md) for document entrances.
 
 ### 6.2 `02_Raj_Beauty` — Communication, Difference, and Dynamics
 
@@ -612,17 +667,19 @@ A cross-cutting research line treating language, meaning, grammar, speech, comme
 
 Studies continuous cognition together with the operational discretization needed for existence phases, ports, capacity, and responsibility, connecting to organizational boundaries, boundary diplomacy, and peace specifications.
 
-### 8.3 `Correctness_Logic_and_Structural_Studies`
+### 8.3 `Metaphysical_Approach` and `Engineering Research on Correctness`
 
-Studies whether correctness, logic, structural representation, closure, redundancy, frontier, cognitive axes, and finite-resource computation can be commensurated into formal and computational expressions **without redefining existing SO concepts**.
+Established as a research surface in v5.1.1, [`Metaphysical_Approach`](../05_Research_Notes/Metaphysical_Approach/README.en.md) collates AMP, ITS, and Gödel-related formation sources, generative metaphysics, historical computation, and physics-adjacent research. Formation sources are not proof of the current authoritative texts. This surface retains supply lines to the generative route in 01 and unresolved questions returned from it.
 
-At present the README is the research entrance. Formalization candidates including `Spine` are not canonical definitions. Even useful formalization must return conditions and residuals lost in the mapping to the original concept owners.
+Its nested `Engineering Research on Correctness` studies whether correctness, logic, structural representation, closure, redundancy, frontier, cognitive axes, and finite-resource computation can be commensurated into formal and computational expressions **without redefining existing SO concepts**. It holds alpha/beta structural specifications, computer–LLM division of labor, the evolution of implementation models, and experimental calculations, returning results and residuals to the analytical route in 01. The former `Correctness_Logic_and_Structural_Studies` is no longer a separate directory in the current structure.
+
+Formalization candidates including `Spine` are not by themselves canonical definitions. Even useful formalization must return conditions and residuals lost in the mapping to the original concept owners. Generative research and audit engineering do not constitute proofs of one another.
 
 ### 8.4 Other research lines
 
 - `Cross_Domain_Ontological_Notes`: asymmetry, return ethics, narrative, consent boundaries, and other cross-domain readings.
 - `Physical_Cosmological_Notes`: stronger physics- and cosmology-adjacent hypotheses and correspondence candidates.
-- `Social_Boundary_Notes`: AI adoption, social boundaries, value circulation, and DSSI-related research.
+- `Social_Boundary_Notes`: AI adoption, social boundaries, value circulation, and DSSI-related research. Comparative commensuration with EU institutional design and research on lock-dismantling costs also connect here. This comparative line distinguishes institutional receipt of objections from the ability to alter structures and recover resources, and separates facts about EU law from SO hypotheses. Publication of individual documents depends on registration and approval.
 - `AI_Personality_Notes`: AI personality, history loops, return stability, and logical sandboxes.
 - `Literary_Ontological_Notes`: literature read as worldmaking, history, belief, and boundary rather than empirical proof.
 
@@ -634,7 +691,7 @@ See [`Research_Notes_Index.md`](../05_Research_Notes/Research_Notes_Index.md) fo
 
 ## 9. `06_Visual_Materials` — Rendering Research
 
-`06_Visual_Materials` is the rendering-research surface for projecting concepts and research from 01–05 into other perceptual and expressive forms. Its current public artifacts are primarily conceptual posters and reading notes.
+`06_Visual_Materials` is the rendering-research surface for projecting concepts and research from 01–05 into other perceptual and expressive forms. Its public artifacts include conceptual posters and reading notes, the [Document Navigator quick guide (Japanese)](../06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md), and the [Euclid alpha/beta/gamma Navigator guide](../06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md). Calculation and interpretation belong to the analytical route in 01, usage and screenshots to 06, and the working viewer and experiment surface to `navigator`.
 
 Visual materials are not substitutes for theoretical texts, empirical evidence, or formal proof. The task includes asking what becomes visible through rendering, what is compressed away, and which conditions, reservations, and claim-strength information must return to the source text.
 
@@ -684,13 +741,15 @@ This region contains governance rather than substantive research. It governs pub
 | [`tools/Public_Format_Registry.yml`](../tools/Public_Format_Registry.yml) | document types, metadata, language formats, public-validation structure |
 | [`tools/docs_manifest.yml`](../tools/docs_manifest.yml) | inventory, authoritative/commensurated relations, concept ownership, imports / exports / returns / delegations |
 | [`tools/maintenance_rules.yml`](../tools/maintenance_rules.yml) | terminology replacement, collision prevention, publication boundaries, warning conditions |
-| `tools/docs_index.json` / `docs_graph.json` / public projections | generated read models derived from governance sources |
+| `tools/docs_index.json` / `tools/docs_graph.json` / `tools/docs_public_catalog.json` / `tools/docs_public_graph.json` | generated read models derived from governance sources |
 | [`scripts/check_public_format.py`](../scripts/check_public_format.py) | pre-publication validation of Markdown, links, metadata, and document relations |
 | `scripts/validate_docs_manifest.py` / contract / Navigator checks | regression checks for manifest contracts, document contracts, and UI projection |
 | `.github/workflows/` | automated checks and deployment on repository events |
-| `navigator/` | Public / Developer reader projection; not an authority for definition ownership or registration approval |
+| `navigator/` | Public / Developer document readers and Euclid experimental Navigator; presentation does not establish definition ownership, registration approval, or mathematical proof |
+| `tools/euclid_13_beta_audit/` | Euclid reference and alpha/beta calculation data for collating the conditions of research results |
+| `scripts/rebuild_document_read_models.py` / `tools/public_site.yml` | read-model regeneration and validation; Pages distribution configuration |
 
-Generated read models and Navigator make the public system easier to inspect. Presentation convenience must not be allowed to flow backward into theoretical authority.
+Generated read models and Navigator make the public system easier to inspect. Presentation convenience must not be allowed to flow backward into theoretical authority. The GitHub repository and GitHub Pages do not have identical distribution boundaries. Pages projects the public catalog and graph, documents, and permitted reader assets; `_build/pages/` is generated and must not be edited by hand. Changes to publication and registration return to the manifest and distribution rules.
 
 ---
 
@@ -724,9 +783,9 @@ This system is not a one-way hierarchy. Layers 01–03 form an archetypal genera
 
 A return path is not only a mechanism for absorbing lower-layer results into higher theory. Non-revision, local retention as a hypothesis, continued exclusion from the public layer, or suspension while incomprehension is distinguished from refutation can all be legitimate return outcomes.
 
-SO Reflexive Philosophical Research applies return to SO's own judgment process. Correctness / Logic / Structural Studies returns points where formalization loses conditions from source concepts. Visual Materials returns conditions lost through rendering. Creative Offshoots returns failed commensuration, objections, candidate refutations, creative deformation, and residuals exposed outside the shared grammar.
+SO Reflexive Philosophical Research applies return to SO's own judgment process. Metaphysical Approach and its audit-engineering research return formation material, computational results, formalization losses, counterexamples, and residuals to the respective generative and analytical routes. Visual Materials returns conditions lost through rendering. Creative Offshoots returns failed commensuration, objections, candidate refutations, creative deformation, and residuals exposed outside the shared grammar.
 
-v5.1 makes these role boundaries explicit without performing a comprehensive migration of existing documents. Category-mixing audit remains a later independent task.
+The role boundaries made explicit in v5.1 are retained. The two routes in 01 and the research lines in 05 prepared for v5.2.0 make these returns more concrete. Comprehensive system redesign remains a task for v6; contact between generation and analysis does not guarantee agreement.
 
 ---
 
@@ -754,7 +813,10 @@ Purpose-specific entrances are as follows.
 - Cognition and meaning: Boundary Epistemological Critique → Cognitive Axis Formation → Optional Axiom Modules → Truth Management
 - Ethics, organization, and peace: Cognitive Dynamics → Port Allocation → Organizational Boundary → Specification for Peace
 - Judgment and reflexive audit: [`SO_Reflexive_Philosophical_Research`](../04_Applications/SO_Reflexive_Philosophical_Research/README.md) → Judgment Transparency Topology → Historical Attestation
-- Correctness and formalization: [`Correctness_Logic_and_Structural_Studies`](../05_Research_Notes/Metaphysical_Approach/README.md)
+- Generation, analysis, and their contact: [`01_Sat_Truth/README.md`](../01_Sat_Truth/README.md) → generative route, analytical route, synthesis
+- Correctness and formalization research: [`Metaphysical_Approach`](../05_Research_Notes/Metaphysical_Approach/README.en.md) → Engineering Research on Correctness
+- Social boundaries and institutional comparison: [`Social_Boundary_Notes`](../05_Research_Notes/Social_Boundary_Notes/README.md)
+- Computational experiments and usage: [`Euclid proposition Navigator guide`](../06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md)
 - External contact and heterogeneous exposure: [`07_Creative_Offshoots`](../07_Creative_Offshoots/README.en.md) → [`Stopping Correctness on Autopilot`](../07_Creative_Offshoots/Adversarial_Exposure/Stopping_Correctness_on_Autopilot.en.md) / [`Questions, Boundaries, and Peace`](../07_Creative_Offshoots/Literary_Essays/Questions_Boundaries_and_Peace.en.md)
 - Physics-adjacent research: Physics Correspondence Policy → Physical Cosmological Notes
 - Publication and commensuration rules: Glossary → Publication and Commensuration Policy → Term Collision Registries
