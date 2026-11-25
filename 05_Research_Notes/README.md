@@ -29,11 +29,13 @@
 結果・反例・残差を上流へ返送
 ```
 
+生成・分析の二経路に関する研究成果は[01のREADME](../01_Sat_Truth/README.md)から辿る。05はその形成源、方法、失敗、外部比較、未解決の仮説を保持する。重要な研究であることと、公開基礎の定義を所有することは別である。
+
 Research Notesは基礎層を暗黙に更新しない。昇格には、定義所有、主張強度、非主張境界、通約、反証条件の再確認が必要である。
 
 ## 2. Public Scope and Claim Profile / 公開範囲と主張強度
 
-このREADMEの公開プロファイルは、メタデータ欄に示す。各文書固有の主張強度は本文メタデータと主張強度表を参照する。
+このREADMEの公開プロファイルと文書ごとの現行メタデータは[`docs_manifest.yml`](../tools/docs_manifest.yml)を参照する。主張強度は[主張強度・公開レイヤー対応表](../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)と各文書の主張・非主張境界に照らして読む。登録状態は内容の承認を意味しない。
 
 ## 3. Included / Not Included / 含むもの・含まないもの
 
@@ -43,9 +45,7 @@ Research Notesは基礎層を暗黙に更新しない。昇格には、定義所
 - 物理・宇宙論近接仮説
 - 認識動態・通信・組織境界研究
 - 横断的倫理・物語・非対称性研究
-- 社会境界とネゲントロピー経済
-
-ネゲントロピー経済は経験的経済理論ではなく、熱力学的証明ではなく、政策提案ではない。
+- 社会境界、制度の変更可能性、ネゲントロピー経済（経験的経済理論、熱力学的証明、政策提案ではない）
 - AI人格と帰還安定性
 - 文学的存在論読解
 - 生成形而上学、形成源、履歴計算、物理近接仮説、および正しさ・監査を論理・構造・計算へ通約する研究
@@ -66,7 +66,7 @@ Research Notesは基礎層を暗黙に更新しない。昇格には、定義所
 - [`Cognitive_Dynamics_Communication_Studies/README.md`](Cognitive_Dynamics_Communication_Studies/README.md)：シームレスな認識通信、存在相圧縮、ポート、組織境界
 - [`Cross_Domain_Ontological_Notes/README.md`](Cross_Domain_Ontological_Notes/README.md)：非対称性、再照合、返りの倫理、物語的真理
 - [`Physical_Cosmological_Notes/README.md`](Physical_Cosmological_Notes/README.md)：内在時間、宇宙史、PINGER、カオス、論理-深度軸
-- [`Social_Boundary_Notes/README.md`](Social_Boundary_Notes/README.md)：AI導入、社会境界、ネゲントロピー経済
+- [`Social_Boundary_Notes/README.md`](Social_Boundary_Notes/README.md)：AI導入、社会境界、制度設計の比較、ネゲントロピー経済
 - [`AI_Personality_Notes/README.md`](AI_Personality_Notes/README.md)：論理サンドボックス、履歴ループ、帰還安定性
 - [`Literary_Ontological_Notes/README.md`](Literary_Ontological_Notes/README.md)：文学作品と創作宇宙の構造読解
 - [`Metaphysical_Approach/README.md`](Metaphysical_Approach/README.md)：AMP/ITS/Gödel系の形成源、生成形而上学、歴史計算、物理近接研究と、その内部の正しさ・監査工学を扱う研究面。v6正本を先取りして確定せず、監査方法と監査実施も分離する。

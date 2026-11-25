@@ -44,7 +44,7 @@
 
 本READMEは、標準科学、法令、政策、既存分野の定義を置き換えるものではない。
 
-このREADMEの公開プロファイルは、メタデータ欄に示す。各文書固有の主張強度は本文メタデータと主張強度表を参照する。
+このREADMEの公開プロファイルと文書ごとの現行メタデータは[`docs_manifest.yml`](../tools/docs_manifest.yml)を参照する。主張強度は[主張強度・公開レイヤー対応表](../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)と各文書の主張・非主張境界に照らして読む。登録状態は内容の承認を意味しない。
 
 ## 3. Included / Not Included / 含むもの・含まないもの
 
@@ -56,6 +56,7 @@
 - 意味生成モデル
 - 境界認識批判と注解
 - 有限資源下の「正しい」の成立・保持・失効・再照合条件
+- 生成記録・解説・概説、二つの形成史、命題体系の計算と読み方、分析と生成の接触面（新規文書の正本責任と公開採否は審査対象）
 
 含まないもの：
 
@@ -67,17 +68,33 @@
 
 ## 4. Documents / 文書一覧
 
-1. [`Boundary_Realism_Principle.md`](./Boundary_Realism_Principle.md)
-2. [`AMP入門（形成史料）`](./Transcendent_Source/Arcive/AMP_Introduction.md)
-3. [`Four_Axioms_of_Existence.md`](./Four_Axioms_of_Existence.md)
-4. [`Meaning_Generation_Model.md`](./Meaning_Generation_Model.md)
-5. [`Boundary_Epistemological_Critique.ja.md`](./Boundary_Epistemological_Critique.ja.md) / [`en`](./Boundary_Epistemological_Critique.en.md)
-6. [`正しさ・個性・無・切断（日本語正本）`](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [`英語通約`](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
-7. [`Boundary_Epistemological_Critique_Annotations.ja.md`](./Boundary_Epistemological_Critique_Annotations.ja.md) / [`en`](./Boundary_Epistemological_Critique_Annotations.en.md)
-8. [応用形而上学体系・生成記録](./Transcendent_Source/応用形而上学体系_生成記録稿.md) / [解説書](./Transcendent_Source/応用形而上学体系_解説書.md)
-9. [応用形而上学体系・概説](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [英語通約](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)
-10. [生成形而上学の形成史](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)
-11. [命題体系のαβ監査](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)
+### 共通基礎
+
+1. [境界実在性の原則](./Boundary_Realism_Principle.md)：存在の留保と公開基底原則。
+2. [存在の四大表公理](./Four_Axioms_of_Existence.md)：公開基礎への入口。生成記録の公理Ⅰ・Ⅱと同一の公理列として扱わない。
+3. [意味生成モデル](./Meaning_Generation_Model.md)：意味・クオリア・履歴の公開モデル。
+4. [境界認識批判](./Boundary_Epistemological_Critique.ja.md) / [`en`](./Boundary_Epistemological_Critique.en.md)：知の成立条件。 [注解](./Boundary_Epistemological_Critique_Annotations.ja.md) / [`en`](./Boundary_Epistemological_Critique_Annotations.en.md)は思想史との照合面であり、本文の定義を所有しない。
+
+### 生成の経路 — `Transcendent_Source`
+
+1. [応用形而上学体系・生成記録稿](./Transcendent_Source/応用形而上学体系_生成記録稿.md)：公理Ⅰ・Ⅱと定理列の正本候補。
+2. [応用形而上学体系・解説書](./Transcendent_Source/応用形而上学体系_解説書.md)：生成記録の読解・補助解釈・検討。定理の採否を所有しない。
+3. [応用形而上学体系・概説](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [`en`](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)：読解の入口。v5.1.1では非正本の研究概説として公開され、現稿も生成記録を代行しない。
+4. [生成形而上学の形成史](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)：問題と試行の形成履歴。現行定義の所有者ではない。
+5. [AMP入門（形成史料）](./Transcendent_Source/Arcive/AMP_Introduction.md)：旧稿・系譜。現在の上位権限ではない。
+
+### 分析の経路 — `Transcendental_Analysis`
+
+1. [正しさ・個性・無・切断](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [`en`](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)：SOにおける「正しい」の工学的運用定義を保持する公開正本。
+2. [命題体系のα・β監査――計算と読み方](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md)：『原論』を対象にした条件付き計算と解釈。参照上の失効と数学的な導出不可能性を区別する。
+3. [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)：問題と実装の形成・採否・残差。現行の実装仕様や計算台帳ではない。
+
+### 二経路の接触
+
+- [分析と生成のあいだ――存在境界と体系の展開](./分析と生成のあいだ_存在境界と体系の展開.ja.md)：二つの接近方法を対置し、成立条件と次の研究課題を示す総括。統合済みの証明ではない。
+
+01の配置は文書の研究上の役割を示す。生成記録・解説・二つの形成史・計算と読み方・総括の六文書は、現行台帳で配置審査中（`planned` / `provisional`）。現物の存在を公開決定や概念所有と同一視しない。これらへの案内は公開準備中の配置を示すものであり、現行公開版の収録を保証しない。
+
 
 ## 5. Maintenance Notes / 運用メモ
 
@@ -93,6 +110,7 @@
 - 応用文書が基礎定義を暗黙に変更しないようにする。
 - 強い物理仮説はResearch Notesへ置く。
 - 版履歴ではなく恒久的な責務を記す。
+- 形成源・実装候補・試行記録は[05 形而上学的アプローチ](../05_Research_Notes/Metaphysical_Approach/README.md)、操作資料は[06 視覚資料](../06_Visual_Materials/README.md)を参照する。
 
 # English Commensurated Rendering
 

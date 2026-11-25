@@ -47,7 +47,7 @@ Metaphysical Approach
 関連する正本・研究線・将来のv6再構成へ返送
 ```
 
-このディレクトリは、v6の応用形而上学正本を先取りして確定する場所ではない。現時点で正本候補へ向かう道筋を可視化しつつ、未確定部分、物理対応の強度、監査実装との距離を残す研究面である。
+このディレクトリは、応用形而上学の正本採否を決定する場所ではない。生成記録と分析の計算・読解に関する現在の到達点は[01の二経路](../../01_Sat_Truth/README.md)へ接続し、05には形成源、方法の推移、比較・検討、実装仕様候補と残差を保持する。v6での体系再構成を先取りして確定しない。
 
 ## 2. Public Scope / 公開範囲
 
@@ -155,14 +155,14 @@ Metaphysical Approach
    β監査実装モデルの推移
 ```
 
-αとβの方法は研究資産として保持するが、Repository全体への監査実施が完了したことを意味しない。
+αとβの方法は研究資産として保持する。『原論』を用いた計算と結果の読み方は01の分析経路に位置づけ、操作案内は[06 視覚資料](../../06_Visual_Materials/README.md)に置く。この計算実験はRepository全体へのα・β監査の完了を意味しない。γの測定構想・試作と妥当性検証も区別する。
 
 ## 5. Upstream and Return Paths / 上流と返路
 
 ### 5.1 主な上流
 
 - [`../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md`](../../01_Sat_Truth/Boundary_Epistemological_Critique.ja.md)
-- [`../../01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md`](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
+- [正しさ・個性・無・切断](../../01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)
 - [`../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md`](../../02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md)
 - [`../../00_Overview/Physics_Correspondence_Policy.ja.md`](../../00_Overview/Physics_Correspondence_Policy.ja.md)
 - [`../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md`](../../00_Overview/Truth_Management_and_Boundary_PDCA.ja.md)
@@ -175,7 +175,7 @@ AMP/ITS/Gödel系形成資料は、本ディレクトリの形成源ではある
 - 認識軸・履歴場に関する差分は`02_Raj_Beauty`および関連Research Notesへ返す。
 - 物理対応の強度・不一致はPhysics Correspondence Policyを経由して保持する。
 - 監査実装の失敗、抽出不能、偽陽性・偽陰性は、理論反証と実装失敗を分けて研究線へ返す。
-- 応用形而上学正本の再構成は、v6側の明示的な正本改訂として行い、本ディレクトリから自動採用しない。
+- 応用形而上学の正本候補の採否とv6側の体系再構成は明示的な正本改訂として扱い、本ディレクトリから自動採用しない。
 
 ## 6. Maintenance Notes / 運用メモ
 

@@ -11,7 +11,7 @@
 
 ## 1. Directory Role / ディレクトリの位置づけ
 
-この小分類は、社会制度、責任配分、信用、価値、貨幣、残差、残渣、AI導入を、境界と履歴から研究する。
+この小分類は、社会制度、責任配分、信用、価値、貨幣、残差、残渣、AI導入を、境界と履歴から研究する。差分や異議を受け取ることと、それが判断・制度の変更へ作用することを区別し、既存の機能を保持したまま変更できる条件も調べる。
 
 社会批判を未処理の排出文として置くのではなく、誰の境界にどの負荷が現れ、何が価値として可視化され、何が残渣として外部化されるかを概念モデルへ減速する。
 
@@ -23,9 +23,8 @@
 
 - AI導入を同期閉鎖として読む研究
 - DSSIにおける観測、判断主権、説明責任の返送
-- ネゲントロピー経済
-
-ネゲントロピー経済は経験的経済理論ではなく、熱力学的証明ではなく、政策提案ではない。
+- 制度的な通信、履歴保持、構造変更、ロック解体費用の比較研究
+- ネゲントロピー経済（経験的経済理論、熱力学的証明、政策提案ではない）
 - 意味生成と交換
 - 残差・残渣、信用、責任、価値の概念モデル
 
@@ -43,6 +42,8 @@
 2. [`Negentropy_Economy_and_Meaning_Generation.ja.md`](./Negentropy_Economy_and_Meaning_Generation.ja.md) / [`en`](./Negentropy_Economy_and_Meaning_Generation.en.md)
 3. [`Negentropy_Economy_Principles.ja.md`](./Negentropy_Economy_Principles.ja.md) / [`en`](./Negentropy_Economy_Principles.en.md)
 4. [`DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md) / [`en`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md) — DSSI Core Aの公開実装系列は [ConnectBits v0.5.0 Public Preview](https://zenodo.org/records/22689146) へ接続する。
+
+収録準備中：『通信から構造変更へ――EU制度設計との比較通約とロック解体費用』。EUの制度・既存研究を比較対象として、差分の受領と実効的な構造変更、既存機能の保持と局所解除を検討する独立研究ノート。法令の記述とSO側の研究仮説を区別する。現物はあるが、台帳への登録と公開対象の確定は未了である。
 
 ## 4. Maintenance Notes / 運用メモ
 

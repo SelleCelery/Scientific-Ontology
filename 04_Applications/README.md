@@ -38,7 +38,7 @@
 
 ## 2. Public Scope and Claim Profile / 公開範囲と主張強度
 
-このREADMEの公開プロファイルは、メタデータ欄に示す。各文書固有の主張強度は本文メタデータと主張強度表を参照する。
+このREADMEの公開プロファイルと文書ごとの現行メタデータは[`docs_manifest.yml`](../tools/docs_manifest.yml)を参照する。主張強度は[主張強度・公開レイヤー対応表](../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)と各文書の主張・非主張境界に照らして読む。登録状態は内容の承認を意味しない。
 
 応用できることは、正しいことや有効性が実証されたことを意味しない。特定分野へ持ち出したとき、その分野側の証拠規則、法的条件、専門語彙、既存研究を別途尊重する。
 

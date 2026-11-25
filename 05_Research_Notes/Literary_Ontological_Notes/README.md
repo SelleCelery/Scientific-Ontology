@@ -38,7 +38,7 @@
 
 - [`reading-blue-light.ja.md`](./reading-blue-light.ja.md) / [`en`](./reading-blue-light.en.md)  
   既存文学への構造読解。
-- [`Literature_as_Worldmaking.ja.md`](./Literature_as_Worldmaking.ja.md) / `en`
+- [`Literature_as_Worldmaking.ja.md`](./Literature_as_Worldmaking.ja.md) / [`en`](./Literature_as_Worldmaking.en.md)
   文学を、世界制作発表として読む。
 - [`The_Transparent_Ghost_and_the_Bit.ja.md`](./The_Transparent_Ghost_and_the_Bit.ja.md)
   オシロスコープ、センテンスという雲、ビット的コミット、透明な幽霊、有機交流電燈を接続し、LLMを意味形成の観測面として読む日本語正本。英語通約は保留中。

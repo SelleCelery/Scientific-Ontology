@@ -46,6 +46,7 @@ AMP / ITS は、こうした仮説の形成起源または高強度モデルと�
 3. [`Cosmological_Topological_Dynamics.ja.md`](./Cosmological_Topological_Dynamics.ja.md) / [`en`](./Cosmological_Topological_Dynamics.en.md)
 4. [`PINGER_Hypothesis_and_History_Field_Topology.ja.md`](./PINGER_Hypothesis_and_History_Field_Topology.ja.md) / [`en`](./PINGER_Hypothesis_and_History_Field_Topology.en.md)
 5. [`Chaos_Theory_and_Logical_Depth_Axis.ja.md`](./Chaos_Theory_and_Logical_Depth_Axis.ja.md) / [`en`](./Chaos_Theory_and_Logical_Depth_Axis.en.md)
+6. [内在時間（亜エンタングル）通信モデル](./内在時間（亜エンタングル）通信モデル.ja.md) / [`en`](./Intrinsic-Time_Sub-Entanglement_Communication_Model.en.md)：旧PINGER仮説を通信・内在時間・履歴中心に再整理する研究ノート。標準物理学の置換ではなく、旧稿も形成履歴として参照できる。
 
 ## 4. Maintenance Notes / 運用メモ
 

@@ -78,31 +78,33 @@
 
 ## 3. Documents / 文書一覧
 
-1. [`Speech_as_Sequential_Decompression.ja.md`](./Speech_as_Sequential_Decompression.ja.md)
+英語通約が現存する個別文書には対文書へのリンクを付す。このREADME自身の英語通約は未作成であり、個別文書の通約状況とは区別する。返りの台帳には[日本語版](Return_Intake_Log.ja.md)と[部分英語通約](Return_Intake_Log.en.md)があり、現行台帳では後者の収録範囲はRI-0001〜RI-0013である。
+
+1. [`Speech_as_Sequential_Decompression.ja.md`](./Speech_as_Sequential_Decompression.ja.md) / [`en`](./Speech_as_Sequential_Decompression.en.md)
    全体圧、逐次的除圧、残差保持切断、自己聴取。
 
-2. [`Grammar_as_a_Meaning_Pressure_Channel.ja.md`](./Grammar_as_a_Meaning_Pressure_Channel.ja.md)
+2. [`Grammar_as_a_Meaning_Pressure_Channel.ja.md`](./Grammar_as_a_Meaning_Pressure_Channel.ja.md) / [`en`](./Grammar_as_a_Meaning_Pressure_Channel.en.md)
    言語・談話・関係・身体／身振り・媒体／制度の多層文法。
 
-3. [`Meaning_as_Collation_and_Return_Path.ja.md`](./Meaning_as_Collation_and_Return_Path.ja.md)
+3. [`Meaning_as_Collation_and_Return_Path.ja.md`](./Meaning_as_Collation_and_Return_Path.ja.md) / [`en`](./Meaning_as_Collation_and_Return_Path.en.md)
    作動的意味循環、言語的統覚、返路閉鎖、感情と思考、思考としての愛。
 
-4. [`Semantic_Network_Topology_and_Commensuration_Bandwidth.ja.md`](./Semantic_Network_Topology_and_Commensuration_Bandwidth.ja.md)
+4. [`Semantic_Network_Topology_and_Commensuration_Bandwidth.ja.md`](./Semantic_Network_Topology_and_Commensuration_Bandwidth.ja.md) / [`en`](./Semantic_Network_Topology_and_Commensuration_Bandwidth.en.md)
    異種ノード、距離・帯域、返り期待値、相転移、認識軸依存不可逆性、三つの記述位相、研究線の中央照合面。
 
-5. [`Intension_Extension_and_False_Extension.ja.md`](./Intension_Extension_and_False_Extension.ja.md)
+5. [`Intension_Extension_and_False_Extension.ja.md`](./Intension_Extension_and_False_Extension.ja.md) / [`en`](./Intension_Extension_and_False_Extension.en.md)
    内包を照合往復の内部、外延を返路ある接続、偽外延を返路なき根拠化として扱う。
 
-6. [`Commensuration_as_Cross_Grammatical_Collation.ja.md`](./Commensuration_as_Cross_Grammatical_Collation.ja.md)
+6. [`Commensuration_as_Cross_Grammatical_Collation.ja.md`](./Commensuration_as_Cross_Grammatical_Collation.ja.md) / [`en`](./Commensuration_as_Cross_Grammatical_Collation.en.md)
    差分、残差、返路、概念所有、主張強度を保持する通約。
 
-7. [`Linguistic_Frame_Differences_between_Japanese_and_English.ja.md`](./Linguistic_Frame_Differences_between_Japanese_and_English.ja.md)
+7. [`Linguistic_Frame_Differences_between_Japanese_and_English.ja.md`](./Linguistic_Frame_Differences_between_Japanese_and_English.ja.md) / [`en`](./Linguistic_Frame_Differences_between_Japanese_and_English.en.md)
    意味確定・保留・責任配置に関する対照仮説と反例。
 
-8. [`AI_Language_Generation_and_Grammatical_Frames.ja.md`](./AI_Language_Generation_and_Grammatical_Frames.ja.md)
+8. [`AI_Language_Generation_and_Grammatical_Frames.ja.md`](./AI_Language_Generation_and_Grammatical_Frames.ja.md) / [`en`](./AI_Language_Generation_and_Grammatical_Frames.en.md)
    分布的制約状態、逐次生成、生成経路残差候補の運用的推定。
 
-9. [`Compressed_Experience_Qualia_and_Literature.ja.md`](./Compressed_Experience_Qualia_and_Literature.ja.md)
+9. [`Compressed_Experience_Qualia_and_Literature.ja.md`](./Compressed_Experience_Qualia_and_Literature.ja.md) / [`en`](./Compressed_Experience_Qualia_and_Literature.en.md)
    文学一般を定義せず、圧縮経験、再展開、クオリア差分接触を扱う。
 
 ### 3.1 Return Intake-linked Extension / 返り接続型拡張正本

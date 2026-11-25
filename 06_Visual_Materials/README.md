@@ -47,9 +47,9 @@
 2. [`Scientific_Ontology_Conceptual_Poster.en.png`](./Scientific_Ontology_Conceptual_Poster.en.png)
 3. [`Scientific_Ontology_Conceptual_Poster_Note.md`](./Scientific_Ontology_Conceptual_Poster_Note.md)
 4. [文書閲覧Navigator――最初の使い方](./Document_Navigator_Quick_Guide.ja.md)（操作案内・画面例）
-5. [ユークリッド『原論』α・β・γ命題Navigator――操作と結果の読み方](./Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md)（画面構成・上下流の色分け・I.4等によるαβγ実践・比較・順位・結果解釈）
+5. [ユークリッド『原論』α・β・γ命題Navigator――操作と結果の読み方](./Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md) / [`en`](./Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md)（画面構成・上下流の色分け・I.4等によるαβγ実践・比較・順位・結果解釈）
 
-画像だけで理解を閉じず、注記とConcept Networkを併読する。
+画像だけで理解を閉じず、注記とConcept Networkを併読する。原論の計算条件と数値の意味は[01の分析経路](../01_Sat_Truth/README.md)を参照する。操作ガイドは計算方法の定義所有者ではない。文書Navigatorの操作案内は日本語版のみが現行台帳に登録されている。
 
 ## 5. Maintenance Notes / 運用メモ
 

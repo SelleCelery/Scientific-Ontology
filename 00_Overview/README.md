@@ -15,6 +15,8 @@
 
 この層は単なる事務的メタ層ではない。基礎概念が、境界認識批判、認識生成、認識運用、応用、返送へどう展開するかを示す読解面である。
 
+研究目的・概念関係・ファイル配置は同じ地図ではない。Concept Networkは概念と読解経路、System Mapは現行の配置と各層の責務、著者の研究姿勢と公開宣言は記述の動機と公開上の責任を案内する。今回の生成・分析の二経路とその接触面は[01のREADME](../01_Sat_Truth/README.md)から辿る。
+
 公開・通約・用語衝突の統治規則は、[`90_Repository_Governance`](../90_Repository_Governance/README.md)が担当する。
 
 ### 構造上の位置
@@ -42,7 +44,7 @@
 
 本READMEは、標準科学、法令、政策、既存分野の定義を置き換えるものではない。
 
-このREADMEの公開プロファイルは、メタデータ欄に示す。各文書固有の主張強度は本文メタデータと主張強度表を参照する。
+このREADMEの公開プロファイルと文書ごとの現行メタデータは[`docs_manifest.yml`](../tools/docs_manifest.yml)を参照する。主張強度は[主張強度・公開レイヤー対応表](../00_Overview/Claim_Strength_and_Publication_Layer_Table.ja.md)と各文書の主張・非主張境界に照らして読む。登録状態は内容の承認を意味しない。
 
 ## 3. Included / Not Included / 含むもの・含まないもの
 
@@ -95,7 +97,7 @@
 - 文書関係の機械可読な正本は`tools/docs_manifest.yml`で管理する。
 - 日本語正本と英語通約の射程を一致させる。
 - 全体運用方針が変わる場合は、ルートREADME、Roadmap、Concept Network、System Map、Glossaryをまとめてレビューする。
-- `SO_Reflexive_Philosophical_Research`、`Correctness_Logic_and_Structural_Studies`、`07_Creative_Offshoots`のように公開入口や返路を変える面が構造的に有効になった場合、単独ファイル追加として処理せず、Overviewの地図群へ戻して位置づけを同期する。
+- `SO_Reflexive_Philosophical_Research`、01の生成・分析の二経路、`Metaphysical_Approach`、`07_Creative_Offshoots`のように公開入口や返路を変える面が構造的に有効になった場合、単独ファイル追加として処理せず、Overviewの地図群へ戻して位置づけを同期する。
 
 # English Commensurated Rendering
 

@@ -22,7 +22,7 @@
   ──内容は公開しない──
 99 Public Boundary Notice
   ↓
-公開定義は01–06とGlossaryだけで理解可能
+公開文書と公開参照先だけで読解可能
 ```
 
 Private lineageは概念系譜を示すが、公開定義所有権を与えない。
