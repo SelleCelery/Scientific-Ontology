@@ -8,7 +8,9 @@
 >
 > **Language:** English commensurated rendering.
 >
-> **Japanese authoritative source:** `応用形而上学体系_概説書.ja.md`
+> **Japanese authoritative source:** [応用形而上学体系　概説](応用形而上学体系_概説書.ja.md)
+>
+> **Related readings:** [Generative Record](Applied_Metaphysics_System_Generative_Record.en.md) · [Commentary](Applied_Metaphysics_System_Commentary.en.md)
 
 ## I. Before Naming the World
 
@@ -60,7 +62,7 @@ Logic does not exist simply because someone first wrote down rules. It can inste
 
 When the same route is repeatedly used, it is no longer necessary to discover the route from the beginning every time. A path makes it possible to proceed farther. Yet once a path exists, that path also makes certain directions easier to take than others. Order therefore has two aspects at once: it opens possibilities, and it constrains the directions in which possibilities are likely to unfold.
 
-Within reusable order, the portion that can be redirected toward further formation is read here as **negentropy**. When part of that order is used to preserve a particular structure, the structure persists. This is fixation, or **Lock**. The fixed order has not disappeared. It has changed from a condition available for other uses into a condition devoted to maintaining something.
+Within reusable order, the portion that can be redirected toward further formation is read here as **negentropy**. When part of that order is used to preserve a particular structure, the structure persists. This is fixation, or **lock**. The fixed order has not disappeared. It has changed from a condition available for other uses into a condition devoted to maintaining something.
 
 Fixation can look like a loss of freedom, but without fixation nothing can persist. Reusable paths, memory, bodies, and the conditions that allow us to return to the same place would all be difficult to sustain. At the same time, the stronger fixation becomes, the harder it may be to redirect previously available order into a new path. This makes another operation important: loosening what has been fixed, tracing the route by which it was formed, and recovering portions that can be reused.
 
@@ -88,7 +90,7 @@ To say that two things are related does not yet require knowing how many meters 
 
 What if we suppose that causality comes first, and separation emerges later? A change in a field acquires a stable form of transmission. Its manner of transmission becomes comparable, and separation can be read as distance. As relations of distance stabilize, something like spatial arrangement becomes thinkable. This opens a route for constructing space without assuming it from the beginning.
 
-As a physical clue for this generative hypothesis, the system imagines a transition in which primordial gravitational-wave-like propagation changes and light becomes stabilized as electromagnetic transmission. This is **not** a claim that standard physics has established such a transformation process. In contemporary physics, gravitational waves and electromagnetic waves are treated as phenomena of different fields. The attempt here is generative: to imagine **the constitution of distance from the fact that relation can reach elsewhere**.
+As a physical clue for this generative hypothesis, the system imagines a transition in which primordial gravitational wave-like disturbances are transformed and light becomes stabilized as electromagnetic transmission. This is **not** a claim that standard physics has established such a transformation process. In contemporary physics, gravitational waves and electromagnetic waves are treated as phenomena of different fields. The attempt here is generative: to imagine **the constitution of distance from the fact that relation can reach elsewhere**.
 
 For that reason, this route need not function as a chronological list of every physical event. Omitting the strong interaction or other phenomena does not imply that they did not exist. The route selectively passes through the kinds of action and structure that make the generative relation toward the present world easier to see.
 
@@ -98,7 +100,7 @@ The use of physical vocabulary here is not an attempt to exhaust the world in ph
 
 Particles appear to us as small, independent objects. But it is also possible to imagine part of a changing field maintaining a local form through continuous renewal. Consider, for example, a structure that preserves a certain form while remaining within motion and interaction, as a solitary wave does.
 
-Under this reading, when something continues as one local structure, internal and external actions become distinguishable, and its persistence contains a sequence of updates. If one update creates the condition for the next, an intrinsic order exists. If those updates become countable, the sequence can be treated as a local time.
+Under this reading, when something continues as one local structure, internal and external actions become distinguishable, and its persistence contains a sequence of updates. If one update creates the condition for the next, an intrinsic order exists. If those updates can be counted, the sequence can be treated as a local time.
 
 Reading local persistence this way differs somewhat from saying that “a thing exists in time.” The fact that the thing persists already contains an internal order of renewal. This image cannot simply be imposed as an exact physical model of all elementary particles. The purpose here is to approach the problem of time from local persistence and boundary rather than by first positing independent entities.
 
@@ -166,7 +168,7 @@ This is why the system calls itself *Applied* Metaphysics. Its purpose is not to
 
 ### Guide for Returning to the Candidate Authoritative Text
 
-This overview can be mapped back to *Applied Metaphysics System: Generative Record, Second Draft* as follows.
+This overview can be mapped back to the [Generative Record of the Applied Metaphysics System](Applied_Metaphysics_System_Generative_Record.en.md), Second Draft, as follows.
 
 | Overview | Corresponding part of the candidate authoritative text |
 | --- | --- |
