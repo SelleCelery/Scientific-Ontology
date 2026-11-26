@@ -1280,23 +1280,21 @@ It is not physical mass density.
 
 ---
 
-## Null / Void / 無
+## Absence / 無（運用語・旧通約の区別）
 
-**Canonical Japanese:** 無  
-**English commensuration:** Null / Void  
-**Rendering distance:** R3-R4
-**Private lineage:** AMP Core; ITS  
-**Public generative source:** Boundary and history-field documents  
-**Public definition owner:** Public definition remains distributed; the current Glossary entry is provisional pending registry consolidation.  
-**Operationalized in:** Historical cutoff, meaning-loop failure, and cosmological research notes.  
+**Canonical Japanese:** 無
+**English commensuration:** Absence（SOの工学的運用語）
+**Public definition owner:** [正しさ・個性・無・切断](01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [English](01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 
-履歴接続が破断し、意味ループを形成または維持できない状態。
+SOの運用上の無は、単一の状態ではない。予期された接続の欠落、切断、未探知等を区別し、現在の構造が予測・要求・記憶する接続と観測された接続との差を扱う。無それ自体を物理的な力としない。個別の条件・分類は正本文書による。
 
-A state in which historical connection is severed and a meaning loop cannot form or persist.
+Operational Absence is not a single state or a physical force. Distinguish the absence of an expected connection, a cut, non-detection, and other cases according to the owner document. The difference between expected/required/remembered connections and observed connections may create search pressure.
 
-単なる不存在と同一ではない。
+### Null / Void / 無
 
-It is not identical to simple nonexistence.
+**Legacy and contextual renderings / 旧通約・局所語：** `Null / Void` は旧Glossaryの履歴接続破断・意味ループ不成立を読む局所通約として追跡可能性を保つ。旧AMPの形而上学的な「無」に対する `Nihil` と、現行生成記録の定理19における `Absence` は文書の射程を区別する。公理Ⅰの空白を「無」という実体へ置換しない。生成記録の無とSO工学上の無を同一の形式定義に統合したものではない。
+
+Retain Null / Void for traceability to the earlier glossary's reading of broken historical connection and meaning-loop failure. Nihil in earlier AMP contexts, Absence in Theorem 19 of the current generative record, and operational Absence in SO must be read in their respective scopes. The blank of Axiom I is not a substance named nothingness. See the [generative record](01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md).
 
 ---
 
@@ -1583,6 +1581,69 @@ A former or non-preferred term retained for traceability to earlier documents.
 
 ---
 
+# Part IX. v5.2.0 Research Vocabulary / v5.2.0研究語彙
+
+以下は新たな全体系の定義一覧ではない。今回の通約で用いた局所的な表記と、参照すべき日本語本文を示す。評価・主張審査・定義所有の承認を追加しない。
+
+These are local commensuration choices and source pointers, not newly established definitions for the entire framework or approved claim assessments.
+
+## Generative Vocabulary / 生成の語彙
+
+出典：[応用形而上学体系・生成記録稿](01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md) / [English](01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md)。
+
+| 日本語 | English | 読解上の区別 / Reading boundary |
+|---|---|---|
+| 分化・共発 | differentiation; co-arising / co-arise | 公理Ⅱの生成関係。時計時間上の同時発生を前提にしない / does not presuppose simultaneous clock-time events. |
+| 形成関係・形成履歴 | formative relation; formative history | 履歴の保持と現在の探知・作用可能性を区別 / retention does not imply present detectability or direct efficacy. |
+| 固定・解体・回収 | fixation; dismantling; recovery | 固定された秩序の消滅とは別であり、回収は原状復帰に限らない / fixation is not disappearance; recovery need not restore the former configuration. |
+| 外在時間 | external time | 異なる局所系の更新間の対応が共有履歴として固定される構成。内在時間の項を参照 / shared correspondence among local update sequences; see Intrinsic Time. |
+
+## Analysis and Audit / 分析と監査
+
+出典：[命題体系のαβ監査](01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [English](01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md)、[正しさ・個性・無・切断](01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md)。
+
+| 日本語 | English | 読解上の区別 / Reading boundary |
+|---|---|---|
+| 正しさ | correctness | SOの有限資源下の保持・失効・再開条件。truthと同一視しない / operational conditions under finite resources, not identical to truth. |
+| 審理・監査 | adjudication; audit | 命題の局所的正当化と文書・体系側の条件の監査を分ける / local justification of a proposition versus audit of document/system conditions. |
+| 失効 | invalidation | 記録された支持条件の喪失。偽と同一ではない / loss of recorded support, not falsity. |
+| Spine | Spine | 下流への影響と代替不能性を別に検討する候補 / candidate examined for downstream impact and non-substitutability separately. |
+| α監査 | alpha audit | 採録参照の切断と失効伝播 / cut and propagation of invalidation on recorded references. |
+| β監査 | beta audit | 採録経路Hと到達先Xを資源的性質の手掛かりとする現行計算 / current use of admitted paths H and destinations X as resource-related clues; not the historical beta specification. |
+| H・X | entropy H; exergy X | Hは採録経路数、Xは異なる下流到達先数。標準熱力学量・実測計算費用ではない / counts defined for the graph, not thermodynamic quantities or measured computing costs. |
+| γ | gamma | 接続・結合を読む試作指標。真理の確定器ではない / prototype coupling indicator, not a truth test. |
+| C1・C2 | C1 / C2 test conditions | 独立後続／共有後続の仮想外部条件。実性能測定ではない / independent/shared hypothetical successor settings, not runtime performance. |
+
+## Language and Meaning / 言語と意味
+
+出典：[センテンス・クラウドとビット・プローブ](05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md) / [English](05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md)。
+
+| 日本語 | English | 読解上の区別 / Reading boundary |
+|---|---|---|
+| センテンス・クラウド | sentence cloud | 分節前後の意味形成の対象を読む局所語 / local reading of an object of meaning formation, not a physical cloud. |
+| センテンス閉回路 | sentence loop | 意味形成の閉回路標本を扱う研究候補 / candidate semantic-loop sample, not a proof of consciousness. |
+| ビット的観測コミット | bit-like observational commitment | 対象への離散的な問いと参照可能な結果の確定。標準bitを再定義しない / discrete question and commitment of a referable result; does not redefine the standard bit. |
+| 異基盤構造通約 | cross-substrate structural commensuration | 人間・AI等の異なる基盤間の構造比較。同一の実体・意識を仮定しない / structural comparison without assuming identical substrates or consciousness. |
+
+## Institutional Research / 制度研究
+
+出典：[通信から構造変更へ](05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) / [English](05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md)。
+
+| 日本語 | English | 読解上の区別 / Reading boundary |
+|---|---|---|
+| 履歴質量 | history mass | このノートでは保持履歴の組成と結合状態を読む作業概念。抵抗・物理質量と同一ではない / working concept of history composition and bonding, not resistance itself or physical mass. |
+| 局所解除 | local release | 必要機能と回収可能資源を検討した部分的解除。常に全体解体より優れるとは限らない / selective release after examining functions and recoverable resources; not always preferable to wholesale dismantling. |
+| ロック解体費用 | costs of dismantling locks | 維持・変更・補償・移行等の費用の分解候補。実測された一般法則ではない / candidate decomposition of costs, not an empirically established general law. |
+| 質的偽装 | qualitative disguise | 構成機能の変化が総出力の維持に隠れる検討対象 / examination of hidden functional change behind preserved aggregate output. |
+
+## Manifest-owned Metadata / manifest所有の文書データ
+
+文書の登録状態・公開区分・言語関係等の現行値は [docs_manifest.yml](tools/docs_manifest.yml) を所有点とする。本文ヘッダーの有無は主張の成熟度を示さない。v5.2.0ではヘッダーのない登録文書をv6への先行移行として扱い、既存ヘッダーと本文の読解条件は保存する。
+
+The manifest owns current document metadata. Header presence is not a maturity rating. Headerless registered documents are early migration toward v6; existing headers and substantive reading conditions are retained for now.
+
+---
+
 ## 2. Maintenance Rule / 運用上の注意
 
 新しい公開概念を追加する場合、次を確認する。
@@ -1604,7 +1665,7 @@ A former or non-preferred term retained for traceability to earlier documents.
 
 `De-Registry`、`Topology-first`、`三層変換監査 / three-layer transformation audit`、`Historical Attestation`は、SO再帰的哲学研究またはrepository governanceで用いる方法・記録語である。判断透明性そのものは複数の監査・応用面へ再利用されるためGlossaryへ置くが、これらの形成手順を中核概念へ自動昇格させない。
 
-`Spine`は、`05_Research_Notes/Correctness_Logic_and_Structural_Studies`で検査中の研究候補語であり、現時点では公開基礎の正規語彙へ昇格させない。
+`Spine`は、[命題体系のαβ監査](01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md)で検査する研究候補語であり、現時点では公開基礎の正規語彙へ昇格させない。以下の研究語彙の索引も同様である。
 
 `Living Canonical`および`Return Intake`も、現時点では言語・意味・通信位相研究の保守運用語であり、存在境界論の中核概念とは扱わない。
 

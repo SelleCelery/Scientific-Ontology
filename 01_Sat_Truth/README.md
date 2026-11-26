@@ -56,7 +56,7 @@
 - 意味生成モデル
 - 境界認識批判と注解
 - 有限資源下の「正しい」の成立・保持・失効・再照合条件
-- 生成記録・解説・概説、二つの形成史、命題体系の計算と読み方、分析と生成の接触面（新規文書の正本責任と公開採否は審査対象）
+- 生成記録・解説・概説、二つの形成史、命題体系の計算と読み方、分析と生成の接触面（文書ごとの主張審査と定義所有はmanifestおよび本文を参照）
 
 含まないもの：
 
@@ -77,23 +77,23 @@
 
 ### 生成の経路 — `Transcendent_Source`
 
-1. [応用形而上学体系・生成記録稿](./Transcendent_Source/応用形而上学体系_生成記録稿.md)：公理Ⅰ・Ⅱと定理列の正本候補。
-2. [応用形而上学体系・解説書](./Transcendent_Source/応用形而上学体系_解説書.md)：生成記録の読解・補助解釈・検討。定理の採否を所有しない。
+1. [応用形而上学体系・生成記録稿](./Transcendent_Source/応用形而上学体系_生成記録稿.md) / [`en`](./Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md)：公理Ⅰ・Ⅱと定理列を保持する生成側の基準本文。
+2. [応用形而上学体系・解説書](./Transcendent_Source/応用形而上学体系_解説書.md) / [`en`](./Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md)：生成記録の読解・補助解釈・検討。定理の採否を所有しない。
 3. [応用形而上学体系・概説](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [`en`](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)：読解の入口。v5.1.1では非正本の研究概説として公開され、現稿も生成記録を代行しない。
-4. [生成形而上学の形成史](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)：問題と試行の形成履歴。現行定義の所有者ではない。
+4. [生成形而上学の形成史](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md) / [`en`](./Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md)：問題と試行の形成履歴。現行定義の所有者ではない。
 5. [AMP入門（形成史料）](./Transcendent_Source/Arcive/AMP_Introduction.md)：旧稿・系譜。現在の上位権限ではない。
 
 ### 分析の経路 — `Transcendental_Analysis`
 
 1. [正しさ・個性・無・切断](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [`en`](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)：SOにおける「正しい」の工学的運用定義を保持する公開正本。
-2. [命題体系のα・β監査――計算と読み方](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md)：『原論』を対象にした条件付き計算と解釈。参照上の失効と数学的な導出不可能性を区別する。
-3. [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)：問題と実装の形成・採否・残差。現行の実装仕様や計算台帳ではない。
+2. [命題体系のα・β監査――計算と読み方](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [`en`](./Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md)：『原論』を対象にした条件付き計算と解釈。参照上の失効と数学的な導出不可能性を区別する。
+3. [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md) / [`en`](./Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md)：問題と実装の形成・採否・残差。現行の実装仕様や計算台帳ではない。
 
 ### 二経路の接触
 
-- [分析と生成のあいだ――存在境界と体系の展開](./分析と生成のあいだ_存在境界と体系の展開.ja.md)：二つの接近方法を対置し、成立条件と次の研究課題を示す総括。統合済みの証明ではない。
+- [分析と生成のあいだ――存在境界と体系の展開](./分析と生成のあいだ_存在境界と体系の展開.ja.md) / [`en`](./Between_Analysis_and_Generation.en.md)：二つの接近方法を対置し、成立条件と次の研究課題を示す総括。統合済みの証明ではない。
 
-01の配置は文書の研究上の役割を示す。生成記録・解説・二つの形成史・計算と読み方・総括の六文書は、現行台帳で配置審査中（`planned` / `provisional`）。現物の存在を公開決定や概念所有と同一視しない。これらへの案内は公開準備中の配置を示すものであり、現行公開版の収録を保証しない。
+01の配置は文書の研究上の役割を示す。生成記録・解説・二つの形成史・計算と読み方・総括の六文書と対応英語文書はv5.2.0の公開カタログ対象として登録された。登録状態は`provisional`であり、主張審査・概念所有の承認とは区別する。生成記録の基準本文としての役割と四大表公理との関係は、本文の読解条件に従う。
 
 
 ## 5. Maintenance Notes / 運用メモ
@@ -122,7 +122,7 @@ Before communication content, it asks what may count as existence, contact, obse
 
 This is why metaphysics, axioms, Boundary Realism, conditions of meaning, and Boundary Epistemological Critique belong here.
 
-Two research routes have distinct responsibilities: `Transcendent_Source` traces generative conditions and formative source materials; `Transcendental_Analysis` audits supporting conditions, losses, and reopening of propositions. [Analysis and Generation](./分析と生成のあいだ_存在境界と体系の展開.ja.md) connects them without giving either route universal authority.
+Two research routes have distinct responsibilities: `Transcendent_Source` traces generative conditions and formative source materials; `Transcendental_Analysis` audits supporting conditions, losses, and reopening of propositions. [Between Analysis and Generation](./Between_Analysis_and_Generation.en.md) connects them without giving either route universal authority.
 
 ## 1. Structural Position
 
@@ -175,10 +175,13 @@ Not included:
 5. [`Boundary_Epistemological_Critique.ja.md`](./Boundary_Epistemological_Critique.ja.md) / [`en`](./Boundary_Epistemological_Critique.en.md)
 6. [Japanese authoritative correctness model](./Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md) / [English commensuration](./Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md)
 7. [`Boundary_Epistemological_Critique_Annotations.ja.md`](./Boundary_Epistemological_Critique_Annotations.ja.md) / [`en`](./Boundary_Epistemological_Critique_Annotations.en.md)
-8. [Generative record](./Transcendent_Source/応用形而上学体系_生成記録稿.md) / [commentary](./Transcendent_Source/応用形而上学体系_解説書.md)
+8. [Generative record](./Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md) / [JA](./Transcendent_Source/応用形而上学体系_生成記録稿.md); [commentary](./Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md) / [JA](./Transcendent_Source/応用形而上学体系_解説書.md)
 9. [Generative overview (JA)](./Transcendent_Source/応用形而上学体系_概説書.ja.md) / [EN](./Transcendent_Source/Applied_Metaphysics_System_Overview.en.md)
-10. [Generative formation history](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)
-11. [Proposition audit](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [audit formation history](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)
+10. [Generative formation history](./Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md) / [JA](./Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md)
+11. [Proposition audit](./Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md) / [JA](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md); [audit formation history](./Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md) / [JA](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md)
+12. [Between Analysis and Generation](./Between_Analysis_and_Generation.en.md) / [JA](./分析と生成のあいだ_存在境界と体系の展開.ja.md)
+
+These six Japanese documents and their English counterparts are registered for the v5.2.0 public catalog; provisional metadata registration does not approve claims or change concept ownership. The generative record retains the reading conditions of its source.
 
 ## 4. Return and Maintenance
 

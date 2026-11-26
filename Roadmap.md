@@ -96,11 +96,12 @@ v4.3.0では、その境界への移動を引き継ぎ、境界認識の批判�
 
 ## 2. 現在地
 
-v4.3.0までにStage Cの公開基礎が形成され、v5.0.0でStage Dが開いた。**v5.1.0は2026-09-18に公開され、v5.1.1は2026-10-26に公開された。** 現行Public Editionは **v5.1.1** であり、版固有Zenodo DOIは **10.5281/zenodo.23658812** である。
+v4.3.0までにStage Cの公開基礎が形成され、v5.0.0でStage Dが開いた。**v5.1.0は2026-09-18に公開され、v5.1.1は2026-10-26に公開された。** 本版は **v5.2.0**、版固有Zenodo DOIは **10.5281/zenodo.24562272** である。公開状態・公開日は[Release Notes](RELEASE_NOTES.md)に委ねる。
 
 - **v5.0.0**：Operational Outline、言語・意味・通信位相研究、文学、同意境界、DSSI研究面を公開し、返りを受けるStage Dを開始した。
 - **v5.1.0**：SO再帰的哲学研究、historical attestation、判断透明性、公開／非公開source境界、文書contractとNavigator、`正しさ・個性・無・切断`、04–07の機能境界、07の外部曝露面を整合し、修正・scope制限・未解決残差を返路付きで保持する自己監査の足場を成立させた。
 - **v5.1.1**：v5.1.0の主題「境界に触れたあと、何を持ち帰り、何を直し、何を未解決として残すか」を据え置き、サブテーマとして「正しさを、形而上からの演繹と形而下からの工学で挟み込む」を置く。著者の研究姿勢と能動的Returnを公開メタ記述へ分離し、「正しさ」で審理と監査、位相と再審理条件を分ける。05では`Metaphysical_Approach`へ生成形而上学・形成源・歴史計算・物理近接研究・Engineering Research on Correctnessを再配置し、日英対の『応用形而上学体系 概説』をnon-canonicalなv6 transition previewとして置き、英語通約を拡張する。Repository側ではchecker観測面を分離した決定論的machine-audit laneを実験導入する。
+- **v5.2.0**：01に生成と分析の二経路を明示し、生成記録・解説・概説・二つの形成史・命題体系のαβ監査・両経路の接触面を日英で整備する。EU制度比較を05の独立研究として置き、差分の受領と構造変更を区別する。manifestの所有方式を維持し、ヘッダーのない文書はv6への先行移行とする。
 - **Axis-invariant correctness criterion** / 軸内容不変の正しさ判定規則：v5.1.0最終監査で露出したworking hypothesisは引き続き未確定である。v5.1.1の位相付き審理・監査分離は、この仮説を自動的に証明も棄却もしない。
 - **v5.x**：研究・実装・外部照合を順次追加し、各応用から返る残差によって上流概念を再照合する。
 
@@ -108,7 +109,16 @@ v5.1.1で重要なのは、**正しさを形而上からの演繹と形而下か
 
 同様に、machine auditは理論の正しさを機械的に判定する仕組みではない。既存checkerのissueをpublic format、repository structure、semantic review、operational integrityへ分け、監査対象として宣言した面だけをAuditFinding候補へ変換する。**Finding != Verdict** を固定し、正本文書・概念owner・意味判断への自動writebackは行わない。detectorがunsupportedである領域は、そのまま未対応として残す。このmachine-audit laneはRepository全体のα／β監査に先行する下層実装であり、α／β監査そのものではない。**Repository全体へのα／β監査はv5.1.1公開時点では未実施である。**
 
-v5.1.1は2026-10-26に公開され、版固有Zenodo DOIは **10.5281/zenodo.23658812** である。manifest / read-model同期は成立しており、現行Public Editionでは **public 183文書・日英62 pair families** を公開値として扱う。v5.1.0の **157文書・49 pair families** は直前版の履歴値として保持する。
+v5.1.1は2026-10-26に公開され、版固有Zenodo DOIは **10.5281/zenodo.23658812** である。manifest / read-model同期は成立しており、v5.1.1では **public 183文書・日英62 pair families** を公開値として扱った。v5.1.0の **157文書・49 pair families** は直前版の履歴値として保持する。
+
+### v5.2.0の到達点とv6への返路
+
+- **分析**：[命題体系のαβ監査](01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md)では『原論』全13巻の607項目を入力とし、465命題について記録参照の切断・失効、採録経路H、到達先Xを操作できるようにした。C1/C2は仮想的外部接続条件であって探索器の実性能測定ではない。別証明の探索とRepository全体へのαβ監査は別課題である。γと保持／再導出費用は未検証の研究対象として残す。
+- **生成**：[応用形而上学体系](01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md)は公理Ⅰを空白に保ち、公理Ⅱから分化・関係・構造・観測を考える。定理列の公開は全定理の形式的導出・実証や四大表公理との同一性を意味しない。形成史の採否と現行の主張審査を区別する。
+- **接触**：[分析と生成のあいだ](01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md)で、成立した体系から遡る方法と生成の側から降りる方法を対置する。今後は探索可能な範囲、説明の成立、判断の変更を区別し、自然知能・人工知能の形成、通信、習慣と再形成の研究へ接続する。
+- **社会**：[EU制度比較](05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md)で、通信の受領、認識、再審理、構造変更、資源回収の接合を比較対象とする。早期失効検出・局所解除・ロック解体費用低減は検証仮説であり、制度の実効性や政策の優越を実証したものではない。
+
+v5.2.0のmanifestと試験公開カタログは203文書・日英74組を収録する。公開時の正式生成・総合検証は別途行う。v6では概念所有・説明本拠地・基礎記述の再照合に加え、文書データをmanifestに集約する。今回は既存ヘッダーを保存し、未設定の文書を先行移行として扱う。v6の理論的採否、構造再編、個別実装の完成時期はこの版で確定しない。
 
 v5系の開始線は、次である。
 
@@ -457,6 +467,7 @@ Stage Eへ進む条件は、概念が実装可能になったことだけでは�
 | v5.0.0 | Stage D opening | Operational Outline、言語・意味・通信位相研究、文学、同意境界、DSSI研究面を公開し、代謝型の外部照合を開始 |
 | v5.1.0 | Stage D / reflexive audit and external exposure | SO再帰的哲学研究、historical attestation、判断透明性、公開／非公開source境界、文書contract・Navigator、`正しさ・個性・無・切断`、04–07の機能境界、Creative Offshootsの外部曝露面を整合し、自己監査と境界運用の公開足場を成立 |
 | v5.1.1 | Stage D / metaphysical research and audit convergence | 著者研究姿勢と能動的Return、審理／監査分離、位相付き正しさ、Metaphysical Approachへの研究線再配置、英語通約拡張、Finding != Verdictを固定した実験的Repository machine auditをPublic Editionとして固定 |
+| v5.2.0 | Stage D / analysis and generation | 生成記録・形成史・原論αβ計算・二経路の接触・EU制度比較・日英通約・manifest集約の先行移行 |
 | v5.x | Stage D-E | 実装・汎用化・外部照合・反証条件・アプリケーション・会計・AI比較を順次追加 |
 | v6 candidate | Structural transition | v5系の基礎記述面、概念所有、中核不変項、説明本拠地そのものの再編が必要になった場合に検討 |
 
@@ -554,11 +565,12 @@ v4.3.0 continues that movement by connecting critique, formation, and operation 
 
 ## 2. Current Position
 
-v4.3.0 established the public basis of Stage C, and v5.0.0 opened Stage D. **v5.1.0 was published on 2026-09-18, and v5.1.1 was published on 2026-10-26.** The current Public Edition is **v5.1.1**, with version-specific Zenodo DOI **10.5281/zenodo.23658812**.
+v4.3.0 established the public basis of Stage C, and v5.0.0 opened Stage D. **v5.1.0 was published on 2026-09-18, and v5.1.1 was published on 2026-10-26.** This edition is **v5.2.0**, with version-specific Zenodo DOI **10.5281/zenodo.24562272**. Publication state and date are recorded in [Release Notes](RELEASE_NOTES.md).
 
 - **v5.0.0:** opened Stage D through the Operational Outline, Language/Meaning/Communication Phase Studies, literature, consent boundary, and the DSSI research surface.
 - **v5.1.0:** aligned SO Reflexive Philosophical Research, historical attestation, judgment transparency, public/private source boundaries, document contracts and Navigator, *Correctness, Individuality, Absence, and Cut*, the functional boundary of 04–07, and the external-exposure role of 07; it established a public foothold for preserving correction, scope restriction, and unresolved residuals with return paths.
 - **v5.1.1:** retains the v5.1.0 question of what to bring back, revise, and leave unresolved after boundary contact, and adds a subtheme: approach correctness from both sides, through deduction from metaphysics and engineering under concrete finite conditions. It separates authorial stance and active Return as a public meta statement; distinguishes adjudication from audit and adds topology-aware re-adjudication conditions to the correctness model; consolidates formation sources, generative metaphysics, historical computation, physics-adjacent research, and Engineering Research on Correctness under `Metaphysical_Approach`; exposes the paired Applied Metaphysics System Overview only as a non-canonical v6 transition preview; expands English commensuration; and introduces an experimental deterministic repository machine-audit lane.
+- **v5.2.0:** makes the generative and analytical routes in layer 01 explicit through the generative record, commentary, overview, formation histories, proposition-system alpha/beta audit, and their contact surface in Japanese and English. The EU institutional comparison is an independent research note in layer 05. Headerless documents are early adopters of manifest-owned metadata on the way to v6.
 - **Axis-invariant correctness criterion:** the working hypothesis surfaced during the v5.1.0 final audit remains unresolved. The topology/adjudication/audit work in v5.1.1 neither proves nor refutes it automatically.
 - **v5.x:** continues to add research, implementation, external collation, and returns into upstream concepts.
 
@@ -566,13 +578,22 @@ The key movement in v5.1.1 is to **approach correctness from both the metaphysic
 
 The machine-audit lane is likewise not a machine truth judge. It classifies existing checker observations into public format, repository structure, semantic review, and operational integrity, then maps only declared audit-eligible surfaces into candidate findings. **Finding != Verdict** is fixed as a boundary, there is no automatic canonical writeback, and unsupported detectors remain explicitly unsupported. This lane is a lower-layer implementation preceding broader Repository-wide alpha/beta audit execution; it is not itself the alpha/beta audit, and **no Repository-wide alpha/beta audit had been executed as of the v5.1.1 release**.
 
-v5.1.1 was published on **2026-10-26** with version-specific Zenodo DOI **10.5281/zenodo.23658812**. The manifest/read-model pipeline regenerates cleanly and the current Public Edition contains **183 public documents / 62 Japanese-English pair families**. The v5.1.0 values of **157 / 49** remain historical facts for the previous release.
+v5.1.1 was published on **2026-10-26** with version-specific Zenodo DOI **10.5281/zenodo.23658812**. The manifest/read-model pipeline regenerates cleanly and the published v5.1.1 edition contained **183 public documents / 62 Japanese-English pair families**. The v5.1.0 values of **157 / 49** remain historical facts for the previous release.
 
 The v5 series anchor remains:
 
 > **Events happen at boundaries. Neither simply subjective nor simply objective, but where different modes of description come into contact.**
 
 The DSSI application is not bundled into the SO repository. The DSSI Core A lineage has an externally released `ConnectBits v0.5.0 Public Preview`, and SO keeps a return path from its research note and implementation boundary to that artifact. Implementation results may return as evidence about observation limits, privacy, reversibility, display viscosity, and responsibility return, but they do not automatically become empirical proof of SO.
+
+### v5.2.0: achievements and return paths toward v6
+
+- **Analysis:** the [proposition-system alpha/beta audit](01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md) uses 607 items from all thirteen books of the *Elements*, with cut/invalidation operations on 465 propositions, admitted-path count H, and distinct reachable destinations X. C1/C2 are hypothetical external-connection conditions, not measured explorer performance. Alternative proofs and repository-wide alpha/beta audit remain separate tasks; gamma and retention versus re-derivation costs remain research questions.
+- **Generation:** the [Applied Metaphysics System](01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md) leaves Axiom I blank and follows differentiation, relations, structures, and observation from Axiom II. Publication of the theorem sequence does not establish formal derivation or empirical validation of all theorems, or identity with the Four Axioms of Existence. Formation-history decisions remain distinct from current claim review.
+- **Contact:** [Between Analysis and Generation](01_Sat_Truth/Between_Analysis_and_Generation.en.md) juxtaposes tracing support backward and following generation forward. Subsequent work connects finite inquiry, the establishment of explanations, and changes in judgment to the formation, communication, habits, and re-formation of natural and artificial intelligence.
+- **Society:** the [EU institutional comparison](05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) examines interfaces among reception, recognition, review, structural change, and resource recovery. Early invalidation detection, local release, and reduction of lock-dismantling costs are hypotheses to test, not proof of institutional effectiveness or policy superiority.
+
+The v5.2.0 manifest and trial public catalog include 203 documents and 74 Japanese-English pair families; final generation and release validation remain separate. For v6, review of concept ownership, explanatory bases, and foundational descriptions is accompanied by consolidation of document metadata into the manifest. Existing headers are retained in this edition; headerless documents constitute early migration. Neither theoretical re-foundation nor implementation completion dates are settled here.
 
 ## 3. Stage A — Public Foundation
 
@@ -728,6 +749,7 @@ Stage E requires not only implementable concepts but functioning routes through 
 | v5.0.0 | Stage D opening | Operational Outline, Language/Meaning/Communication Phase Studies, literature, consent boundary, DSSI research, and living-canonical return structures |
 | v5.1.0 | Stage D / reflexive audit and external exposure | Aligns SO Reflexive Philosophical Research, historical attestation, judgment transparency, public/private source boundaries, document contracts and Navigator, *Correctness, Individuality, Absence, and Cut*, the 04–07 functional boundary, and the external-exposure role of Creative Offshoots; establishes the public foothold for self-audit and boundary operation |
 | v5.1.1 | Stage D / metaphysical research and audit convergence | Fixes authorial stance and active Return, adjudication/audit separation, topology-aware correctness, the Metaphysical Approach research reorganization, expanded English commensuration, and an experimental Repository machine-audit lane with Finding != Verdict in the Public Edition |
+| v5.2.0 | Stage D / analysis and generation | Generative record and formation histories, Euclid alpha/beta computation, contact between the two routes, EU institutional comparison, English commensuration, and early manifest migration |
 | v5.x | Stage D-E | Implementation, generalization, external collation, falsification conditions, applications, accounting, and AI comparison |
 | v6 candidate | Structural transition | Considered when the explanatory base, core invariants, or concept-ownership structure itself requires reorganization |
 

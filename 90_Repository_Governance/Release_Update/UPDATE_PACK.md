@@ -64,13 +64,31 @@ zenodo:
     url: null
 ```
 
-この段階では架空DOI、仮DOI、前版DOI、全版DOIをv5.0版固有DOIとして流用しない。
+この段階では架空DOI、仮DOI、前版DOI、全版DOIを対象版の版固有DOIとして流用しない。
 
 生成物では版固有DOIを`pending`として扱い、CFFから版固有DOIと`date-released`を省略する。
 
-### Phase B — DOI assigned
+### Phase B — DOI number reserved, publication pending
 
-Zenodoで版固有DOIが確定したら、最初に`release_state.yml`だけを更新する。
+Zenodoの既存レコードから新バージョンのドラフトを作成し、版固有DOI番号を予約できる。既存schemaでは番号が割り当てられた状態を`assigned`で保持するが、それ自体はDOIの公開・解決可能性・公開日の確定を意味しない。
+
+```yaml
+release:
+  status: "release_candidate"
+  publication_date: null
+
+zenodo:
+  version_doi:
+    status: "assigned"
+    value: "10.5281/zenodo.xxxxxxxx"
+    url: "https://doi.org/10.5281/zenodo.xxxxxxxx"
+```
+
+この状態で`--dry-run`、`--write`、`--check`を通し、README・Roadmap・書誌・配布物を準備する。`--release-check`は未公開状態で停止するのが正常である。
+
+### Phase C — publication cut
+
+Humanが公開日と公開を決裁し、公開直前の最終スナップショットを作るときに`release_state.yml`を更新する。公開日を未確認のまま推測しない。公開用生成物・検証とタグの整合を別途確認し、実際の公開失敗や延期があれば未公開状態へ戻して再同期する。
 
 ```yaml
 release:
@@ -151,7 +169,7 @@ python 90_Repository_Governance/Release_Update/release_update.py --release-check
 - version-specific DOI assigned
 - 生成4ファイルがstateと完全同期
 
-したがって、DOI未発行のrelease candidate段階では、このコマンドが失敗するのが正常である。
+したがって、DOI番号が予約済みでもrelease candidate段階では、このコマンドが失敗するのが正常である。
 
 ---
 
@@ -177,7 +195,7 @@ git diff --check
 commit
 ```
 
-公開日・DOIが確定したら、同じ経路をもう一度通す。
+予約済みDOIで内容・版情報をまとめて整え、公開確定時には状態・日付の最終同期と公開用生成物の検証を行う。
 
 ---
 

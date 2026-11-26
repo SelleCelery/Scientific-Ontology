@@ -22,100 +22,84 @@ public_author:
   orcid_url: "https://orcid.org/0009-0001-5709-2669"
 
 release:
-  version: "5.1.1"
-  display_version: "v5.1.1"
-  series: "v5"
-  role: "metaphysical_research_and_audit_convergence"
-  status: "published"
-  publication_date: "2026-10-26"
+  version: 5.2.0
+  display_version: v5.2.0
+  series: v5
+  role: analysis_generation_and_structural_change
+  status: release_candidate
+  publication_date: null
   planned_publication_date: null
-  title: "Scientific Ontology (SO) / 存在境界論: Public Edition v5.1.1"
-  completion_claim: "publication_complete_not_repository_audit_completion"
-
+  title: 'Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0'
+  completion_claim: candidate_not_publication_or_audit_completion
   theme:
-    ja: "境界に触れたあと、何を持ち帰り、何を直し、何を未解決として残すか。"
-    ja_authority: "human"
-    en: "After contact at a boundary, what do we bring back, revise, and leave unresolved?"
-    en_status: "commensurated_release_theme"
-
+    ja: 境界に触れたあと、何を持ち帰り、何を直し、何を未解決として残すか。
+    ja_authority: human
+    en: After contact at a boundary, what do we bring back, revise, and leave unresolved?
+    en_status: commensurated_release_theme
   subtheme:
-    ja: "正しさを、形而上からの演繹と形而下からの工学で挟み込む。"
-    ja_authority: "human"
-    en: "Approach correctness from both sides: deduction from metaphysics and engineering under concrete finite conditions."
-    en_status: "commensurated_release_subtheme"
-
+    ja: 正しさを、形而上からの演繹と形而下からの工学で挟み込む。
+    ja_authority: human
+    en: 'Approach correctness from both sides: deduction from metaphysics and engineering under concrete finite conditions.'
+    en_status: commensurated_release_subtheme
   purpose:
-    ja: |-
-      v5.1.0は、境界接触のあとに何を持ち帰り、何を訂正し、何を未解決として残すかを公開構造へ置き、自己監査と境界運用の足場を成立させた。
-      v5.1.1では、この主題を据え置き、サブテーマとして「正しさを、形而上からの演繹と形而下からの工学で挟み込む」を置く。形成源を再検討したのは、形成源そのものを現在正本へ戻すためではなく、完全性と不完全性、無・切断、論理形成、自己参照が「正しさ」に何を要請するかを形而上側から演繹し、有限資源下の探索・審理・監査・実装という形而下側の工学による結果と照合するためである。著者の研究姿勢と能動的Returnを公開メタ記述として分離し、「正しさ」では命題レベルの審理と文書・体系レベルの監査を分け、位相付き審理と再審理条件を明示する。05ではAMP・ITS・Gödel系を現在正本の証拠へ逆投影せず形成上の補給線として扱うMetaphysical Approachを整え、生成形而上学・歴史計算・物理近接研究とEngineering Research on Correctnessを一つの研究面へ再配置する。対応する英語通約も追加・再照合する。
-      同時に、既存checkerの観測をpublic format、repository structure、semantic review、operational integrityへ分離し、明示的に監査対象とした面だけをAuditFinding候補へ写像する決定論的machine-audit laneを導入する。FindingはVerdictではなく、機械監査は正本文書・概念owner・理論命題を自動変更しない。このlaneはRepository全体のα／β監査そのものではなく、その実行に先行する下層の機械実装であり、Repository全体へのα／β監査はv5.1.1公開時点では未実施である。
-      v5.1.1は2026-10-26公開のPublic Editionであり、版固有DOIは10.5281/zenodo.23658812である。release時検証ではmanifest / read-model同期を通し、183 public catalog documents / 62 Japanese-English pair familiesを確認した。v5.1.0の公開確定値157 / 49は、その時点のrelease値として保持し、遡及的には書き換えない。
-    authority: "human"
+    ja: 'v5.1.0の自己監査と返り、v5.1.1の形而上と工学からの照合を引き継ぐ。v5.2.0では、成立した命題体系から支持条件へ遡る分析と、根源を実体として確定せず分化から関係・構造・観測へ降りる生成を対置する。01に生成記録・解説・概説、二つの形成史、命題体系のαβ監査、分析と生成の接触面を置く。生成記録の公理Ⅰは空白のまま、公理Ⅱから定理列を記述する。四大表公理との同一性、全定理の形式的導出や物理仮説の実証は確定しない。
 
+      『原論』全13巻の607項目と465命題を用いたαβ計算は、記録参照の切断・失効、HとX、仮想外部条件C1/C2のもとでの評価を操作できるようにする。γは試作段階であり、別証明の発見、実性能測定、Repository全体のαβ監査を完了したとはしない。
+
+      正しい情報を持つこと、受け取ること、理解すること、判断を変更すること、その変更が次の機会にも働くことを区別する。EU制度比較では既存制度・研究の成果を認めた上で、通信から構造変更へ至る接合部と局所解除・資源回収を研究する。自然知能・人工知能の形成、通信、習慣と再形成は次の研究課題である。
+
+      日英通約と文書案内を拡張し、manifestへ文書データを集約するv6への先行移行を行う。既存ヘッダーは保持し、ヘッダーのない登録文書を欠損としない。文書登録、計算結果、主張審査、理論の再構成、公開手続は区別する。'
+    authority: ai_draft_human_review
   highlights:
-    - id: "authorial_stance_active_return"
-      en: "Add Authorial Research Stance and Public Declaration as a public meta statement separating truth-oriented authorship, publication, social action, active Return, and formation history from concept-definition authority."
-      ja: "『著者の研究姿勢と公開宣言』を公開メタ記述として追加し、真実志向の記述、公開、社会への作用、能動的Return、形成史を概念定義の権限から分離する。"
-      status: "included"
-
-    - id: "adjudication_audit_phase"
-      en: "Refine the public correctness owner by separating proposition-level adjudication from document/system-level audit, introducing topology-aware adjudication and an explicit falsification condition for lossless collapse of topological structure."
-      ja: "公開『正しさ』ownerで、命題レベルの審理と文書・体系レベルの監査を分離し、位相付き審理と、位相構造を無損失に単一化できる場合の明示的な反証条件を追加する。"
-      status: "included"
-
-    - id: "metaphysical_approach_reorganization"
-      en: "Establish Metaphysical Approach as a research-note boundary that keeps AMP/ITS/Gödel materials as formation supply lines rather than proof, while collating generative metaphysics, historical computation, physics-adjacent hypotheses, and Engineering Research on Correctness."
-      ja: "AMP・ITS・Gödel系を論証根拠ではなく形成上の補給線として保持し、生成形而上学、歴史計算、物理近接仮説、Engineering Research on Correctnessを照合する研究面としてMetaphysical Approachを整備する。"
-      status: "included"
-
-    - id: "english_commensuration_expansion"
-      en: "Add and re-collate English commensurations across the Metaphysical Approach research line and the expanded correctness text, preserving the topology/stage/physical-phase distinction and the SO Absence / AMP Nihil boundary without promoting English to authority over the Japanese originals."
-      ja: "Metaphysical Approach研究線と拡張された『正しさ』について英語通約を追加・再照合する。SOの関係的な『位相』はtopology系、段階・局面はstage、物理相はphaseとして分け、SO運用上の『無』はAbsence、AMP固有の形而上学的『無』はNihilとして境界を保持する。日本語正本に対する英語側の権限昇格は行わない。"
-      status: "included"
-
-    - id: "applied_metaphysics_v6_preview"
-      en: "Publish the existing Overview of the Applied Metaphysics System as a non-canonical v6 transition preview, paired with its English commensuration, while leaving the candidate authoritative text and its final terminology outside v5.1.1 canonical authority."
-      ja: "既存の『応用形而上学体系 概説』を、英語通約と対にしたnon-canonicalなv6 transition previewとして公開面に置く。正本候補そのものと最終用語体系はv5.1.1の正本権限へ昇格させない。"
-      status: "included"
-
-    - id: "machine_audit_lane"
-      en: "Add an experimental deterministic repository machine-audit lane that classifies checker observations by source surface, maps only declared audit-eligible issues, preserves excluded and unmapped issues, and fixes Finding != Verdict as a no-canonical-writeback boundary. This is a lower-layer implementation preceding broader Repository-wide alpha/beta audit execution; Repository-wide alpha/beta audit has not yet been executed."
-      ja: "checker観測をsource surface別に分類し、明示された監査対象だけを写像し、除外・未写像issueも保持する決定論的Repository machine-audit laneを実験導入する。Finding != Verdictを固定し、canonical writebackは行わない。これはRepository全体のα／β監査に先行する下層実装であり、Repository全体へのα／β監査はまだ実施していない。"
-      status: "included"
-
-    - id: "candidate_read_model_sync"
-      en: "Restore release read-model regeneration by registering the navigation topics already used by the authorial-statement metadata and validate the v5.1.1 corpus at 183 public documents with 62 Japanese-English pair families."
-      ja: "著者研究姿勢文書のmetadataで既に使用していたnavigation topicを検索設定へ登録し、release read model再生成を復旧する。v5.1.1はpublic 183文書・日英62 pair familiesとして検証する。"
-      status: "included"
-
-    - id: "research_path_cleanup"
-      en: "Remove superseded correctness-study paths and redirect overview/system-map entrances to the consolidated Metaphysical Approach research surface."
-      ja: "旧Correctness研究pathを整理し、Overview / System Mapの入口を統合後のMetaphysical Approach研究面へ付け替える。"
-      status: "included"
-
-  zenodo_description_en: >-
-    Scientific Ontology (SO) / 存在境界論 Public Edition v5.1.1 retains the v5.1.0 question of what to bring back, revise, and leave unresolved after boundary contact. Its v5.1.1 subtheme is to approach correctness from both sides: deduction from metaphysics and engineering under concrete finite conditions. It separates authorial stance from concept ownership; distinguishes proposition-level adjudication from document/system-level audit; re-examines AMP/ITS/Gödel-derived formation material as formation provenance rather than higher authority; reorganizes generative metaphysics, historical computation, physics-adjacent hypotheses, and Engineering Research on Correctness under a Metaphysical Approach research surface; expands English commensuration; and introduces an experimental deterministic repository machine-audit lane whose findings have no automatic canonical effect.
-
-  zenodo_notes_en: >-
-    Formation sources are not promoted into evidentiary or canonical authority, machine-audit findings are not verdicts, and successful tooling does not establish the truth of Scientific Ontology. The deterministic machine-audit lane is a lower-layer precursor to broader Repository-wide alpha/beta audit execution; no Repository-wide alpha/beta audit has yet been executed. The v5.1.1 document-index/public-catalog pipeline validates at 183 public documents and 62 Japanese-English pair families. Full physics/cosmology scientific audit, private-core publication, and DSSI/ConnectBits product-code bundling remain outside this release.
-
-  release_context_en: >-
-    v5.1.1 was initially framed as a short-cycle maintenance line after v5.1.0. Returns gathered after publication widened the work without replacing the v5.1.0 release theme. Formation sources were re-examined not to restore them as canon, but to deduce from the metaphysical side what completeness, incompleteness, Absence, Cut, logical formation, and self-reference require of correctness, and to compare those deductions with results obtained through concrete engineering under finite-resource conditions, including inquiry, adjudication, audit, commensuration, and implementation. v5.1.1 records this two-sided examination of correctness while keeping authority levels separate; it remains inside the v5 living series and does not by itself trigger a v6 canonical re-foundation.
-
+  - id: generative_route
+    en: Make the generative route explicit through the Applied Metaphysics System record, commentary, overview, and formation history. Preserve the blank of Axiom I and the distinctions between theorems, hypotheses, and physical correspondence.
+    ja: 応用形而上学体系の生成記録・解説・概説・形成史を整え、公理Ⅰの空白と定理・仮説・物理対応の区別を保持する。
+    status: included
+  - id: analytical_route
+    en: Expose the Euclid proposition-system alpha/beta computation, its formation history, and Japanese/English Navigator guides; distinguish reference invalidation from falsity and from alternative derivation.
+    ja: 原論の命題体系αβ計算・形成史・日英Navigatorガイドを整え、参照上の失効、偽、別証明による導出を区別する。
+    status: included
+  - id: contact_between_routes
+    en: Place analysis and generation in contact without treating either as a proof of the other.
+    ja: 分析と生成の接触面を置き、相互の証明としない。
+    status: included
+  - id: institutional_comparison
+    en: Add the independent EU institutional comparison on reception, review, structural change, local release and resource recovery; retain the distinction between documented institutions and candidate SO hypotheses.
+    ja: EU制度比較研究を追加し、受領・再審理・構造変更・局所解除・回収を扱う。制度記述とSOの仮説を分ける。
+    status: included
+  - id: english_commensuration
+    en: Expand English commensurations for both routes, institutional research, language and literary research, historical support, and operational documentation without transferring definition authority.
+    ja: 生成・分析・制度・言語・文学の研究線、歴史的補助資料、操作・履歴文書の英語通約を拡張する。定義権限は移さない。
+    status: included
+  - id: manifest_owned_metadata
+    en: Register the new document and language relations and recognize headerless registered documents as early migration toward v6. Keep existing headers and substantive reading conditions.
+    ja: 新規文書と日英関係を登録し、ヘッダーのない文書をv6への先行移行として扱う。既存ヘッダーと本文の読解条件は保存する。
+    status: included
+  zenodo_description_en: 'Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0 develops two distinct research routes: analysis of the supporting conditions of established proposition systems and generation from differentiation toward relations, structures, and observation. It includes the Applied Metaphysics System record and explanatory texts, formative histories, a computational alpha/beta audit of Euclid’s Elements with interactive Navigator guidance, and a study of the contact between the routes. An independent comparison with EU institutional design examines the interfaces between communication, review, structural change, local release, and resource recovery. Expanded English commensurations, documentation, and manifest-owned metadata support reading and re-collation. The edition distinguishes retained support from truth, computational experiments from validation of metaphysics, and institutional descriptions from research hypotheses.'
+  zenodo_notes_en: The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The manifest and trial catalog include 203 public documents and 74 Japanese-English pair families; final distribution verification is separate. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded.
+  release_context_en: v5.2.0 continues the v5.1.0 question of return after boundary contact and the v5.1.1 two-sided investigation of correctness. The two approaches now have explicit document routes and a contact surface. The broader question is how information, understanding, judgment, and later action become connected or fail to become connected. Formation and re-formation of habits, finite-resource exploration, and comparison of natural and artificial intelligence remain directions of research, not completed demonstrations. A structural re-foundation of v6 is not declared.
   open_questions:
-    - id: "axis_invariant_correctness_criterion"
-      status: "working_hypothesis"
-      disposition: "post_v5_1_verification"
-      ja: "正しさの判定機構は軸そのものを裁くのではなく、軸の内容に依存せず、その軸のもとで形成された有限系の支持・探索・外部接触・再開可能性を判定している可能性がある。"
-      en: "The correctness criterion may operate independently of the content of the governing axis, evaluating support, inquiry, external contact, and reopenability of the finite system formed under that axis rather than certifying the axis itself."
-      boundary: "v5.1.1でも結論化せず、後続検証課題として保持する。"
-
-
+  - id: axis_invariant_correctness_criterion
+    status: working_hypothesis
+    disposition: post_v5_1_verification
+    ja: 正しさの判定機構は軸そのものを裁くのではなく、軸の内容に依存せず、その軸のもとで形成された有限系の支持・探索・外部接触・再開可能性を判定している可能性がある。
+    en: The correctness criterion may operate independently of the content of the governing axis, evaluating support, inquiry, external contact, and reopenability of the finite system formed under that axis rather than certifying the axis itself.
+    boundary: v5.2.0でも結論化せず、後続検証課題として保持する。
+  - id: explorer_performance_and_gamma
+    status: working_hypothesis
+    disposition: future_verification
+    ja: 探索器の実性能、保持と再導出費用、γの校正、別証明の採録を検証する。
+    en: Test explorer performance, retention versus re-derivation costs, gamma calibration and alternative-proof admission.
+    boundary: 参照グラフ上の計算結果を数学的導出の一般判定へ昇格させない。
+  - id: structural_change_and_habit
+    status: working_hypothesis
+    disposition: future_verification
+    ja: 受領・理解・判断変更・次の機会の作動を結ぶ条件を研究し、制度の局所解除と資源回収の仮説を検証する。
+    en: Examine conditions connecting reception, understanding, changed judgment and later operation; test hypotheses of local release and resource recovery.
+    boundary: EU制度の有効性・費用低減・政策採用の実証は未実施。
   public_boundary:
-    en: >-
-      v5.1.1 was published on 2026-10-26 as a Public Edition release. Its version-specific Zenodo DOI is 10.5281/zenodo.23658812. Metaphysical Approach remains a Research Notes surface and does not establish a v6 applied-metaphysics canon. The Applied Metaphysics System overview is published only as a non-canonical v6 transition preview. AMP/ITS/Gödel materials are treated as formation provenance and hypothesis supply lines, not as evidence that overrides current public owners. Repository machine audit remains experimental developer tooling with no canonical writeback: Finding is not Verdict, unsupported detectors remain unsupported, and a validating audit run does not prove the theory. It is a lower-layer implementation preceding broader Repository-wide alpha/beta audit execution, and no Repository-wide alpha/beta audit had been completed as of the v5.1.1 publication cut. Full physics/cosmology scientific audit remains deferred. Detailed Human-AI formation history remains local/private, DSSI/ConnectBits product code is not bundled into SO, and explicitly held internal/private-core material remains outside the Public Edition.
-    ja: >-
-      v5.1.1は2026-10-26公開のPublic Editionであり、版固有Zenodo DOIは10.5281/zenodo.23658812である。Metaphysical ApproachはResearch Notesの研究面であり、v6応用形而上学正本の確立を意味しない。『応用形而上学体系 概説』はnon-canonicalなv6 transition previewとしてのみ公開面へ置く。AMP・ITS・Gödel系資料は形成provenanceと仮説の補給線として扱い、現在の公開ownerを上書きする証拠権限を持たない。Repository machine auditはcanonical writebackを持たない実験的Developer toolingであり、FindingはVerdictではなく、unsupported detectorは未対応のまま保持し、audit runのvalidation成功を理論の証明へ昇格させない。これはRepository全体のα／β監査に先行する下層実装であり、v5.1.1公開時点ではRepository全体へのα／β監査は完了していない。物理・宇宙論の全面科学監査は引き続き後続課題とする。詳細なHuman–AI形成史はlocal/privateに保持し、DSSI / ConnectBits製品コードはSOへ同梱せず、明示的なinternal/private coreもPublic Edition外に置く。
+    en: The release includes the public generative and analytical routes and their contact, but registration is not claim approval or a v6 canonical re-foundation. Formation histories do not give historical sources overriding authority. Machine-audit findings are not verdicts and no repository-wide alpha/beta audit is asserted complete. Physical/cosmological scientific audit, alternative-proof validation, and empirical institutional-effectiveness verification remain distinct research tasks. Non-public core materials, detailed private Human–AI source histories, files explicitly held by the 000 prefix, and DSSI/ConnectBits product code remain outside this edition.
+    ja: 生成・分析の公開経路と接触面を収録するが、登録は主張審査の承認やv6正本の再構成を意味しない。形成史は過去の形成源へ上位権限を与えない。FindingはVerdictではなく、Repository全体へのαβ監査完了を主張しない。物理・宇宙論の科学監査、別証明の検証、制度の実効性検証は別課題とする。非公開Core、詳細な非公開Human–AI形成原資料、000保留ファイル、DSSI / ConnectBits製品コードは収録しない。
 
 series_anchor:
   ja: "事象は境界で起きている。主観でも客観でもなく、それらが混ざり合うところで。"
@@ -171,10 +155,10 @@ public_scope:
       note: "DSSIの研究・実装境界を扱う。製品コードをSOへ同梱することを意味しない。"
 
     - id: "correctness_model"
-      path: "01_Sat_Truth/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
+      path: "01_Sat_Truth/Transcendental_Analysis/正しさ・個性・無・切断_論理通信トポロジー.ja.md"
       status: "included"
       role: "public_correctness_definition_owner"
-      english_commensuration: "01_Sat_Truth/Correctness_Individuality_Absence_and_Cut.en.md"
+      english_commensuration: "01_Sat_Truth/Transcendental_Analysis/Correctness_Individuality_Absence_and_Cut.en.md"
 
     - id: "so_reflexive_research"
       path: "04_Applications/SO_Reflexive_Philosophical_Research/README.md"
@@ -204,6 +188,54 @@ public_scope:
       role: "public_research_note_boundary"
       english_commensuration: "05_Research_Notes/Metaphysical_Approach/README.en.md"
 
+    - id: "generative_record"
+      path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
+      status: "included"
+      role: "generative_record"
+      english_commensuration: "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md"
+
+    - id: "generative_commentary"
+      path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md"
+      status: "included"
+      role: "generative_commentary"
+      english_commensuration: "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md"
+
+    - id: "generative_overview"
+      path: "01_Sat_Truth/Transcendent_Source/応用形而上学体系_概説書.ja.md"
+      status: "included"
+      role: "generative_overview"
+      english_commensuration: "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md"
+
+    - id: "generative_formation_history"
+      path: "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md"
+      status: "included"
+      role: "formation_history"
+      english_commensuration: "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md"
+
+    - id: "proposition_audit"
+      path: "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
+      status: "included"
+      role: "computational_research"
+      english_commensuration: "01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md"
+
+    - id: "audit_formation_history"
+      path: "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md"
+      status: "included"
+      role: "formation_history"
+      english_commensuration: "01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md"
+
+    - id: "between_analysis_and_generation"
+      path: "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
+      status: "included"
+      role: "research_contact"
+      english_commensuration: "01_Sat_Truth/Between_Analysis_and_Generation.en.md"
+
+    - id: "eu_institutional_comparison"
+      path: "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md"
+      status: "included"
+      role: "independent_research_note"
+      english_commensuration: "05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md"
+
   deferred_or_excluded:
     - id: "dssi_application_code"
       status: "external_not_bundled"
@@ -212,15 +244,15 @@ public_scope:
 
     - id: "detailed_human_ai_formation_history"
       status: "local_private"
-      reason: "形成史として重要だが詳細すぎるため、v5.1.1でもSO公開Repositoryへ収録せずlocal/private研究資料側に保持する。"
+      reason: "形成史として重要だが詳細すぎるため、v5.2.0でも詳細な原資料をSO公開Repositoryへ収録せずlocal/private研究資料側に保持する。"
 
     - id: "reciprocal_se_formalization"
       status: "deferred"
-      reason: "S_{A->B} / E_{A->B}のformal adoptionとmachine-readable reciprocal modelはv5.1.1の完成条件にしない。"
+      reason: "S_{A->B} / E_{A->B}のformal adoptionとmachine-readable reciprocal modelはv5.2.0の完成条件にしない。"
 
     - id: "full_physics_science_audit"
       status: "deferred"
-      reason: "v5.1.1でも物理・宇宙論ノート全体の科学監査は完成条件とせず、個別の既知誤記・scope逸脱を局所修正しながら後続研究へ送る。"
+      reason: "v5.2.0でも物理・宇宙論ノート全体の科学監査は完成条件とせず、個別の既知誤記・scope逸脱を局所修正しながら後続研究へ送る。"
 
     - id: "000_prefixed_working_files"
       status: "excluded"
@@ -231,18 +263,18 @@ public_scope:
       reason: "Public Editionの非公開境界を維持する。"
 
 previous_release:
-  version: "5.1.0"
-  display_version: "v5.1.0"
-  doi: "10.5281/zenodo.22813851"
-  publication_date: "2026-09-18"
+  version: 5.1.1
+  display_version: v5.1.1
+  doi: 10.5281/zenodo.23658812
+  publication_date: '2026-10-26'
 
 zenodo:
   record_resource_type: "publication-other"
   version_family_doi: "10.5281/zenodo.20665197"
   version_doi:
-    status: "assigned" # pending | assigned
-    value: "10.5281/zenodo.23658812"
-    url: "https://doi.org/10.5281/zenodo.23658812"
+    status: "assigned" # Number reserved in Zenodo draft; not a published record.
+    value: "10.5281/zenodo.24562272"
+    url: "https://doi.org/10.5281/zenodo.24562272"
   related_identifiers:
     previous_release_relation: "isNewVersionOf"
     repository_relation: "isSupplementedBy"
@@ -250,7 +282,7 @@ zenodo:
   file_strategy:
     model: "curated_exposure_plus_full_archive"
     full_archive:
-      filename: "Scientific-Ontology-v5.1.1.zip"
+      filename: "Scientific-Ontology-v5.2.0.zip"
       role: "complete_repository_snapshot"
     default_preview:
       filename: "README.pdf"
@@ -311,6 +343,10 @@ citation:
     - "Validity Regime"
     - "Document Contract"
     - "Navigator"
+    - "Institutional Design"
+    - "Proposition-System Audit"
+    - "Computational Philosophy"
+    - "Applied Metaphysics"
 
 release_artifacts:
   # Core update pack. README/Roadmap are human-owned documents;

@@ -143,10 +143,10 @@ Begin with [`Research_Notes_Index.md`](Research_Notes_Index.md).
 - [`Cognitive_Dynamics_Communication_Studies/README.md`](Cognitive_Dynamics_Communication_Studies/README.md): seamless cognition, existence-phase compression, ports, and organizational boundaries
 - [`Cross_Domain_Ontological_Notes/README.md`](Cross_Domain_Ontological_Notes/README.md): asymmetry, re-collation, return ethics, and narrative truth
 - [`Physical_Cosmological_Notes/README.md`](Physical_Cosmological_Notes/README.md): intrinsic time, cosmic history, PINGER, chaos, and logical depth
-- [`Social_Boundary_Notes/README.md`](Social_Boundary_Notes/README.md): AI adoption, social boundaries, and Negentropy Economy
+- [`Social_Boundary_Notes/README.md`](Social_Boundary_Notes/README.md): AI adoption, social boundaries, comparative institutional design, and Negentropy Economy
 - [`AI_Personality_Notes/README.md`](AI_Personality_Notes/README.md): logical sandboxes, history loops, and return stability
 - [`Literary_Ontological_Notes/README.md`](Literary_Ontological_Notes/README.md): structural reading of literature and fictional cosmologies
-- [`Metaphysical_Approach/README.md`](Metaphysical_Approach/README.md): a research surface connecting formation sources, generative metaphysics, historical computation, physics-adjacent studies, and an internal engineering line for correctness and audit. It does not pre-empt the v6 canonical reconstruction and keeps audit methods distinct from repository-wide audit execution.
+- [`Metaphysical_Approach/README.en.md`](Metaphysical_Approach/README.en.md): a research surface connecting formation sources, generative metaphysics, historical computation, physics-adjacent studies, and an internal engineering line for correctness and audit. It does not pre-empt the v6 canonical reconstruction and keeps audit methods distinct from repository-wide audit execution.
 
 ## 4. Return and Maintenance
 

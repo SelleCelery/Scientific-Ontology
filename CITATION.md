@@ -1,14 +1,14 @@
 # Citation
 
-> Status: Citation / published
+> Status: Citation / release_candidate
 > Scope: Human-readable citation guidance
 > Language: English and Japanese
-> Target version: v5.1.1
-> Version-specific DOI: 10.5281/zenodo.23658812
+> Target version: v5.2.0
+> Version-specific DOI: 10.5281/zenodo.24562272
 
-If you use, discuss, or refer to this published public edition, cite its version-specific Zenodo DOI: 10.5281/zenodo.23658812.
+A version-specific Zenodo DOI has been assigned for v5.2.0: 10.5281/zenodo.24562272. This repository state is still a release candidate; do not describe it as a published public edition until release.status becomes published.
 
-この公開版を利用・参照・論評する場合は、版固有のZenodo DOI（10.5281/zenodo.23658812）を使用してください。
+v5.2.0の版固有Zenodo DOI（10.5281/zenodo.24562272）は割当済みです。ただし現在のRepository状態はrelease candidateであり、release.statusがpublishedになるまでは公開済みPublic Editionとして扱いません。
 
 ---
 
@@ -27,21 +27,21 @@ Unicodeの著者名表記を維持します。本公開版ではローマ字表�
 
 ## Recommended citation
 
-万土華凜. *Scientific Ontology (SO) / 存在境界論: Public Edition v5.1.1*. Zenodo, 2026. DOI: [10.5281/zenodo.23658812](https://doi.org/10.5281/zenodo.23658812).
+万土華凜. *Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0*. Release candidate, 2026. Version-specific Zenodo DOI assigned: [10.5281/zenodo.24562272](https://doi.org/10.5281/zenodo.24562272).
 
 ---
 
 ## BibTeX
 
 ```bibtex
-@misc{scientific_ontology_v511_2026,
+@misc{scientific_ontology_v520_2026,
   author       = {万土, 華凜},
-  title        = {Scientific Ontology (SO) / 存在境界論: Public Edition v5.1.1},
+  title        = {Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0},
   year         = {2026},
-  version      = {5.1.1},
+  version      = {5.2.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.23658812},
-  url          = {https://doi.org/10.5281/zenodo.23658812},
+  doi          = {10.5281/zenodo.24562272},
+  url          = {https://doi.org/10.5281/zenodo.24562272},
   note         = {Public conceptual research archive and documentation release for Scientific Ontology / 存在境界論}
 }
 ```
@@ -52,7 +52,7 @@ Unicodeの著者名表記を維持します。本公開版ではローマ字表�
 
 - [`CITATION.cff`](./CITATION.cff)
 - [Zenodo version family](https://doi.org/10.5281/zenodo.20665197)
-- [Zenodo version-specific record](https://doi.org/10.5281/zenodo.23658812)
+- [Zenodo version-specific record](https://doi.org/10.5281/zenodo.24562272)
 
 ---
 
@@ -64,8 +64,8 @@ GitHub: <https://github.com/SelleCelery/Scientific-Ontology>
 
 ## Previous public release
 
-Previous version: **v5.1.0**
-Previous version DOI: [10.5281/zenodo.22813851](https://doi.org/10.5281/zenodo.22813851)
+Previous version: **v5.1.1**
+Previous version DOI: [10.5281/zenodo.23658812](https://doi.org/10.5281/zenodo.23658812)
 
 ---
 

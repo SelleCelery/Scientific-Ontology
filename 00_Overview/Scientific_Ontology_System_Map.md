@@ -508,7 +508,7 @@ The System Map is not a fixed inventory of every file. It shows **which region i
 │  │  └─ Formation_History/     # formation history of generative metaphysics
 │  ├─ Transcendental_Analysis/   # analytical route: correctness and proposition-system alpha/beta audit
 │  │  └─ Formation_History/     # formation history of audit and computational philosophy
-│  └─ 分析と生成のあいだ_存在境界と体系の展開.ja.md  # contact between the two routes
+│  └─ Between_Analysis_and_Generation.en  # contact between the two routes
 ├─ 02_Raj_Beauty/               # communication, history, difference, dynamics, energetic correspondence vocabulary
 ├─ 03_Tam_Goodness/             # axioms, protocols, commensuration, meaning construction, return, ethics
 │

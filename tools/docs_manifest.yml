@@ -8116,7 +8116,7 @@ documents:
   title_ja: 引用案内
   title_en: Citation
   layer: root
-  status: Citation / published
+  status: Citation
   scope: Human-readable citation guidance
   public_profile: P0-P1
   state: public
@@ -8264,7 +8264,7 @@ documents:
   title_ja: リリースノート
   title_en: Release Notes
   layer: root
-  status: Release notes / published
+  status: Release notes
   scope: Public release metadata / research transition / repository change log
   public_profile: P0-P1
   state: public

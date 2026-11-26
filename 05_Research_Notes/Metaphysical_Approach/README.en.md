@@ -124,7 +124,7 @@ historical computation / repositioning the aporias of light
 Applied Metaphysics System overview
 ```
 
-This route is not an order for transplanting earlier AMP/ITS claims into a new authoritative text. It shows what remains as a formative source and what is being repositioned within the current generative record.
+This route is not an order for transplanting earlier AMP/ITS claims into a new authoritative text. It shows what remains as a formative source and what is being repositioned within the [current generative record](../../01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md).
 
 ### 4.2 Following the audit research
 
@@ -138,7 +138,7 @@ logical plane / logical depth / αβ trial
    evolution of β-audit implementation models
 ```
 
-The methods of α and β are retained as research assets. Their presence does not mean that Repository-wide audit has been completed.
+The methods of α and β are retained as research assets. The [Euclid proposition-system computation and reading](../../01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md) belongs to the analytical route of layer 01, with the [operation guide](../../06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md) in layer 06. Neither this computation nor the gamma prototype completes a repository-wide audit.
 
 ## 5. Upstream and Return Paths
 

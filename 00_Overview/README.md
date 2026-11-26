@@ -183,4 +183,4 @@ Applications, counterexamples, commensuration residuals, and implementation resu
 - Maintain machine-readable document relations in `tools/docs_manifest.yml`.
 - Keep the Japanese authoritative scope aligned with the English commensuration.
 - When the whole-system operational orientation changes, review the root README, Roadmap, Concept Network, System Map, and Glossary together.
-- When a surface such as `SO_Reflexive_Philosophical_Research`, `Correctness_Logic_and_Structural_Studies`, or `07_Creative_Offshoots` becomes structurally active enough to change public entrances or return paths, do not treat it as an isolated file addition; return to the Overview maps and synchronize its placement.
+- When a surface such as `SO_Reflexive_Philosophical_Research`, `01_Sat_Truth/Transcendental_Analysis`, or `07_Creative_Offshoots` becomes structurally active enough to change public entrances or return paths, do not treat it as an isolated file addition; return to the Overview maps and synchronize its placement.

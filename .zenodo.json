@@ -1,8 +1,8 @@
 {
-  "title": "Scientific Ontology (SO) / 存在境界論: Public Edition v5.1.1",
+  "title": "Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0",
   "upload_type": "publication",
   "publication_type": "other",
-  "description": "Scientific Ontology (SO) / 存在境界論 Public Edition v5.1.1 retains the v5.1.0 question of what to bring back, revise, and leave unresolved after boundary contact. Its v5.1.1 subtheme is to approach correctness from both sides: deduction from metaphysics and engineering under concrete finite conditions. It separates authorial stance from concept ownership; distinguishes proposition-level adjudication from document/system-level audit; re-examines AMP/ITS/Gödel-derived formation material as formation provenance rather than higher authority; reorganizes generative metaphysics, historical computation, physics-adjacent hypotheses, and Engineering Research on Correctness under a Metaphysical Approach research surface; expands English commensuration; and introduces an experimental deterministic repository machine-audit lane whose findings have no automatic canonical effect.",
+  "description": "Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0 develops two distinct research routes: analysis of the supporting conditions of established proposition systems and generation from differentiation toward relations, structures, and observation. It includes the Applied Metaphysics System record and explanatory texts, formative histories, a computational alpha/beta audit of Euclid’s Elements with interactive Navigator guidance, and a study of the contact between the routes. An independent comparison with EU institutional design examines the interfaces between communication, review, structural change, local release, and resource recovery. Expanded English commensurations, documentation, and manifest-owned metadata support reading and re-collation. The edition distinguishes retained support from truth, computational experiments from validation of metaphysics, and institutional descriptions from research hypotheses.",
   "creators": [
     {
       "name": "万土, 華凜",
@@ -11,7 +11,7 @@
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "5.1.1",
+  "version": "5.2.0",
   "keywords": [
     "Scientific Ontology",
     "存在境界論",
@@ -40,12 +40,16 @@
     "Assessment Contract",
     "Validity Regime",
     "Document Contract",
-    "Navigator"
+    "Navigator",
+    "Institutional Design",
+    "Proposition-System Audit",
+    "Computational Philosophy",
+    "Applied Metaphysics"
   ],
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.22813851",
+      "identifier": "10.5281/zenodo.23658812",
       "relation": "isNewVersionOf",
       "scheme": "doi"
     },
@@ -55,6 +59,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Formation sources are not promoted into evidentiary or canonical authority, machine-audit findings are not verdicts, and successful tooling does not establish the truth of Scientific Ontology. The deterministic machine-audit lane is a lower-layer precursor to broader Repository-wide alpha/beta audit execution; no Repository-wide alpha/beta audit has yet been executed. The v5.1.1 document-index/public-catalog pipeline validates at 183 public documents and 62 Japanese-English pair families. Full physics/cosmology scientific audit, private-core publication, and DSSI/ConnectBits product-code bundling remain outside this release.",
-  "publication_date": "2026-10-26"
+  "notes": "The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The manifest and trial catalog include 203 public documents and 74 Japanese-English pair families; final distribution verification is separate. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded."
 }
