@@ -115,6 +115,10 @@ manifest:
     reader: hide_recognized_header_blocks_only; do_not_parse_them_for_profile
     primary_question: discovery.primary_question; optional; do_not_infer_missing_question
     search_terms: derived_from_discovery.aliases_and_topics; no_second_store
+    v6_transition: >-
+      Headerless current documents are an advance migration to manifest-owned metadata.
+      Register and validate their metadata here; do not backfill Markdown metadata headers.
+      Preserve existing legacy headers until the v6 migration and retain substantive reading notes in document bodies.
   assessment_policy:
     candidate_scores_not_approved: true
     representative_profile_not_hotspot_maximum: true
@@ -1668,17 +1672,16 @@ documents:
     visibility: canonical
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md"
-  document_type: "subdirectory_readme"
-  title_ja: "言語・意味・通信位相研究"
-  title_en: "Language, Meaning, and Communication Phase Studies"
-  layer: "05_Research_Notes"
-  status: "README"
-  scope: "living-canonical research line navigation, sentence-cloud and bit-probe extension, maintenance, and return
-    intake"
-  public_profile: "P2"
-  state: "public"
-
+- path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md
+  document_type: subdirectory_readme
+  title_ja: 言語・意味・通信位相研究
+  title_en: Language, Meaning, and Communication Phase Studies
+  layer: 05_Research_Notes
+  status: README
+  scope: living-canonical research line navigation, sentence-cloud and bit-probe extension, maintenance,
+    and return intake
+  public_profile: P2
+  state: public
   doc_id: language_meaning_communication_phase_studies
   discovery:
     topics:
@@ -1706,17 +1709,17 @@ documents:
       - How are the documents in this research line divided?
     entry_level: foundation
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
     searchable: true
     visibility: canonical
   registration_state: registered
   document_role: navigation
   catalog_document: true
   language_relation:
-    language: ja
-    role: authoritative
-    counterpart_path:
+    language: ja+en
+    role: integrated_japanese_authoritative
+    counterpart_path: null
     coverage: not_applicable
     authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md
   assessment:
@@ -2261,90 +2264,89 @@ documents:
     visibility: canonical
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md"
-  document_type: "assertion_document"
-  title_ja: "センテンス・クラウドとビット・プローブ"
-  title_en: "Sentence Cloud, Bit Probe, and LLM Learning"
-  layer: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies"
-  status: "Research Note / Conceptual Model / Metamodel"
-  scope: "sentence cloud / bit-like observational commitment / bit probe / sentence-loop sampling / LLM learning
-    / cross-substrate structural commensuration"
-  public_profile: "P2"
+- path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md
+  document_type: assertion_document
+  title_ja: センテンス・クラウドとビット・プローブ
+  title_en: Sentence Cloud, Bit Probe, and LLM Learning
+  layer: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies
+  status: Research Note / Conceptual Model / Metamodel
+  scope: sentence cloud / bit-like observational commitment / bit probe / sentence-loop sampling / LLM
+    learning / cross-substrate structural commensuration
+  public_profile: P2
   internal_profile:
-    S: "S3 operational model / S4 physical-adjacent hypothesis"
-    E: "E2 operational / E3 physical-adjacent"
-    U: "U1-U2"
-    R: "R2-R4"
-    V: "V0-V4"
-  state: "public"
-  role_ja: "センテンスを意味クラウド、ビットを観測側のコミット単位として分け、閉回路標本と異基盤構造通約を扱う日本語正本"
-  role_en: "Japanese-authoritative model separating the sentence as a meaning cloud from bit-like observational
-    commitment and proposing sentence-loop samples and cross-substrate structural commensuration"
+    S: S3 operational model / S4 physical-adjacent hypothesis
+    E: E2 operational / E3 physical-adjacent
+    U: U1-U2
+    R: R2-R4
+    V: V0-V4
+  state: public
+  role_ja: センテンスを意味クラウド、ビットを観測側のコミット単位として分け、閉回路標本と異基盤構造通約を扱う日本語正本
+  role_en: Japanese-authoritative model separating the sentence as a meaning cloud from bit-like observational
+    commitment and proposing sentence-loop samples and cross-substrate structural commensuration
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path:
-    coverage: not_applicable
-    authoritative_path:
-      05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md
   logical_contract:
-    contract_id: "sentence_cloud_bit_probe_llm_learning"
+    contract_id: sentence_cloud_bit_probe_llm_learning
     owns:
-    - "sentence_cloud"
-    - "bit_like_observational_commitment"
-    - "bit_probe"
-    - "sentence_loop_sample"
-    - "cross_substrate_structural_commensuration"
+    - sentence_cloud
+    - bit_like_observational_commitment
+    - bit_probe
+    - sentence_loop_sample
+    - cross_substrate_structural_commensuration
     imports:
-    - "meaning_generation"
-    - "entropy_attributed_difference"
-    - "cognitive_axis_formation"
-    - "operational_discretization"
-    - "cross_grammatical_commensuration"
+    - meaning_generation
+    - entropy_attributed_difference
+    - cognitive_axis_formation
+    - operational_discretization
+    - cross_grammatical_commensuration
     exports: []
     tests:
-    - target: "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md"
-      relation: "literary_rendering_test"
-      evidence: "The literary rendering tests whether a sentence can retain polysemy, history, and residuals without
-        being reduced to its encoded representation."
-    - target: "05_Research_Notes/Cross_Domain_Ontological_Notes/Consent_Boundary_and_Sentence_Bit_Asymmetry.ja.md"
-      relation: "boundary_application_test"
-      evidence: "The consent case tests the asymmetry between a history-bearing sentence and a narrow committed
-        response."
+    - target: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md
+      relation: literary_rendering_test
+      evidence: The literary rendering tests whether a sentence can retain polysemy, history, and residuals
+        without being reduced to its encoded representation.
+    - target: 05_Research_Notes/Cross_Domain_Ontological_Notes/Consent_Boundary_and_Sentence_Bit_Asymmetry.ja.md
+      relation: boundary_application_test
+      evidence: The consent case tests the asymmetry between a history-bearing sentence and a narrow committed
+        response.
     returns_to:
-    - target: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md"
+    - target: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
       payload:
-      - "sentence identity or closure-boundary failure"
-      - "implementation and evaluation residual"
-      - "unresolved physical mapping or entropy measure"
-      - "model-observation calibration failure"
+      - sentence identity or closure-boundary failure
+      - implementation and evaluation residual
+      - unresolved physical mapping or entropy measure
+      - model-observation calibration failure
     depth_interface:
       entry_signals:
-      - "an operational sentence-loop claim is promoted to a physical identity claim"
-      - "human and AI relation structure is treated as substrate or subject identity"
-      - "a literary rendering is used as physical evidence"
+      - an operational sentence-loop claim is promoted to a physical identity claim
+      - human and AI relation structure is treated as substrate or subject identity
+      - a literary rendering is used as physical evidence
       retains:
-      - "measurement boundary, non-corresponding terms, scale-conversion residual, and counterexample conditions"
+      - measurement boundary, non-corresponding terms, scale-conversion residual, and counterexample conditions
       delegates_to:
-      - "physics correspondence policy, domain measurements, and Return Intake review"
+      - physics correspondence policy, domain measurements, and Return Intake review
       return_path:
-      - "phase-separated restatement, explicit hold, or revised operational hypothesis"
-      closure_policy: "Operational usefulness does not establish physical identity, and physical operation does
-        not establish semantic-model superiority."
+      - phase-separated restatement, explicit hold, or revised operational hypothesis
+      closure_policy: Operational usefulness does not establish physical identity, and physical operation
+        does not establish semantic-model superiority.
     delegates:
-    - concept: "meaning_generation"
-      target: "01_Sat_Truth/Meaning_Generation_Model.md"
-    - concept: "entropy_attributed_difference"
-      target: "02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md"
-    - concept: "operational_discretization"
-      target: "05_Research_Notes/Cognitive_Dynamics_Communication_Studies/Cognitive_Dynamics_Communication_Model.ja.md"
-    - concept: "cross_grammatical_commensuration"
-      target: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Commensuration_as_Cross_Grammatical_Collation.ja.md"
+    - concept: meaning_generation
+      target: 01_Sat_Truth/Meaning_Generation_Model.md
+    - concept: entropy_attributed_difference
+      target: 02_Raj_Beauty/Entropy_Attributed_Difference_and_Cognitive_Axis_Formation.ja.md
+    - concept: operational_discretization
+      target: 05_Research_Notes/Cognitive_Dynamics_Communication_Studies/Cognitive_Dynamics_Communication_Model.ja.md
+    - concept: cross_grammatical_commensuration
+      target: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Commensuration_as_Cross_Grammatical_Collation.ja.md
     explicit_open_questions:
-    - "How can sentence identity and loop closure be evaluated without erasing polysemy?"
-    - "How can sentence-loop samples connect to token-level training, retrieval, and memory?"
-    - "Which measurements could distinguish structural analogy from physical correspondence across human and AI
-      systems?"
+    - How can sentence identity and loop closure be evaluated without erasing polysemy?
+    - How can sentence-loop samples connect to token-level training, retrieval, and memory?
+    - Which measurements could distinguish structural analogy from physical correspondence across human
+      and AI systems?
   doc_id: sentence_cloud_bit_probe_llm_learning
   discovery:
     topics:
@@ -2380,8 +2382,8 @@ documents:
       - How should meaning processing be separated from entropy measures?
     entry_level: advanced
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
     searchable: true
     visibility: canonical
   registration_state: registered
@@ -2511,31 +2513,31 @@ documents:
       revision: 2026-08-23-b
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md"
-  document_type: "assertion_document"
-  title_ja: "透明な幽霊とビット"
-  title_en: "The Transparent Ghost and the Bit"
-  layer: "05_Research_Notes/Literary_Ontological_Notes"
-  status: "Research note"
-  scope: "oscilloscope / sentence cloud / encoded observation / transparent ghost / organic alternating-current
-    lamp / LLM as observational surface"
-  public_profile: "P1-P2"
+- path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md
+  document_type: assertion_document
+  title_ja: 透明な幽霊とビット
+  title_en: The Transparent Ghost and the Bit
+  layer: 05_Research_Notes/Literary_Ontological_Notes
+  status: Research note
+  scope: oscilloscope / sentence cloud / encoded observation / transparent ghost / organic alternating-current
+    lamp / LLM as observational surface
+  public_profile: P1-P2
   internal_profile:
-    S: "S2-S3"
-    E: "E1-E2"
-    U: "U1-U2"
-    R: "R2-R4"
-    V: "V0-V2"
-  state: "public"
-  role_ja: "オシロスコープ、センテンスという雲、化学式、透明な幽霊、有機交流電燈からLLMを意味形成の観測面として読む日本語正本"
-  role_en: "Japanese-authoritative literary-ontological essay connecting the oscilloscope, sentence cloud, chemical
-    notation, transparent ghost, and organic alternating-current lamp to LLMs as an observational surface for meaning
-    formation"
+    S: S2-S3
+    E: E1-E2
+    U: U1-U2
+    R: R2-R4
+    V: V0-V2
+  state: public
+  role_ja: オシロスコープ、センテンスという雲、化学式、透明な幽霊、有機交流電燈からLLMを意味形成の観測面として読む日本語正本
+  role_en: Japanese-authoritative literary-ontological essay connecting the oscilloscope, sentence cloud,
+    chemical notation, transparent ghost, and organic alternating-current lamp to LLMs as an observational
+    surface for meaning formation
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path:
-    coverage: not_applicable
+    counterpart_path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.en.md
+    coverage: full
     authoritative_path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md
   doc_id: the_transparent_ghost_and_the_bit
   discovery:
@@ -2569,8 +2571,8 @@ documents:
       - How does the organic alternating-current lamp relate to AI?
     entry_level: intermediate
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
     searchable: true
     visibility: canonical
   registration_state: registered
@@ -5378,13 +5380,13 @@ documents:
   state: public
   registration_state: provisional
   role_ja: 言語・意味・通信位相研究の変更理由、波及文書、正本更新を記録する研究代謝履歴
-  role_en: Research-metabolism history recording reasons for change, affected documents, and canonical updates
-    in the language research line
+  role_en: Research-metabolism history recording reasons for change, affected documents, and canonical
+    updates in the language research line
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path:
-    coverage: not_applicable
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.en.md
+    coverage: full
     authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md
   discovery:
     topics:
@@ -5407,8 +5409,8 @@ documents:
     searchable: false
     visibility: support
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
   document_role: historical_record
   catalog_document: true
   assessment:
@@ -5783,17 +5785,15 @@ documents:
   state: public
   registration_state: provisional
   role_ja: 返りを採用する際は、最低限次を確認する
-  role_en: Disposition of returns must not be decided by popularity, emotional impact, character authority, or
-    AI fluency
+  role_en: Disposition of returns must not be decided by popularity, emotional impact, character authority,
+    or AI fluency
   language_relation:
     language: en
-    role: support
-    counterpart_path:
-      05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
-    coverage: partial
-    authoritative_path:
-    coverage_note: English commensuration covers RI-0001 through RI-0013 only; Japanese includes RI-0014
-      through RI-0018.
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
+    coverage_note: Both versions contain RI-0001 through RI-0018.
   discovery:
     topics:
     - language
@@ -5817,8 +5817,8 @@ documents:
     searchable: true
     visibility: paired
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
   document_role: historical_record
   catalog_document: true
   assessment:
@@ -5838,18 +5838,15 @@ documents:
   state: public
   registration_state: provisional
   role_ja: 返りを採用する際は、最低限次を確認する
-  role_en: Disposition of returns must not be decided by popularity, emotional impact, character authority, or
-    AI fluency
+  role_en: Disposition of returns must not be decided by popularity, emotional impact, character authority,
+    or AI fluency
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path:
-      05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.en.md
-    coverage: partial
-    authoritative_path:
-      05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
-    coverage_note: English commensuration covers RI-0001 through RI-0013 only; Japanese includes RI-0014
-      through RI-0018.
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.en.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md
+    coverage_note: Both versions contain RI-0001 through RI-0018.
   discovery:
     topics:
     - language
@@ -5873,8 +5870,8 @@ documents:
     searchable: false
     visibility: support
     primary_question:
-      ja:
-      en:
+      ja: null
+      en: null
   document_role: historical_record
   catalog_document: true
   assessment:
@@ -7481,13 +7478,15 @@ documents:
   state: public
   registration_state: provisional
   role_ja: 文書閲覧Navigatorの読む・検索・関係マップの操作を案内する画面付きガイド。理論本文の定義や主張の承認を所有しない。
-  role_en: Illustrated operating guide to reading, searching, and document relationships; does not own canonical definitions or approve claims.
+  role_en: Illustrated operating guide to reading, searching, and document relationships; does not own
+    canonical definitions or approve claims.
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 06_Visual_Materials/Document_Navigator_Quick_Guide.en.md
+    coverage: full
     authoritative_path: 06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md
+    coverage_note: English instructions use the original Japanese interface screenshots.
   discovery:
     topics:
     - overview
@@ -10094,18 +10093,40 @@ documents:
   title_ja: 生成形而上学の形成史
   title_en: Formation History of Generative Metaphysics
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Note / formation history / reconstructed research record
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md
   assessment:
     applicability: not_applicable
     review_state: not_applicable
+  scope: formation history / generative metaphysics / research provenance
+  role_ja: 形而上学的探究の問題形成順序、紀と伝、採否・未審理事項の記録。
+  role_en: Reconstructed formation sequence of metaphysical inquiry, annals and accounts, and decisions
+    and unresolved questions.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - epistemology
+    aliases:
+      ja:
+      - 生成形而上学の形成史
+      en:
+      - generative metaphysics formation history
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: canonical
 - path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
   doc_id: 01_sat_truth_applied_metaphysics_generative_record_ja
   document_type: assertion_document
@@ -10114,18 +10135,45 @@ documents:
   title_ja: 応用形而上学体系・生成記録稿
   title_en: 'Applied Metaphysics System: Generative Record'
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Generative record / draft
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
   assessment:
     applicability: current_claim
     review_state: unreviewed
+  scope: applied metaphysics / axioms / generative relations / generative hypothesis
+  role_ja: 生成側の基準本文。公理Ⅰ・Ⅱ、定理一〜二十二、生成仮説を記録する。形式的導出や実証の完了を意味しない。
+  role_en: Source text of the generative route, recording Axioms I and II, Theorems 1–22 and a generative
+    hypothesis; does not imply completed formal derivation or empirical validation.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - boundary
+    - epistemology
+    aliases:
+      ja:
+      - 応用形而上学体系
+      - 生成記録稿
+      - 分化の共発
+      en:
+      - applied metaphysics system
+      - generative record
+      - co-arising of differentiation
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: canonical
 - path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
   doc_id: 01_sat_truth_applied_metaphysics_commentary_ja
   document_type: research_note
@@ -10134,18 +10182,41 @@ documents:
   title_ja: 応用形而上学体系・解説書
   title_en: 'Applied Metaphysics System: Commentary'
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Working note / commentary / working examination
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
   assessment:
     applicability: current_claim
     review_state: unreviewed
+  scope: generative record commentary / auxiliary interpretation / correspondence boundaries
+  role_ja: 生成記録稿の読解、補助解釈、物理語彙との対応と留保を扱う。公理・定理の変更権限を持たない。
+  role_en: Commentary on the generative record, auxiliary interpretations, physical correspondences and
+    reservations; does not amend its axioms or theorems.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - epistemology
+    - science
+    aliases:
+      ja:
+      - 応用形而上学体系解説書
+      en:
+      - applied metaphysics commentary
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: canonical
 - path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
   doc_id: 01_sat_truth_audit_computational_philosophy_formation_history_ja
   document_type: research_record
@@ -10154,18 +10225,43 @@ documents:
   title_ja: 監査と計算哲学の形成史
   title_en: Formation History of Audit and Computational Philosophy
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Note / formation history / reconstructed research record
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
   assessment:
     applicability: not_applicable
     review_state: not_applicable
+  scope: audit research / computational philosophy / formation history / provenance
+  role_ja: 監査研究の概念・試行・反論・採否の形成史。現行仕様や計算結果の一次台帳ではない。
+  role_en: Formation history of audit concepts, engineering trials, objections and decisions; not the
+    current specification or primary computational ledger.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - audit
+    - epistemology
+    aliases:
+      ja:
+      - 監査の形成史
+      - 計算哲学の形成史
+      en:
+      - audit formation history
+      - computational philosophy formation history
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: canonical
 - path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
   doc_id: 01_sat_truth_proposition_alpha_beta_audit_interpretation_ja
   document_type: research_note
@@ -10174,18 +10270,46 @@ documents:
   title_ja: 命題体系のαβ監査・計算と読み方
   title_en: 'Proposition-System Alpha Beta Audit: Computation and Reading'
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Research note / computational audit and reading
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
   assessment:
     applicability: current_claim
     review_state: unreviewed
+  scope: proposition-system audit / alpha beta / Euclid / reference graph / resource reuse
+  role_ja: ユークリッド原論の命題体系を用い、αの切断影響とβの資源的性質からSpine候補を検討する。
+  role_en: Examines Spine candidates through alpha cut effects and beta resource properties using the
+    proposition system of Euclid’s Elements.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - audit
+    - logical_depth
+    - epistemology
+    - network
+    aliases:
+      ja:
+      - αβ監査
+      - 命題体系
+      - Spine候補
+      en:
+      - alpha beta audit
+      - proposition system
+      - Spine candidates
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: canonical
 - path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
   doc_id: 01_sat_truth_between_analysis_and_generation_ja
   document_type: root_document
@@ -10194,41 +10318,668 @@ documents:
   title_ja: 分析と生成のあいだ・存在境界と体系の展開
   title_en: Between Analysis and Generation
   layer: 01_Sat_Truth
-  status: Draft / placement under review
-  state: planned
+  status: Research note / synthesis and open questions
+  state: public
   registration_state: provisional
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
+    counterpart_path: 01_Sat_Truth/Between_Analysis_and_Generation.en.md
+    coverage: full
     authoritative_path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
   assessment:
     applicability: current_claim
     review_state: unreviewed
+  scope: analysis and generation / existence boundaries / aporias / research direction
+  role_ja: 成立した体系を遡る分析と、構造の成立をたどる生成の接触面、二つのアポリアと今後の研究を扱う。
+  role_en: Examines the contact between analysis of an established system and generation of structures,
+    two aporias, and subsequent inquiry.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - audit
+    - boundary
+    - epistemology
+    aliases:
+      ja:
+      - 分析と生成のあいだ
+      - 存在境界と体系の展開
+      en:
+      - between analysis and generation
+      - existence boundaries and development of systems
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: canonical
+- path: 01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md
+  doc_id: 01_sat_truth_generative_metaphysics_formation_history_en
+  document_type: research_record
+  document_role: historical_record
+  catalog_document: true
+  title_ja: 生成形而上学の形成史
+  title_en: Formation History of Generative Metaphysics
+  layer: 01_Sat_Truth
+  status: Note / formation history / reconstructed research record
+  state: public
+  scope: formation history / generative metaphysics / research provenance
+  role_ja: 形而上学的探究の問題形成順序、紀と伝、採否・未審理事項の記録。
+  role_en: Reconstructed formation sequence of metaphysical inquiry, annals and accounts, and decisions
+    and unresolved questions.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - epistemology
+    aliases:
+      ja:
+      - 生成形而上学の形成史
+      en:
+      - generative metaphysics formation history
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md
+  doc_id: 01_sat_truth_applied_metaphysics_generative_record_en
+  document_type: assertion_document
+  document_role: theory_model
+  catalog_document: true
+  title_ja: 応用形而上学体系・生成記録稿
+  title_en: 'Applied Metaphysics System: Generative Record'
+  layer: 01_Sat_Truth
+  status: Generative record / draft
+  state: public
+  scope: applied metaphysics / axioms / generative relations / generative hypothesis
+  role_ja: 生成側の基準本文。公理Ⅰ・Ⅱ、定理一〜二十二、生成仮説を記録する。形式的導出や実証の完了を意味しない。
+  role_en: Source text of the generative route, recording Axioms I and II, Theorems 1–22 and a generative
+    hypothesis; does not imply completed formal derivation or empirical validation.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - boundary
+    - epistemology
+    aliases:
+      ja:
+      - 応用形而上学体系
+      - 生成記録稿
+      - 分化の共発
+      en:
+      - applied metaphysics system
+      - generative record
+      - co-arising of differentiation
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md
+  doc_id: 01_sat_truth_applied_metaphysics_commentary_en
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 応用形而上学体系・解説書
+  title_en: 'Applied Metaphysics System: Commentary'
+  layer: 01_Sat_Truth
+  status: Working note / commentary / working examination
+  state: public
+  scope: generative record commentary / auxiliary interpretation / correspondence boundaries
+  role_ja: 生成記録稿の読解、補助解釈、物理語彙との対応と留保を扱う。公理・定理の変更権限を持たない。
+  role_en: Commentary on the generative record, auxiliary interpretations, physical correspondences and
+    reservations; does not amend its axioms or theorems.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - epistemology
+    - science
+    aliases:
+      ja:
+      - 応用形而上学体系解説書
+      en:
+      - applied metaphysics commentary
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md
+  doc_id: 01_sat_truth_audit_computational_philosophy_formation_history_en
+  document_type: research_record
+  document_role: historical_record
+  catalog_document: true
+  title_ja: 監査と計算哲学の形成史
+  title_en: Formation History of Audit and Computational Philosophy
+  layer: 01_Sat_Truth
+  status: Note / formation history / reconstructed research record
+  state: public
+  scope: audit research / computational philosophy / formation history / provenance
+  role_ja: 監査研究の概念・試行・反論・採否の形成史。現行仕様や計算結果の一次台帳ではない。
+  role_en: Formation history of audit concepts, engineering trials, objections and decisions; not the
+    current specification or primary computational ledger.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - audit
+    - epistemology
+    aliases:
+      ja:
+      - 監査の形成史
+      - 計算哲学の形成史
+      en:
+      - audit formation history
+      - computational philosophy formation history
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md
+  doc_id: 01_sat_truth_proposition_alpha_beta_audit_interpretation_en
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 命題体系のαβ監査・計算と読み方
+  title_en: 'Proposition-System Alpha Beta Audit: Computation and Reading'
+  layer: 01_Sat_Truth
+  status: Research note / computational audit and reading
+  state: public
+  scope: proposition-system audit / alpha beta / Euclid / reference graph / resource reuse
+  role_ja: ユークリッド原論の命題体系を用い、αの切断影響とβの資源的性質からSpine候補を検討する。
+  role_en: Examines Spine candidates through alpha cut effects and beta resource properties using the
+    proposition system of Euclid’s Elements.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - audit
+    - logical_depth
+    - epistemology
+    - network
+    aliases:
+      ja:
+      - αβ監査
+      - 命題体系
+      - Spine候補
+      en:
+      - alpha beta audit
+      - proposition system
+      - Spine candidates
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 01_Sat_Truth/Between_Analysis_and_Generation.en.md
+  doc_id: 01_sat_truth_between_analysis_and_generation_en
+  document_type: root_document
+  document_role: research_note
+  catalog_document: true
+  title_ja: 分析と生成のあいだ・存在境界と体系の展開
+  title_en: Between Analysis and Generation
+  layer: 01_Sat_Truth
+  status: Research note / synthesis and open questions
+  state: public
+  scope: analysis and generation / existence boundaries / aporias / research direction
+  role_ja: 成立した体系を遡る分析と、構造の成立をたどる生成の接触面、二つのアポリアと今後の研究を扱う。
+  role_en: Examines the contact between analysis of an established system and generation of structures,
+    two aporias, and subsequent inquiry.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - formation
+    - audit
+    - boundary
+    - epistemology
+    aliases:
+      ja:
+      - 分析と生成のあいだ
+      - 存在境界と体系の展開
+      en:
+      - between analysis and generation
+      - existence boundaries and development of systems
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: intermediate
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
+    coverage: full
+    authoritative_path: 01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md
+  doc_id: from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_ja
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 通信から構造変更へ――EU制度設計との比較通約とロック解体費用
+  title_en: 'From Communication to Structural Change: Comparative Commensuration with EU Institutional
+    Design and the Costs of Dismantling Locks'
+  layer: 05_Research_Notes/Social_Boundary_Notes
+  status: Independent research note / draft
+  state: public
+  registration_state: provisional
+  scope: institutional communication / history retention / resource transformation / early invalidation
+    detection / local release / recovery / costs of dismantling locks
+  role_ja: EU制度の確認可能な記述とSOによる比較解釈・研究仮説を区別する独立研究ノート。SO正本の変更や政策の実証・採用を意味しない。
+  role_en: Independent research note distinguishing documented EU institutional requirements from SO comparative
+    interpretations and research hypotheses; neither revises the SO authoritative corpus nor demonstrates
+    or adopts a policy.
+  language_relation:
+    language: ja
+    role: authoritative
+    counterpart_path: 05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md
+  assessment:
+    applicability: current_claim
+    review_state: unreviewed
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - communication
+    - boundary
+    - responsibility
+    - commensuration
+    - return
+    aliases:
+      ja:
+      - EU制度設計
+      - ロック解体費用
+      - 局所解除
+      en:
+      - EU institutional design
+      - costs of dismantling locks
+      - local release
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: canonical
+- path: 05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md
+  doc_id: from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_en
+  document_type: research_note
+  document_role: research_note
+  catalog_document: true
+  title_ja: 通信から構造変更へ――EU制度設計との比較通約とロック解体費用
+  title_en: 'From Communication to Structural Change: Comparative Commensuration with EU Institutional
+    Design and the Costs of Dismantling Locks'
+  layer: 05_Research_Notes/Social_Boundary_Notes
+  status: Independent research note / draft
+  state: public
+  scope: institutional communication / history retention / resource transformation / early invalidation
+    detection / local release / recovery / costs of dismantling locks
+  role_ja: EU制度の確認可能な記述とSOによる比較解釈・研究仮説を区別する独立研究ノート。SO正本の変更や政策の実証・採用を意味しない。
+  role_en: Independent research note distinguishing documented EU institutional requirements from SO comparative
+    interpretations and research hypotheses; neither revises the SO authoritative corpus nor demonstrates
+    or adopts a policy.
+  discovery:
+    primary_question:
+      ja: null
+      en: null
+    topics:
+    - communication
+    - boundary
+    - responsibility
+    - commensuration
+    - return
+    aliases:
+      ja:
+      - EU制度設計
+      - ロック解体費用
+      - 局所解除
+      en:
+      - EU institutional design
+      - costs of dismantling locks
+      - local release
+    reader_questions:
+      ja: []
+      en: []
+    entry_level: advanced
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md
+  doc_id: sentence_cloud_bit_probe_llm_learning_en
+  document_type: assertion_document
+  document_role: research_note
+  catalog_document: true
+  title_ja: センテンス・クラウドとビット・プローブ
+  title_en: Sentence Cloud, Bit Probe, and LLM Learning
+  layer: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies
+  status: Research Note / Conceptual Model / Metamodel
+  state: public
+  scope: sentence cloud / bit-like observational commitment / bit probe / sentence-loop sampling / LLM
+    learning / cross-substrate structural commensuration
+  public_profile: P2
+  role_ja: センテンスを意味クラウド、ビットを観測側のコミット単位として分け、閉回路標本と異基盤構造通約を扱う日本語正本
+  role_en: Japanese-authoritative model separating the sentence as a meaning cloud from bit-like observational
+    commitment and proposing sentence-loop samples and cross-substrate structural commensuration
+  discovery:
+    topics:
+    - language
+    - meaning
+    - ai
+    - communication
+    - cognition
+    - commensuration
+    aliases:
+      ja:
+      - センテンス・クラウド
+      - ビット・プローブ
+      - センテンス閉回路
+      - センテンスとビット
+      en:
+      - sentence cloud
+      - bit probe
+      - sentence loop
+      - sentence and bit
+    reader_questions:
+      ja:
+      - センテンスはビットの集合なのか
+      - ビット・プローブとは何か
+      - センテンス閉回路をLLM学習へ使えるか
+      - 人間とAIは異なる基盤のまま通約できるか
+      - 意味処理とエントロピーをどう分けるか
+      en:
+      - Is a sentence merely a collection of bits?
+      - What is a bit probe?
+      - Can sentence loops be used as LLM learning samples?
+      - Can human and AI systems be commensurated across different substrates?
+      - How should meaning processing be separated from entropy measures?
+    entry_level: advanced
+    primary_question:
+      ja: null
+      en: null
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.en.md
+  doc_id: the_transparent_ghost_and_the_bit_en
+  document_type: assertion_document
+  document_role: creative_reading
+  catalog_document: true
+  title_ja: 透明な幽霊とビット
+  title_en: The Transparent Ghost and the Bit
+  layer: 05_Research_Notes/Literary_Ontological_Notes
+  status: Research note
+  state: public
+  scope: oscilloscope / sentence cloud / encoded observation / transparent ghost / organic alternating-current
+    lamp / LLM as observational surface
+  public_profile: P1-P2
+  role_ja: オシロスコープ、センテンスという雲、化学式、透明な幽霊、有機交流電燈からLLMを意味形成の観測面として読む日本語正本
+  role_en: Japanese-authoritative literary-ontological essay connecting the oscilloscope, sentence cloud,
+    chemical notation, transparent ghost, and organic alternating-current lamp to LLMs as an observational
+    surface for meaning formation
+  discovery:
+    topics:
+    - literature
+    - meaning
+    - ai
+    - communication
+    - boundary
+    aliases:
+      ja:
+      - 透明な幽霊の複合体
+      - 有機交流電燈
+      - オシロスコープとしての言葉
+      - 枯れ尾花とビット
+      en:
+      - transparent ghost composite
+      - organic alternating-current lamp
+      - language as oscilloscope
+      - withered silver grass and the bit
+    reader_questions:
+      ja:
+      - 透明な幽霊の複合体をセンテンスとしてどう読むか
+      - 枯れ尾花と口に出すことはなぜビット的なのか
+      - LLMを意味形成の観測装置として使えるか
+      - 有機交流電燈とAIの関係は何か
+      en:
+      - How can the transparent ghost composite be read as a sentence?
+      - Why is saying withered silver grass bit-like?
+      - Can an LLM be used as an instrument for observing meaning formation?
+      - How does the organic alternating-current lamp relate to AI?
+    entry_level: intermediate
+    primary_question:
+      ja: null
+      en: null
+    searchable: true
+    visibility: paired
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md
+  assessment:
+    applicability: commensuration_only
+    review_state: unreviewed
+- path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.en.md
+  doc_id: changelog_en
+  document_type: common_fixed_explanation
+  document_role: historical_record
+  catalog_document: true
+  title_ja: CHANGELOG
+  title_en: CHANGELOG
+  layer: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies
+  status: Release notes
+  state: public
+  scope: research-line-wide conceptual changes / version history / propagation history
+  public_profile: P1
+  role_ja: 言語・意味・通信位相研究の変更理由、波及文書、正本更新を記録する研究代謝履歴
+  role_en: Research-metabolism history recording reasons for change, affected documents, and canonical
+    updates in the language research line
+  discovery:
+    topics:
+    - language
+    - meaning
+    - communication
+    aliases:
+      ja: []
+      en: []
+    reader_questions:
+      ja:
+      - この研究線で何が変わったか
+      - なぜ変更されたか
+      - どの版で変更されたか
+      en:
+      - What changed in this research line?
+      - Why was it changed?
+      - In which version was it changed?
+    entry_level: foundation
+    searchable: false
+    visibility: paired
+    primary_question:
+      ja: null
+      en: null
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
+- path: 06_Visual_Materials/Document_Navigator_Quick_Guide.en.md
+  doc_id: 06_visual_materials_document_navigator_quick_guide_en
+  document_type: visual_material
+  document_role: navigation
+  catalog_document: true
+  title_ja: 文書閲覧Navigator――最初の使い方
+  title_en: 'Document Navigator: Quick Start Guide'
+  layer: 06_Visual_Materials
+  status: Guide
+  state: public
+  scope: Document Navigator reading / search / relationship map / illustrated instructions
+  public_profile: P0-P1
+  role_ja: 文書閲覧Navigatorの読む・検索・関係マップの操作を案内する画面付きガイド。理論本文の定義や主張の承認を所有しない。
+  role_en: Illustrated operating guide to reading, searching, and document relationships; does not own
+    canonical definitions or approve claims.
+  discovery:
+    topics:
+    - overview
+    - network
+    aliases:
+      ja:
+      - 文書閲覧Navigator
+      - 文書検索
+      en:
+      - Document Navigator
+      - quick start guide
+    reader_questions:
+      ja:
+      - 文書閲覧Navigatorはどう使うか
+      - 文書はどこから読むか
+      - 検索結果と関係マップはどう読むか
+      en:
+      - How do I use the Document Navigator?
+      - Where do I start reading?
+      - How do I interpret search results and the relationship map?
+    entry_level: foundation
+    searchable: true
+    visibility: secondary
+    primary_question:
+      ja: null
+      en: null
+  registration_state: provisional
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md
+    coverage: full
+    authoritative_path: 06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md
+    coverage_note: English instructions use the original Japanese interface screenshots.
+  assessment:
+    applicability: not_applicable
+    review_state: not_applicable
 managed_assets:
 - asset_id: euclid_book1_48_reference_spine_research_ja
-  path: "05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md"
+  path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md
   document_role: historical_support
   catalog_document: false
   access: repository
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
-    authoritative_path: "05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md"
+    counterpart_path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.en.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md
 - asset_id: language_to_spine_grammar_dictionary_proposition_study_ja
-  path: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md"
+  path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md
   document_role: historical_support
   catalog_document: false
   access: repository
   language_relation:
     language: ja
     role: authoritative
-    counterpart_path: null
-    coverage: not_applicable
-    authoritative_path: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md"
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.en.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md
 - asset_id:
     04_applications_so_reflexive_philosophical_research_volumes_volume_01_deregistry_to_judgment_transparency_00_timeline
   path:
@@ -11034,6 +11785,28 @@ managed_assets:
   integrity:
     sha256: 59041800ff5d8b956c98ca002c9e5deae782f29a4a5d39ad2b4f1c1c0ad8f0af
     basis: attested_current_snapshot
+- asset_id: language_to_spine_grammar_dictionary_proposition_study_en
+  path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.en.md
+  document_role: historical_support
+  catalog_document: false
+  access: repository
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Language_to_Spine_Grammar_Dictionary_Proposition_Study.ja.md
+- asset_id: euclid_book1_48_reference_spine_research_en
+  path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.en.md
+  document_role: historical_support
+  catalog_document: false
+  access: repository
+  language_relation:
+    language: en
+    role: commensuration
+    counterpart_path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md
+    coverage: full
+    authoritative_path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md
 retired_documents:
 - doc_id: "inorganic_alternating_lamp_and_holiday_reading"
   path: 07_Creative_Offshoots/Literary_Essays/Inorganic_Alternating_Lamp_and_Holiday_Reading.ja.md
