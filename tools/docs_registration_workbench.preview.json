@@ -3,15 +3,15 @@
     "schema_version": "0.3",
     "source": {
       "manifest_path": "tools/docs_manifest.yml",
-      "manifest_sha256": "eef6e7d136adc3dbf1fbf3855e325bac18dc286d6ba30578dc23668c8a36fa0e",
+      "manifest_sha256": "c7af14776c15af0046379735cbfeccaf4d73eb683404f257adfd9effcecef339",
       "graph_path": "tools/docs_graph.json",
-      "graph_sha256": "27c6d071769fd88428fa74f7b617ee54de0a4daec783caaa412801deb8d878dc",
+      "graph_sha256": "155e6adbcaa11590e937e1df515c269103a609e794d1e5ae79f6100b8cd5d88c",
       "revision_proposals_path": "tools/docs_revision_proposals.yml",
       "revision_proposals_sha256": "e3854091b43f8f84de454861a30c69a6a10185d87652f6a905c5f3d166e3d564",
       "preview_contract": "manifest-backed Developer read model; browser writes no canonical YAML"
     },
     "summary": {
-      "provisional_documents": 159,
+      "provisional_documents": 174,
       "registered_documents": 30,
       "registered_revision_proposals": 28
     },
@@ -624,6 +624,66 @@
         }
       },
       {
+        "path": "01_Sat_Truth/Between_Analysis_and_Generation.en.md",
+        "doc_id": "01_sat_truth_between_analysis_and_generation_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Between_Analysis_and_Generation.en.md",
+          "doc_id": "01_sat_truth_between_analysis_and_generation_en",
+          "document_type": "root_document",
+          "title_ja": "分析と生成のあいだ・存在境界と体系の展開",
+          "title_en": "Between Analysis and Generation",
+          "layer": "01_Sat_Truth",
+          "status": "Research note / synthesis and open questions",
+          "scope": "analysis and generation / existence boundaries / aporias / research direction",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "成立した体系を遡る分析と、構造の成立をたどる生成の接触面、二つのアポリアと今後の研究を扱う。",
+          "role_en": "Examines the contact between analysis of an established system and generation of structures, two aporias, and subsequent inquiry.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "audit",
+              "boundary",
+              "epistemology"
+            ],
+            "aliases": {
+              "ja": [
+                "分析と生成のあいだ",
+                "存在境界と体系の展開"
+              ],
+              "en": [
+                "between analysis and generation",
+                "existence boundaries and development of systems"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
         "path": "01_Sat_Truth/Boundary_Epistemological_Critique.en.md",
         "doc_id": "boundary_epistemological_critique_en",
         "baseline": {
@@ -965,6 +1025,124 @@
         }
       },
       {
+        "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md",
+        "doc_id": "01_sat_truth_applied_metaphysics_commentary_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md",
+          "doc_id": "01_sat_truth_applied_metaphysics_commentary_en",
+          "document_type": "research_note",
+          "title_ja": "応用形而上学体系・解説書",
+          "title_en": "Applied Metaphysics System: Commentary",
+          "layer": "01_Sat_Truth",
+          "status": "Working note / commentary / working examination",
+          "scope": "generative record commentary / auxiliary interpretation / correspondence boundaries",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "生成記録稿の読解、補助解釈、物理語彙との対応と留保を扱う。公理・定理の変更権限を持たない。",
+          "role_en": "Commentary on the generative record, auxiliary interpretations, physical correspondences and reservations; does not amend its axioms or theorems.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "epistemology",
+              "science"
+            ],
+            "aliases": {
+              "ja": [
+                "応用形而上学体系解説書"
+              ],
+              "en": [
+                "applied metaphysics commentary"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md",
+        "doc_id": "01_sat_truth_applied_metaphysics_generative_record_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md",
+          "doc_id": "01_sat_truth_applied_metaphysics_generative_record_en",
+          "document_type": "assertion_document",
+          "title_ja": "応用形而上学体系・生成記録稿",
+          "title_en": "Applied Metaphysics System: Generative Record",
+          "layer": "01_Sat_Truth",
+          "status": "Generative record / draft",
+          "scope": "applied metaphysics / axioms / generative relations / generative hypothesis",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "生成側の基準本文。公理Ⅰ・Ⅱ、定理一〜二十二、生成仮説を記録する。形式的導出や実証の完了を意味しない。",
+          "role_en": "Source text of the generative route, recording Axioms I and II, Theorems 1–22 and a generative hypothesis; does not imply completed formal derivation or empirical validation.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
+          },
+          "document_role": "theory_model",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "boundary",
+              "epistemology"
+            ],
+            "aliases": {
+              "ja": [
+                "応用形而上学体系",
+                "生成記録稿",
+                "分化の共発"
+              ],
+              "en": [
+                "applied metaphysics system",
+                "generative record",
+                "co-arising of differentiation"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
         "path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Overview.en.md",
         "doc_id": "05_research_notes_metaphysical_approach_applied_metaphysics_overview_en",
         "baseline": {
@@ -973,7 +1151,7 @@
           "document_type": "research_note",
           "title_ja": "応用形而上学体系　概説",
           "title_en": "Overview of the Applied Metaphysics System",
-          "layer": "05_Research_Notes/Metaphysical_Approach",
+          "layer": "01_Sat_Truth",
           "status": "Research overview / draft / v6 transition preview / non-canonical",
           "state": "public",
           "registration_state": "provisional",
@@ -1080,23 +1258,26 @@
         }
       },
       {
-        "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-        "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+        "path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
+        "doc_id": "01_sat_truth_generative_metaphysics_formation_history_en",
         "baseline": {
-          "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+          "path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
+          "doc_id": "01_sat_truth_generative_metaphysics_formation_history_en",
           "document_type": "research_record",
           "title_ja": "生成形而上学の形成史",
           "title_en": "Formation History of Generative Metaphysics",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Note / formation history / reconstructed research record",
+          "scope": "formation history / generative metaphysics / research provenance",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "形而上学的探究の問題形成順序、紀と伝、採否・未審理事項の記録。",
+          "role_en": "Reconstructed formation sequence of metaphysical inquiry, annals and accounts, and decisions and unresolved questions.",
           "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md"
           },
           "document_role": "historical_record",
@@ -1106,16 +1287,85 @@
             "review_state": "not_applicable"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "epistemology"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "生成形而上学の形成史"
+              ],
+              "en": [
+                "generative metaphysics formation history"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+        "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
+          "doc_id": "01_sat_truth_generative_metaphysics_formation_history_ja",
+          "document_type": "research_record",
+          "title_ja": "生成形而上学の形成史",
+          "title_en": "Formation History of Generative Metaphysics",
+          "layer": "01_Sat_Truth",
+          "status": "Note / formation history / reconstructed research record",
+          "scope": "formation history / generative metaphysics / research provenance",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "形而上学的探究の問題形成順序、紀と伝、採否・未審理事項の記録。",
+          "role_en": "Reconstructed formation sequence of metaphysical inquiry, annals and accounts, and decisions and unresolved questions.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "epistemology"
+            ],
+            "aliases": {
+              "ja": [
+                "生成形而上学の形成史"
+              ],
+              "en": [
+                "generative metaphysics formation history"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "canonical"
           }
         }
       },
@@ -1128,7 +1378,7 @@
           "document_type": "research_note",
           "title_ja": "応用形而上学体系　概説",
           "title_en": "Overview of the Applied Metaphysics System",
-          "layer": "05_Research_Notes/Metaphysical_Approach",
+          "layer": "01_Sat_Truth",
           "status": "Research overview / draft / v6 transition preview / non-canonical",
           "state": "public",
           "registration_state": "provisional",
@@ -1169,14 +1419,17 @@
           "title_ja": "応用形而上学体系・生成記録稿",
           "title_en": "Applied Metaphysics System: Generative Record",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Generative record / draft",
+          "scope": "applied metaphysics / axioms / generative relations / generative hypothesis",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "生成側の基準本文。公理Ⅰ・Ⅱ、定理一〜二十二、生成仮説を記録する。形式的導出や実証の完了を意味しない。",
+          "role_en": "Source text of the generative route, recording Axioms I and II, Theorems 1–22 and a generative hypothesis; does not imply completed formal derivation or empirical validation.",
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md"
           },
           "document_role": "theory_model",
@@ -1186,16 +1439,34 @@
             "review_state": "unreviewed"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "boundary",
+              "epistemology"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "応用形而上学体系",
+                "生成記録稿",
+                "分化の共発"
+              ],
+              "en": [
+                "applied metaphysics system",
+                "generative record",
+                "co-arising of differentiation"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "canonical"
           }
         }
       },
@@ -1209,14 +1480,17 @@
           "title_ja": "応用形而上学体系・解説書",
           "title_en": "Applied Metaphysics System: Commentary",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Working note / commentary / working examination",
+          "scope": "generative record commentary / auxiliary interpretation / correspondence boundaries",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "生成記録稿の読解、補助解釈、物理語彙との対応と留保を扱う。公理・定理の変更権限を持たない。",
+          "role_en": "Commentary on the generative record, auxiliary interpretations, physical correspondences and reservations; does not amend its axioms or theorems.",
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Commentary.en.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/Transcendent_Source/応用形而上学体系_解説書.md"
           },
           "document_role": "research_note",
@@ -1226,16 +1500,30 @@
             "review_state": "unreviewed"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "epistemology",
+              "science"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "応用形而上学体系解説書"
+              ],
+              "en": [
+                "applied metaphysics commentary"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "canonical"
           }
         }
       },
@@ -1290,23 +1578,26 @@
         }
       },
       {
-        "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
-        "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+        "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md",
+        "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_en",
         "baseline": {
-          "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
-          "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+          "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md",
+          "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_en",
           "document_type": "research_record",
           "title_ja": "監査と計算哲学の形成史",
           "title_en": "Formation History of Audit and Computational Philosophy",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Note / formation history / reconstructed research record",
+          "scope": "audit research / computational philosophy / formation history / provenance",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "監査研究の概念・試行・反論・採否の形成史。現行仕様や計算結果の一次台帳ではない。",
+          "role_en": "Formation history of audit concepts, engineering trials, objections and decisions; not the current specification or primary computational ledger.",
           "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md"
           },
           "document_role": "historical_record",
@@ -1316,16 +1607,153 @@
             "review_state": "not_applicable"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "audit",
+              "epistemology"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "監査の形成史",
+                "計算哲学の形成史"
+              ],
+              "en": [
+                "audit formation history",
+                "computational philosophy formation history"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
+        "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md",
+          "doc_id": "01_sat_truth_audit_computational_philosophy_formation_history_ja",
+          "document_type": "research_record",
+          "title_ja": "監査と計算哲学の形成史",
+          "title_en": "Formation History of Audit and Computational Philosophy",
+          "layer": "01_Sat_Truth",
+          "status": "Note / formation history / reconstructed research record",
+          "scope": "audit research / computational philosophy / formation history / provenance",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "監査研究の概念・試行・反論・採否の形成史。現行仕様や計算結果の一次台帳ではない。",
+          "role_en": "Formation history of audit concepts, engineering trials, objections and decisions; not the current specification or primary computational ledger.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "audit",
+              "epistemology"
+            ],
+            "aliases": {
+              "ja": [
+                "監査の形成史",
+                "計算哲学の形成史"
+              ],
+              "en": [
+                "audit formation history",
+                "computational philosophy formation history"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "canonical"
+          }
+        }
+      },
+      {
+        "path": "01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md",
+        "doc_id": "01_sat_truth_proposition_alpha_beta_audit_interpretation_en",
+        "baseline": {
+          "path": "01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md",
+          "doc_id": "01_sat_truth_proposition_alpha_beta_audit_interpretation_en",
+          "document_type": "research_note",
+          "title_ja": "命題体系のαβ監査・計算と読み方",
+          "title_en": "Proposition-System Alpha Beta Audit: Computation and Reading",
+          "layer": "01_Sat_Truth",
+          "status": "Research note / computational audit and reading",
+          "scope": "proposition-system audit / alpha beta / Euclid / reference graph / resource reuse",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "ユークリッド原論の命題体系を用い、αの切断影響とβの資源的性質からSpine候補を検討する。",
+          "role_en": "Examines Spine candidates through alpha cut effects and beta resource properties using the proposition system of Euclid’s Elements.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md",
+            "coverage": "full",
+            "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "audit",
+              "logical_depth",
+              "epistemology",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "αβ監査",
+                "命題体系",
+                "Spine候補"
+              ],
+              "en": [
+                "alpha beta audit",
+                "proposition system",
+                "Spine candidates"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "paired"
           }
         }
       },
@@ -1339,14 +1767,17 @@
           "title_ja": "命題体系のαβ監査・計算と読み方",
           "title_en": "Proposition-System Alpha Beta Audit: Computation and Reading",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Research note / computational audit and reading",
+          "scope": "proposition-system audit / alpha beta / Euclid / reference graph / resource reuse",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "ユークリッド原論の命題体系を用い、αの切断影響とβの資源的性質からSpine候補を検討する。",
+          "role_en": "Examines Spine candidates through alpha cut effects and beta resource properties using the proposition system of Euclid’s Elements.",
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
           },
           "document_role": "research_note",
@@ -1356,16 +1787,35 @@
             "review_state": "unreviewed"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "audit",
+              "logical_depth",
+              "epistemology",
+              "network"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "αβ監査",
+                "命題体系",
+                "Spine候補"
+              ],
+              "en": [
+                "alpha beta audit",
+                "proposition system",
+                "Spine candidates"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "canonical"
           }
         }
       },
@@ -1433,14 +1883,17 @@
           "title_ja": "分析と生成のあいだ・存在境界と体系の展開",
           "title_en": "Between Analysis and Generation",
           "layer": "01_Sat_Truth",
-          "status": "Draft / placement under review",
-          "state": "planned",
+          "status": "Research note / synthesis and open questions",
+          "scope": "analysis and generation / existence boundaries / aporias / research direction",
+          "state": "public",
           "registration_state": "provisional",
+          "role_ja": "成立した体系を遡る分析と、構造の成立をたどる生成の接触面、二つのアポリアと今後の研究を扱う。",
+          "role_en": "Examines the contact between analysis of an established system and generation of structures, two aporias, and subsequent inquiry.",
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "01_Sat_Truth/Between_Analysis_and_Generation.en.md",
+            "coverage": "full",
             "authoritative_path": "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
           },
           "document_role": "research_note",
@@ -1450,16 +1903,33 @@
             "review_state": "unreviewed"
           },
           "discovery": {
-            "topics": [],
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "formation",
+              "audit",
+              "boundary",
+              "epistemology"
+            ],
             "aliases": {
-              "ja": [],
-              "en": []
+              "ja": [
+                "分析と生成のあいだ",
+                "存在境界と体系の展開"
+              ],
+              "en": [
+                "between analysis and generation",
+                "existence boundaries and development of systems"
+              ]
             },
             "reader_questions": {
               "ja": [],
               "en": []
             },
-            "entry_level": ""
+            "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "canonical"
           }
         }
       },
@@ -4325,6 +4795,68 @@
         }
       },
       {
+        "path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.en.md",
+        "doc_id": "changelog_en",
+        "baseline": {
+          "path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.en.md",
+          "doc_id": "changelog_en",
+          "document_type": "common_fixed_explanation",
+          "title_ja": "CHANGELOG",
+          "title_en": "CHANGELOG",
+          "layer": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies",
+          "status": "Release notes",
+          "scope": "research-line-wide conceptual changes / version history / propagation history",
+          "public_profile": "P1",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "言語・意味・通信位相研究の変更理由、波及文書、正本更新を記録する研究代謝履歴",
+          "role_en": "Research-metabolism history recording reasons for change, affected documents, and canonical updates in the language research line",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md",
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md"
+          },
+          "document_role": "historical_record",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [
+              "language",
+              "meaning",
+              "communication"
+            ],
+            "aliases": {
+              "ja": [],
+              "en": []
+            },
+            "reader_questions": {
+              "ja": [
+                "この研究線で何が変わったか",
+                "なぜ変更されたか",
+                "どの版で変更されたか"
+              ],
+              "en": [
+                "What changed in this research line?",
+                "Why was it changed?",
+                "In which version was it changed?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": false,
+            "visibility": "paired",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
         "path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md",
         "doc_id": "changelog",
         "baseline": {
@@ -4344,8 +4876,8 @@
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.en.md",
+            "coverage": "full",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/CHANGELOG.md"
           },
           "document_role": "historical_record",
@@ -4810,11 +5342,11 @@
           "role_en": "Disposition of returns must not be decided by popularity, emotional impact, character authority, or AI fluency",
           "language_relation": {
             "language": "en",
-            "role": "support",
+            "role": "commensuration",
             "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md",
-            "coverage": "partial",
-            "authoritative_path": null,
-            "coverage_note": "English commensuration covers RI-0001 through RI-0013 only; Japanese includes RI-0014 through RI-0018."
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md",
+            "coverage_note": "Both versions contain RI-0001 through RI-0018."
           },
           "document_role": "historical_record",
           "catalog_document": true,
@@ -4877,9 +5409,9 @@
             "language": "ja",
             "role": "authoritative",
             "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.en.md",
-            "coverage": "partial",
+            "coverage": "full",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Return_Intake_Log.ja.md",
-            "coverage_note": "English commensuration covers RI-0001 through RI-0013 only; Japanese includes RI-0014 through RI-0018."
+            "coverage_note": "Both versions contain RI-0001 through RI-0018."
           },
           "document_role": "historical_record",
           "catalog_document": true,
@@ -4987,6 +5519,85 @@
               "ja": null,
               "en": null
             }
+          }
+        }
+      },
+      {
+        "path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md",
+        "doc_id": "sentence_cloud_bit_probe_llm_learning_en",
+        "baseline": {
+          "path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md",
+          "doc_id": "sentence_cloud_bit_probe_llm_learning_en",
+          "document_type": "assertion_document",
+          "title_ja": "センテンス・クラウドとビット・プローブ",
+          "title_en": "Sentence Cloud, Bit Probe, and LLM Learning",
+          "layer": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies",
+          "status": "Research Note / Conceptual Model / Metamodel",
+          "scope": "sentence cloud / bit-like observational commitment / bit probe / sentence-loop sampling / LLM learning / cross-substrate structural commensuration",
+          "public_profile": "P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "センテンスを意味クラウド、ビットを観測側のコミット単位として分け、閉回路標本と異基盤構造通約を扱う日本語正本",
+          "role_en": "Japanese-authoritative model separating the sentence as a meaning cloud from bit-like observational commitment and proposing sentence-loop samples and cross-substrate structural commensuration",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md",
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [
+              "language",
+              "meaning",
+              "ai",
+              "communication",
+              "cognition",
+              "commensuration"
+            ],
+            "aliases": {
+              "ja": [
+                "センテンス・クラウド",
+                "ビット・プローブ",
+                "センテンス閉回路",
+                "センテンスとビット"
+              ],
+              "en": [
+                "sentence cloud",
+                "bit probe",
+                "sentence loop",
+                "sentence and bit"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "センテンスはビットの集合なのか",
+                "ビット・プローブとは何か",
+                "センテンス閉回路をLLM学習へ使えるか",
+                "人間とAIは異なる基盤のまま通約できるか",
+                "意味処理とエントロピーをどう分けるか"
+              ],
+              "en": [
+                "Is a sentence merely a collection of bits?",
+                "What is a bit probe?",
+                "Can sentence loops be used as LLM learning samples?",
+                "Can human and AI systems be commensurated across different substrates?",
+                "How should meaning processing be separated from entropy measures?"
+              ]
+            },
+            "entry_level": "advanced",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "searchable": true,
+            "visibility": "paired"
           }
         }
       },
@@ -5253,6 +5864,82 @@
               "ja": null,
               "en": null
             }
+          }
+        }
+      },
+      {
+        "path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.en.md",
+        "doc_id": "the_transparent_ghost_and_the_bit_en",
+        "baseline": {
+          "path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.en.md",
+          "doc_id": "the_transparent_ghost_and_the_bit_en",
+          "document_type": "assertion_document",
+          "title_ja": "透明な幽霊とビット",
+          "title_en": "The Transparent Ghost and the Bit",
+          "layer": "05_Research_Notes/Literary_Ontological_Notes",
+          "status": "Research note",
+          "scope": "oscilloscope / sentence cloud / encoded observation / transparent ghost / organic alternating-current lamp / LLM as observational surface",
+          "public_profile": "P1-P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "オシロスコープ、センテンスという雲、化学式、透明な幽霊、有機交流電燈からLLMを意味形成の観測面として読む日本語正本",
+          "role_en": "Japanese-authoritative literary-ontological essay connecting the oscilloscope, sentence cloud, chemical notation, transparent ghost, and organic alternating-current lamp to LLMs as an observational surface for meaning formation",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md",
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md"
+          },
+          "document_role": "creative_reading",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [
+              "literature",
+              "meaning",
+              "ai",
+              "communication",
+              "boundary"
+            ],
+            "aliases": {
+              "ja": [
+                "透明な幽霊の複合体",
+                "有機交流電燈",
+                "オシロスコープとしての言葉",
+                "枯れ尾花とビット"
+              ],
+              "en": [
+                "transparent ghost composite",
+                "organic alternating-current lamp",
+                "language as oscilloscope",
+                "withered silver grass and the bit"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "透明な幽霊の複合体をセンテンスとしてどう読むか",
+                "枯れ尾花と口に出すことはなぜビット的なのか",
+                "LLMを意味形成の観測装置として使えるか",
+                "有機交流電燈とAIの関係は何か"
+              ],
+              "en": [
+                "How can the transparent ghost composite be read as a sentence?",
+                "Why is saying withered silver grass bit-like?",
+                "Can an LLM be used as an instrument for observing meaning formation?",
+                "How does the organic alternating-current lamp relate to AI?"
+              ]
+            },
+            "entry_level": "intermediate",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "searchable": true,
+            "visibility": "paired"
           }
         }
       },
@@ -7471,6 +8158,69 @@
         }
       },
       {
+        "path": "05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md",
+        "doc_id": "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_en",
+        "baseline": {
+          "path": "05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md",
+          "doc_id": "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_en",
+          "document_type": "research_note",
+          "title_ja": "通信から構造変更へ――EU制度設計との比較通約とロック解体費用",
+          "title_en": "From Communication to Structural Change: Comparative Commensuration with EU Institutional Design and the Costs of Dismantling Locks",
+          "layer": "05_Research_Notes/Social_Boundary_Notes",
+          "status": "Independent research note / draft",
+          "scope": "institutional communication / history retention / resource transformation / early invalidation detection / local release / recovery / costs of dismantling locks",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "EU制度の確認可能な記述とSOによる比較解釈・研究仮説を区別する独立研究ノート。SO正本の変更や政策の実証・採用を意味しない。",
+          "role_en": "Independent research note distinguishing documented EU institutional requirements from SO comparative interpretations and research hypotheses; neither revises the SO authoritative corpus nor demonstrates or adopts a policy.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md",
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "communication",
+              "boundary",
+              "responsibility",
+              "commensuration",
+              "return"
+            ],
+            "aliases": {
+              "ja": [
+                "EU制度設計",
+                "ロック解体費用",
+                "局所解除"
+              ],
+              "en": [
+                "EU institutional design",
+                "costs of dismantling locks",
+                "local release"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "paired"
+          }
+        }
+      },
+      {
         "path": "05_Research_Notes/Social_Boundary_Notes/Negentropy_Economy_Principles.en.md",
         "doc_id": "negentropy_economy_principles_en",
         "baseline": {
@@ -7807,6 +8557,339 @@
             "entry_level": "foundation",
             "searchable": true,
             "visibility": "primary",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md",
+        "doc_id": "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_ja",
+        "baseline": {
+          "path": "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md",
+          "doc_id": "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_ja",
+          "document_type": "research_note",
+          "title_ja": "通信から構造変更へ――EU制度設計との比較通約とロック解体費用",
+          "title_en": "From Communication to Structural Change: Comparative Commensuration with EU Institutional Design and the Costs of Dismantling Locks",
+          "layer": "05_Research_Notes/Social_Boundary_Notes",
+          "status": "Independent research note / draft",
+          "scope": "institutional communication / history retention / resource transformation / early invalidation detection / local release / recovery / costs of dismantling locks",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "EU制度の確認可能な記述とSOによる比較解釈・研究仮説を区別する独立研究ノート。SO正本の変更や政策の実証・採用を意味しない。",
+          "role_en": "Independent research note distinguishing documented EU institutional requirements from SO comparative interpretations and research hypotheses; neither revises the SO authoritative corpus nor demonstrates or adopts a policy.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md",
+            "coverage": "full",
+            "authoritative_path": "05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "primary_question": {
+              "ja": null,
+              "en": null
+            },
+            "topics": [
+              "communication",
+              "boundary",
+              "responsibility",
+              "commensuration",
+              "return"
+            ],
+            "aliases": {
+              "ja": [
+                "EU制度設計",
+                "ロック解体費用",
+                "局所解除"
+              ],
+              "en": [
+                "EU institutional design",
+                "costs of dismantling locks",
+                "local release"
+              ]
+            },
+            "reader_questions": {
+              "ja": [],
+              "en": []
+            },
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "canonical"
+          }
+        }
+      },
+      {
+        "path": "06_Visual_Materials/Document_Navigator_Quick_Guide.en.md",
+        "doc_id": "06_visual_materials_document_navigator_quick_guide_en",
+        "baseline": {
+          "path": "06_Visual_Materials/Document_Navigator_Quick_Guide.en.md",
+          "doc_id": "06_visual_materials_document_navigator_quick_guide_en",
+          "document_type": "visual_material",
+          "title_ja": "文書閲覧Navigator――最初の使い方",
+          "title_en": "Document Navigator: Quick Start Guide",
+          "layer": "06_Visual_Materials",
+          "status": "Guide",
+          "scope": "Document Navigator reading / search / relationship map / illustrated instructions",
+          "public_profile": "P0-P1",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "文書閲覧Navigatorの読む・検索・関係マップの操作を案内する画面付きガイド。理論本文の定義や主張の承認を所有しない。",
+          "role_en": "Illustrated operating guide to reading, searching, and document relationships; does not own canonical definitions or approve claims.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md",
+            "coverage": "full",
+            "authoritative_path": "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md",
+            "coverage_note": "English instructions use the original Japanese interface screenshots."
+          },
+          "document_role": "navigation",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "文書閲覧Navigator",
+                "文書検索"
+              ],
+              "en": [
+                "Document Navigator",
+                "quick start guide"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "文書閲覧Navigatorはどう使うか",
+                "文書はどこから読むか",
+                "検索結果と関係マップはどう読むか"
+              ],
+              "en": [
+                "How do I use the Document Navigator?",
+                "Where do I start reading?",
+                "How do I interpret search results and the relationship map?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "secondary",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md",
+        "doc_id": "06_visual_materials_document_navigator_quick_guide_ja",
+        "baseline": {
+          "path": "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md",
+          "doc_id": "06_visual_materials_document_navigator_quick_guide_ja",
+          "document_type": "visual_material",
+          "title_ja": "文書閲覧Navigator――最初の使い方",
+          "title_en": "Document Navigator: Quick Start Guide",
+          "layer": "06_Visual_Materials",
+          "status": "Guide",
+          "scope": "Document Navigator reading / search / relationship map / illustrated instructions",
+          "public_profile": "P0-P1",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "文書閲覧Navigatorの読む・検索・関係マップの操作を案内する画面付きガイド。理論本文の定義や主張の承認を所有しない。",
+          "role_en": "Illustrated operating guide to reading, searching, and document relationships; does not own canonical definitions or approve claims.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "06_Visual_Materials/Document_Navigator_Quick_Guide.en.md",
+            "coverage": "full",
+            "authoritative_path": "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md",
+            "coverage_note": "English instructions use the original Japanese interface screenshots."
+          },
+          "document_role": "navigation",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "文書閲覧Navigator",
+                "文書検索"
+              ],
+              "en": [
+                "Document Navigator",
+                "quick start guide"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "文書閲覧Navigatorはどう使うか",
+                "文書はどこから読むか",
+                "検索結果と関係マップはどう読むか"
+              ],
+              "en": [
+                "How do I use the Document Navigator?",
+                "Where do I start reading?",
+                "How do I interpret search results and the relationship map?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "secondary",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md",
+        "doc_id": "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_en",
+        "baseline": {
+          "path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md",
+          "doc_id": "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_en",
+          "document_type": "visual_material",
+          "title_ja": "ユークリッド『原論』α・β・γ命題Navigator――画面の歩き方と自由な実験",
+          "title_en": "Euclid’s Elements: The Alpha–Beta–Gamma Proposition Navigator — Exploring the Screen and Running Your Own Experiments",
+          "layer": "06_Visual_Materials",
+          "status": "Guide",
+          "scope": "Euclid proposition navigator / alpha-beta-gamma audit / direct prerequisites and downstream map / counterfactual cuts / virtual extensions / three-metric rankings",
+          "public_profile": "P0-P1",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "日本語正本に対応する英語全文通約。465命題の画面操作・αβγ・3指標ランキングを案内し、計算定義や数学的判定は所有しない。",
+          "role_en": "Full English commensuration of the Japanese guide to navigating the 465 propositions, alpha-beta-gamma cut simulations, and three-metric rankings; calculation definitions and mathematical adjudication remain elsewhere.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md",
+            "coverage": "full",
+            "authoritative_path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md"
+          },
+          "document_role": "navigation",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [
+              "audit",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "ユークリッド原論命題Navigator",
+                "αβγ指標ランキング"
+              ],
+              "en": [
+                "Euclid proposition navigator",
+                "alpha beta gamma metric rankings"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "ユークリッド命題Navigatorの英語版はどう使うか",
+                "青い直接前提と赤い失効をどう読むか",
+                "X、1/H、X/Hの指標順位をどう読み分けるか"
+              ],
+              "en": [
+                "How do I operate the English Euclid proposition Navigator?",
+                "How do blue direct prerequisites differ from red losses?",
+                "How do I interpret X, 1/H, and X/H rankings?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "secondary",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md",
+        "doc_id": "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja",
+        "baseline": {
+          "path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md",
+          "doc_id": "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja",
+          "document_type": "visual_material",
+          "title_ja": "ユークリッド『原論』α・β・γ命題Navigator――画面の歩き方と自由な実験",
+          "title_en": "Euclid Elements Alpha-Beta-Gamma Proposition Navigator: Guided Exploration",
+          "layer": "06_Visual_Materials",
+          "status": "Guide",
+          "scope": "Euclid proposition navigator / alpha-beta-gamma audit / direct prerequisites and downstream map / counterfactual cuts / virtual extensions / three-metric rankings",
+          "public_profile": "P0-P1",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "『原論』465命題の参照・切断・保持・仮想後続実験を案内するガイド。計算定義と数学的判定は専用資料へ委ねる。",
+          "role_en": "Illustrated guide to direct references, cuts, retention, virtual successors, and X, 1/H, X/H rankings among 465 propositions; metric definitions and mathematical adjudication belong to their source documents.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md",
+            "coverage": "full",
+            "authoritative_path": "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md"
+          },
+          "document_role": "navigation",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "not_applicable",
+            "review_state": "not_applicable"
+          },
+          "discovery": {
+            "topics": [
+              "audit",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "命題監査Navigator",
+                "ユークリッド原論"
+              ],
+              "en": [
+                "Euclid proposition navigator",
+                "alpha beta gamma audit"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "ユークリッド命題Navigatorはどう操作するか",
+                "青い前提と赤い失効は何を表すか",
+                "仮想後続xとγをどう試すか"
+              ],
+              "en": [
+                "How do I use the Euclid proposition Navigator?",
+                "What do the blue upstream and red lost nodes mean?",
+                "How do I experiment with x and gamma?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "secondary",
             "primary_question": {
               "ja": null,
               "en": null
@@ -9275,7 +10358,7 @@
           "title_ja": "引用案内",
           "title_en": "Citation",
           "layer": "root",
-          "status": "Citation / published",
+          "status": "Citation",
           "scope": "Human-readable citation guidance",
           "public_profile": "P0-P1",
           "state": "public",
@@ -9462,7 +10545,7 @@
           "title_ja": "リリースノート",
           "title_en": "Release Notes",
           "layer": "root",
-          "status": "Release notes / published",
+          "status": "Release notes",
           "scope": "Public release metadata / research transition / repository change log",
           "public_profile": "P0-P1",
           "state": "public",
@@ -10982,8 +12065,8 @@
           "state": "public",
           "registration_state": "registered",
           "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
+            "language": "ja+en",
+            "role": "integrated_japanese_authoritative",
             "counterpart_path": null,
             "coverage": "not_applicable",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md"
@@ -11129,8 +12212,8 @@
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.en.md",
+            "coverage": "full",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/Sentence_Cloud_Bit_Probe_and_LLM_Learning.ja.md"
           },
           "document_role": "research_note",
@@ -11334,8 +12417,8 @@
           "language_relation": {
             "language": "ja",
             "role": "authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
+            "counterpart_path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.en.md",
+            "coverage": "full",
             "authoritative_path": "05_Research_Notes/Literary_Ontological_Notes/The_Transparent_Ghost_and_the_Bit.ja.md"
           },
           "document_role": "creative_reading",
@@ -14461,8 +15544,8 @@
           "state": "public",
           "registration_state": "registered",
           "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
+            "language": "ja+en",
+            "role": "integrated_japanese_authoritative",
             "counterpart_path": null,
             "coverage": "not_applicable",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md"
@@ -14526,8 +15609,8 @@
           "state": "public",
           "registration_state": "registered",
           "language_relation": {
-            "language": "ja",
-            "role": "authoritative",
+            "language": "ja+en",
+            "role": "integrated_japanese_authoritative",
             "counterpart_path": null,
             "coverage": "not_applicable",
             "authoritative_path": "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md"

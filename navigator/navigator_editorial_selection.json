@@ -20,65 +20,6 @@
           "ja": "いま前に出して読んでもらいたい文書を、編集者が選ぶ枠です。",
           "en": "An editor-selected space for the documents to put forward now."
         },
-        "documents": []
-      },
-      {
-        "id": "recommended",
-        "order": 20,
-        "enabled": true,
-        "layout": "cards",
-        "eyebrow": {
-          "ja": "RECOMMENDED",
-          "en": "RECOMMENDED"
-        },
-        "title": {
-          "ja": "おすすめ",
-          "en": "Recommended"
-        },
-        "description": {
-          "ja": "読書の流れを作るために、任意の文書を並べられます。",
-          "en": "A curated sequence of documents for shaping a reading route."
-        },
-        "documents": []
-      },
-      {
-        "id": "explore",
-        "order": 30,
-        "enabled": false,
-        "layout": "cards",
-        "eyebrow": {
-          "ja": "EXPLORE",
-          "en": "EXPLORE"
-        },
-        "title": {
-          "ja": "別のところから読む",
-          "en": "Read from somewhere else"
-        },
-        "description": {
-          "ja": "近い概念だけを巡回しないために、離れた文書を意図的に置ける枠です。",
-          "en": "A place for deliberately distant documents so reading does not stay inside one conceptual neighborhood."
-        },
-        "documents": []
-      }
-    ],
-    "after": [
-      {
-        "id": "featured",
-        "order": 10,
-        "enabled": true,
-        "layout": "lead",
-        "eyebrow": {
-          "ja": "FEATURED",
-          "en": "FEATURED"
-        },
-        "title": {
-          "ja": "注目の記事",
-          "en": "Featured reading"
-        },
-        "description": {
-          "ja": "いま前に出して読んでもらいたい文書を、編集者が選ぶ枠です。",
-          "en": "An editor-selected space for the documents to put forward now."
-        },
         "documents": [
           "meaning_collation_return_path",
           "02_raj_beauty_entropy_attributed_difference_and_cognitive_axis_formation_ja"
@@ -125,6 +66,79 @@
         },
         "documents": [
           "negentropy_economy_and_meaning_generation"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "id": "featured",
+        "order": 10,
+        "enabled": true,
+        "layout": "lead",
+        "eyebrow": {
+          "ja": "FEATURED",
+          "en": "FEATURED"
+        },
+        "title": {
+          "ja": "注目の記事",
+          "en": "Featured reading"
+        },
+        "description": {
+          "ja": "いま前に出して読んでもらいたい文書を、編集者が選ぶ枠です。",
+          "en": "An editor-selected space for the documents to put forward now."
+        },
+        "documents": [
+          "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja",
+          "01_sat_truth_between_analysis_and_generation_ja"
+        ]
+      },
+      {
+        "id": "recommended",
+        "order": 20,
+        "enabled": true,
+        "layout": "cards",
+        "eyebrow": {
+          "ja": "RECOMMENDED",
+          "en": "RECOMMENDED"
+        },
+        "title": {
+          "ja": "おすすめ",
+          "en": "Recommended"
+        },
+        "description": {
+          "ja": "読書の流れを作るために、任意の文書を並べられます。",
+          "en": "A curated sequence of documents for shaping a reading route."
+        },
+        "documents": [
+          "01_sat_truth_applied_metaphysics_generative_record_ja",
+          "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
+          "01_sat_truth_applied_metaphysics_commentary_ja",
+          "05_research_notes_metaphysical_approach_modern_science_causality_ja",
+          "05_research_notes_metaphysical_approach_light_aporia_ja",
+          "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_ja"
+        ]
+      },
+      {
+        "id": "explore",
+        "order": 30,
+        "enabled": true,
+        "layout": "cards",
+        "eyebrow": {
+          "ja": "EXPLORE",
+          "en": "EXPLORE"
+        },
+        "title": {
+          "ja": "別のところから読む",
+          "en": "Read from somewhere else"
+        },
+        "description": {
+          "ja": "近い概念だけを巡回しないために、離れた文書を意図的に置ける枠です。",
+          "en": "A place for deliberately distant documents so reading does not stay inside one conceptual neighborhood."
+        },
+        "documents": [
+          "boundary_epistemological_critique",
+          "intrinsic_time_sub_entanglement_communication_model_en",
+          "04_applications_ai_adaptation_ai_personality_as_response_structure"
         ]
       }
     ]

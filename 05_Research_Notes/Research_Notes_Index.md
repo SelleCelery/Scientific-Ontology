@@ -92,7 +92,7 @@ Research Notesの新しい中間研究線を読む経路である。
 
 ### 2.4 倫理・社会境界を読む
 
-[非対称性の仮安定化と再照合](./Cross_Domain_Ontological_Notes/Asymmetry_Stabilization_and_ReCollation.ja.md)から、[返りの倫理と報復変換論](./Cross_Domain_Ontological_Notes/Return_Ethics_and_Retaliation_Conversion.ja.md)、ネゲントロピー経済、AI導入の同期閉鎖へ進む。[EU制度比較](./Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md)では通信から構造変更への接合部を検討する。
+[非対称性の仮安定化と再照合](./Cross_Domain_Ontological_Notes/Asymmetry_Stabilization_and_ReCollation.ja.md)から、[返りの倫理と報復変換論](./Cross_Domain_Ontological_Notes/Return_Ethics_and_Retaliation_Conversion.ja.md)、ネゲントロピー経済、AI導入の同期閉鎖へ進む。[EU制度比較](Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md)では通信から構造変更への接合部を検討する。
 
 ### 2.5 AI人格・応答構造を読む
 
@@ -181,7 +181,7 @@ Research Notesの新しい中間研究線を読む経路である。
 | [ネゲントロピー経済原則](./Social_Boundary_Notes/Negentropy_Economy_Principles.ja.md) / [EN](./Social_Boundary_Notes/Negentropy_Economy_Principles.en.md) | 価値、価格、交換、所有、同期、照合、残渣査定を扱う境界経済論的な原則草案。 | Draft / U/E → S / P1-P2 | 法令、会計基準、政策案、直ちに適用できる規範文書ではない。条文化で生じる偽閉鎖と実装不能項を保持する。 |
 | [AI導入は同期閉鎖になりうる](./Social_Boundary_Notes/AI_Adoption_as_Synchronization_Closure.md) | AI導入という制度的記号が、未照合問題を処理済みに見せる同期閉鎖を扱う日英統合ノート。 | S2-S3 / P1-P2 | 政策、調達、法、監査、製品評価の基準ではない。責任境界、Open Marker、再照合可能性をAI導入設計へ返す。 |
 | [DSSI：観測・判断主権・責任返還](./Social_Boundary_Notes/DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md) / [EN](./Social_Boundary_Notes/DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md) | 観測と判断を分離し、AIやインターフェイスが判断所有権を奪わず、責任を利用者へ返す条件を研究する。 | manifestと本文を参照。 | SO側は研究ノートと実装境界を保持する。DSSI Core A系列の公開実装は外部成果 [ConnectBits v0.5.0 Public Preview](https://zenodo.org/records/22689146) へ返路を持つが、製品コード自体はSO Repositoryへ含めない。 |
-| [通信から構造変更へ](./Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) / [EN](./Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) | EU制度と既存研究を比較し、受領・再審理・構造変更・局所解除・資源回収を検討する。 | 独立研究ノート・主張審査未了。 | 法令の記述と比較仮説を区別し、政策の実効性・費用低減を実証したとはしない。 |
+| [通信から構造変更へ](Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) / [EN](./Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) | EU制度と既存研究を比較し、受領・再審理・構造変更・局所解除・資源回収を検討する。 | 独立研究ノート・主張審査未了。 | 法令の記述と比較仮説を区別し、政策の実効性・費用低減を実証したとはしない。 |
 
 ### 3.6 AI人格研究ノート
 
@@ -408,7 +408,7 @@ This research line reads value, money, exchange, institutions, and AI adoption t
 | [Negentropy Economy Principles](./Social_Boundary_Notes/Negentropy_Economy_Principles.en.md) / [JA](./Social_Boundary_Notes/Negentropy_Economy_Principles.ja.md) | A principle draft concerning value, price, exchange, ownership, synchronization, collation, and residue assessment. | Draft / U/E to S / P1-P2 | Not law, accounting standard, policy, or an immediately applicable normative document. False closure and non-implementable elements introduced through article form remain open. |
 | [AI Adoption as Synchronization Closure](./Social_Boundary_Notes/AI_Adoption_as_Synchronization_Closure.md) | An integrated Japanese-English note on how the institutional sign of AI adoption may make uncollated problems appear processed. | S2-S3 / P1-P2 | Not a policy, procurement, legal, audit, or product-evaluation standard. Responsibility boundaries, Open Markers, and re-collatability return to AI-adoption design. |
 | [DSSI: Observation, Judgment, Sovereignty, and Responsibility Return](./Social_Boundary_Notes/DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md) / [JA](./Social_Boundary_Notes/DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md) | Studies conditions under which observation can be separated from judgment so that AI or interfaces do not take ownership of judgment and responsibility can return to the user. | See the manifest and source text. | The SO side preserves the research note and implementation boundary. The DSSI Core A public implementation lineage returns to the external artifact [ConnectBits v0.5.0 Public Preview](https://zenodo.org/records/22689146); product code is not bundled in the SO repository. |
-| [From Communication to Structural Change](./Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) / [JA](./Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) | Compares EU institutional arrangements and research, examining reception, review, structural change, local release, and recovery. | Independent research note; claim review pending. | Distinguishes institutional descriptions from comparative hypotheses; does not establish policy effectiveness or cost reduction. |
+| [From Communication to Structural Change](./Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) / [JA](Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) | Compares EU institutional arrangements and research, examining reception, review, structural change, local release, and recovery. | Independent research note; claim review pending. | Distinguishes institutional descriptions from comparative hypotheses; does not establish policy effectiveness or cost reduction. |
 
 ### 3.6 AI Personality Notes
 

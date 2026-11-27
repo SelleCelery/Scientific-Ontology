@@ -43,7 +43,7 @@
 3. [`Negentropy_Economy_Principles.ja.md`](./Negentropy_Economy_Principles.ja.md) / [`en`](./Negentropy_Economy_Principles.en.md)
 4. [`DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md) / [`en`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md) — DSSI Core Aの公開実装系列は [ConnectBits v0.5.0 Public Preview](https://zenodo.org/records/22689146) へ接続する。
 
-5. [通信から構造変更へ――EU制度設計との比較通約とロック解体費用](./通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) / [`en`](./From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md)：EU制度・既存研究を比較対象として、差分の受領と実効的な構造変更、必要機能の保持と局所解除を検討する独立研究ノート。法令の記述とSOの研究仮説を区別する。
+5. [通信から構造変更へ――EU制度設計との比較通約とロック解体費用](通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) / [`en`](./From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md)：EU制度・既存研究を比較対象として、差分の受領と実効的な構造変更、必要機能の保持と局所解除を検討する独立研究ノート。法令の記述とSOの研究仮説を区別する。
 
 ## 4. Maintenance Notes / 運用メモ
 
@@ -100,7 +100,7 @@ Not included:
 3. [`Negentropy_Economy_Principles.ja.md`](./Negentropy_Economy_Principles.ja.md) / [`en`](./Negentropy_Economy_Principles.en.md)
 4. [`DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.en.md) / [`JA`](./DSSI_Observation_Judgment_Sovereignty_and_Responsibility_Return.ja.md) — the DSSI Core A public implementation lineage connects to [ConnectBits v0.5.0 Public Preview](https://zenodo.org/records/22689146).
 
-5. [From Communication to Structural Change](./From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) / [JA](./通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) — independent research comparing EU institutional arrangements with candidate mechanisms of reception, structural change, local release, and recovery; not evidence of policy effectiveness.
+5. [From Communication to Structural Change](./From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) / [JA](通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md) — independent research comparing EU institutional arrangements with candidate mechanisms of reception, structural change, local release, and recovery; not evidence of policy effectiveness.
 
 ## 3. Return and Maintenance
 
