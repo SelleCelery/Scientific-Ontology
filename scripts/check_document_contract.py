@@ -175,8 +175,35 @@ class ContractTests(unittest.TestCase):
     def test_generated_json_schemas(self):
         for schema,data in [('docs_index.schema.json','docs_index.json'),('docs_graph.schema.json','docs_graph.json')]:
             Draft202012Validator(json.loads((ROOT/'tools'/schema).read_text(encoding="utf-8"))).validate(json.loads((ROOT/'tools'/data).read_text(encoding="utf-8")))
-    def test_partial_translation_preserved(self):
-        d=next(x for x in self.manifest['documents'] if x['path'].endswith('Return_Intake_Log.en.md'));self.assertEqual(d['language_relation']['coverage'],'partial')
+    def test_return_intake_language_coverage_matches_entries(self):
+        # Coverage follows the actual entry inventory, not a prior release's
+        # translation state. A later untranslated entry may make it partial again.
+        import re
+        en=next(x for x in self.manifest['documents'] if x['path'].endswith('/Return_Intake_Log.en.md'))
+        ja=next(x for x in self.manifest['documents'] if x['path']==en['language_relation']['authoritative_path'])
+        def entry_ids(doc):
+            text=(ROOT/doc['path']).read_text(encoding='utf-8')
+            return re.findall(r'^### (RI-\d{4})\b',text,re.MULTILINE)
+        ja_ids,en_ids=entry_ids(ja),entry_ids(en)
+        self.assertTrue(ja_ids)
+        self.assertTrue(en_ids)
+        self.assertEqual(len(ja_ids),len(set(ja_ids)))
+        self.assertEqual(len(en_ids),len(set(en_ids)))
+        self.assertEqual(en_ids,[entry for entry in ja_ids if entry in set(en_ids)])
+        expected='full' if ja_ids==en_ids else 'partial'
+        for doc in (ja,en):
+            self.assertEqual(doc['language_relation']['coverage'],expected,doc['path'])
+
+    def test_partial_translation_contract_remains_supported(self):
+        # Synthetic metadata fixture only: the live manifest and source texts
+        # are never changed, and the fixture is not a coverage certification.
+        m=copy.deepcopy(self.manifest)
+        en=next(x for x in m['documents'] if x['path'].endswith('/Return_Intake_Log.en.md'))
+        ja=next(x for x in m['documents'] if x['path']==en['language_relation']['authoritative_path'])
+        for doc in (ja,en):
+            doc['language_relation']['coverage']='partial'
+            doc['language_relation']['coverage_note']='Synthetic contract fixture only.'
+        self.assertEqual(self.errors(m),[])
     def test_rollback_restores_derived_files(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp);p=root/GENERATED_FILES[0];p.parent.mkdir(parents=True);p.write_bytes(b'old');build=root/BUILD_DIRECTORY;build.mkdir(parents=True);(build/'index').write_bytes(b'old')
