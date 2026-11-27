@@ -59,5 +59,6 @@
       "scheme": "url"
     }
   ],
-  "notes": "The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The manifest and trial catalog include 203 public documents and 74 Japanese-English pair families; final distribution verification is separate. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded."
+  "notes": "The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The public edition inventory comprises 203 documents and 74 Japanese-English pair families. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded.",
+  "publication_date": "2026-11-28"
 }

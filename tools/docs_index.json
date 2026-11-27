@@ -5,7 +5,7 @@
     "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "coverage": "role-aware-current-inventory",
-    "visibility_profile": "preview"
+    "visibility_profile": "public"
   },
   "header_policy": {
     "legacy_header_fields": [

@@ -1,12 +1,12 @@
 # Release Notes: Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0
 
 
-> Status: Release notes / release_candidate
+> Status: Release notes / published
 > Scope: Public release metadata / research transition / repository change log
 > Language: English-first with Japanese release summary
 > Version-specific DOI: 10.5281/zenodo.24562272
 
-Release date: Pending
+Release date: 2026-11-28
 
 ---
 
@@ -43,7 +43,7 @@ Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0 develops two di
 
 v5.2.0 continues the v5.1.0 question of return after boundary contact and the v5.1.1 two-sided investigation of correctness. The two approaches now have explicit document routes and a contact surface. The broader question is how information, understanding, judgment, and later action become connected or fail to become connected. Formation and re-formation of habits, finite-resource exploration, and comparison of natural and artificial intelligence remain directions of research, not completed demonstrations. A structural re-foundation of v6 is not declared.
 
-### Included in this release candidate
+### Included in this release
 
 - Make the generative route explicit through the Applied Metaphysics System record, commentary, overview, and formation history. Preserve the blank of Axiom I and the distinctions between theorems, hypotheses, and physical correspondence.
 - Expose the Euclid proposition-system alpha/beta computation, its formation history, and Japanese/English Navigator guides; distinguish reference invalidation from falsity and from alternative derivation.
@@ -67,7 +67,7 @@ v5.1.0の自己監査と返り、v5.1.1の形而上と工学からの照合を�
 正しい情報を持つこと、受け取ること、理解すること、判断を変更すること、その変更が次の機会にも働くことを区別する。EU制度比較では既存制度・研究の成果を認めた上で、通信から構造変更へ至る接合部と局所解除・資源回収を研究する。自然知能・人工知能の形成、通信、習慣と再形成は次の研究課題である。
 日英通約と文書案内を拡張し、manifestへ文書データを集約するv6への先行移行を行う。既存ヘッダーは保持し、ヘッダーのない登録文書を欠損としない。文書登録、計算結果、主張審査、理論の再構成、公開手続は区別する。
 
-### 今回の公開候補に含むもの
+### 今回の公開版に含むもの
 
 - 応用形而上学体系の生成記録・解説・概説・形成史を整え、公理Ⅰの空白と定理・仮説・物理対応の区別を保持する。
 - 原論の命題体系αβ計算・形成史・日英Navigatorガイドを整え、参照上の失効、偽、別証明による導出を区別する。

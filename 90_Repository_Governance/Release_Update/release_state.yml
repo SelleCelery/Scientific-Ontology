@@ -26,11 +26,11 @@ release:
   display_version: v5.2.0
   series: v5
   role: analysis_generation_and_structural_change
-  status: release_candidate
-  publication_date: null
+  status: published
+  publication_date: "2026-11-28"
   planned_publication_date: null
   title: 'Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0'
-  completion_claim: candidate_not_publication_or_audit_completion
+  completion_claim: publication_complete_not_repository_audit_completion
   theme:
     ja: 境界に触れたあと、何を持ち帰り、何を直し、何を未解決として残すか。
     ja_authority: human
@@ -76,7 +76,7 @@ release:
     ja: 新規文書と日英関係を登録し、ヘッダーのない文書をv6への先行移行として扱う。既存ヘッダーと本文の読解条件は保存する。
     status: included
   zenodo_description_en: 'Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0 develops two distinct research routes: analysis of the supporting conditions of established proposition systems and generation from differentiation toward relations, structures, and observation. It includes the Applied Metaphysics System record and explanatory texts, formative histories, a computational alpha/beta audit of Euclid’s Elements with interactive Navigator guidance, and a study of the contact between the routes. An independent comparison with EU institutional design examines the interfaces between communication, review, structural change, local release, and resource recovery. Expanded English commensurations, documentation, and manifest-owned metadata support reading and re-collation. The edition distinguishes retained support from truth, computational experiments from validation of metaphysics, and institutional descriptions from research hypotheses.'
-  zenodo_notes_en: The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The manifest and trial catalog include 203 public documents and 74 Japanese-English pair families; final distribution verification is separate. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded.
+  zenodo_notes_en: The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The public edition inventory comprises 203 documents and 74 Japanese-English pair families. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded.
   release_context_en: v5.2.0 continues the v5.1.0 question of return after boundary contact and the v5.1.1 two-sided investigation of correctness. The two approaches now have explicit document routes and a contact surface. The broader question is how information, understanding, judgment, and later action become connected or fail to become connected. Formation and re-formation of habits, finite-resource exploration, and comparison of natural and artificial intelligence remain directions of research, not completed demonstrations. A structural re-foundation of v6 is not declared.
   open_questions:
   - id: axis_invariant_correctness_criterion
@@ -285,19 +285,34 @@ zenodo:
       filename: "Scientific-Ontology-v5.2.0.zip"
       role: "complete_repository_snapshot"
     default_preview:
-      filename: "README.pdf"
+      filename: "FirstReadMe.pdf"
       role: "record_landing_document"
     exposed_companion_files:
+      - filename: "README.pdf"
+        source: "README.md"
+        role: "repository_overview"
       - filename: "Scientific_Ontology_Operational_Outline.ja.pdf"
         source: "00_Overview/Scientific_Ontology_Operational_Outline.ja.md"
         role: "cross_series_operational_orientation"
       - filename: "Scientific_Ontology_Operational_Outline.en.pdf"
         source: "00_Overview/Scientific_Ontology_Operational_Outline.en.md"
         role: "english_commensuration_of_operational_orientation"
+      - filename: "Document_Navigator_Quick_Guide.ja.pdf"
+        source: "06_Visual_Materials/Document_Navigator_Quick_Guide.ja.md"
+        role: "document_navigator_guide"
+      - filename: "Document_Navigator_Quick_Guide.en.pdf"
+        source: "06_Visual_Materials/Document_Navigator_Quick_Guide.en.md"
+        role: "english_commensuration_of_document_navigator_guide"
+      - filename: "Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.pdf"
+        source: "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.ja.md"
+        role: "euclid_experiment_navigator_guide"
+      - filename: "Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.pdf"
+        source: "06_Visual_Materials/Euclid_Alpha_Beta_Gamma_Navigator_Guide.en.md"
+        role: "english_commensuration_of_euclid_experiment_navigator_guide"
       - filename: "Roadmap.pdf"
         source: "Roadmap.md"
         role: "living_series_map"
-      - filename: "Language_Meaning_and_Communication_Phase_Studies_Overview.ja.pdf"
+      - filename: "Language_Meaning_and_Communication_Phase_Studies_Overview.pdf"
         source: "05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md"
         role: "research_line_entrance"
     expose_individual_research_notes_by_default: false

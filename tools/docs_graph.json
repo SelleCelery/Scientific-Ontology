@@ -4,7 +4,7 @@
     "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "graph_config_sha256": "e714e8fa7c87f8b108367d0ee280758fb3bd984f4964b9867c2685a47ebeec78",
-    "visibility_profile": "preview",
+    "visibility_profile": "public",
     "glossary_sha256": "56bc12f38209aa3d0999e3fe086a19a188788b181fe50947a5b1373b304396f7",
     "system_map_sha256": "b3d2d5c1cf900d7b05c85f7f51db00c83c6f48d100ee2c3c3bb66c9683310e4c",
     "concept_network_sha256": "af2f193a2e31ebb823a51309c0a3bc62ca3c32edffab019cb2a5e5143ed8fb25"
