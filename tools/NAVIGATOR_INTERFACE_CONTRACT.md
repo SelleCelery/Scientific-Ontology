@@ -427,6 +427,28 @@ When switching language editions, section fragments are cleared rather than
 assuming JA/EN headings are structurally identical. The article `lang` attribute
 follows the body actually shown.
 
+### Markdown footnotes
+
+Both Readers resolve document-local `[^label]` references to unique nonempty
+`[^label]: ...` definitions. Four-space or tab-indented continuation lines may
+contain the same Markdown blocks, inline/display TeX, and local document links
+supported by the Reader. The source edition, link allowlist, and KaTeX trust and
+fallback policies are unchanged. Filename strings in code spans are not
+implicitly converted into links.
+
+Footnotes are gathered at the end of the reading surface and numbered in the
+order of first visible reference, after Public header/title masking. Repeated
+references reuse one number and one definition. Each occurrence has a distinct
+anchor; a return action targets the occurrence from which the reader arrived,
+and explicit occurrence links remain available when there is more than one.
+Navigation uses the current document's Reader route (including a validated
+return-origin fragment), not a separate document or raw browser fragment.
+Switching editions does not assert correspondence between footnote labels.
+Code examples and math are not footnote-reference inputs. Undefined, empty or
+ambiguous duplicate definitions are not silently resolved; unused unique
+definitions remain visible and unnumbered. This is a document-local presentation
+feature, not a full CommonMark/GFM parser or a change to the document graph.
+
 ### Reader home topology
 
 The Public home is organized by reading role, not repository numbering. Repository
@@ -569,7 +591,9 @@ selector non-leakage, inline/display layout, mobile overflow, and print behavior
 Font-path closure and absence of remote CSS assets are checked statically by
 `check_navigator_interface.py`. It does not validate HTTP deployment or real
 browser-storage persistence; served-page acceptance remains a separate local
-check.
+check. Footnote fixtures cover the four current source editions and a synthetic
+case with repeated references, exact return, literal examples, unresolved labels,
+multiline TeX and links.
 
 ## v5.1 frozen metadata projection boundary
 

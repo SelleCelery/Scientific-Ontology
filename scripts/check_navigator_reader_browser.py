@@ -61,7 +61,7 @@ def main() -> None:
         executable = args.browser or shutil.which("chromium") or pw.chromium.executable_path
         browser = pw.chromium.launch(executable_path=executable, headless=True, args=["--no-sandbox"])
 
-        def launch(lang: str, width: int = 1440, developer: bool = False):
+        def launch(lang: str, width: int = 1440, developer: bool = False, *, source_overrides: dict[str, str] | None = None, render_math: bool = False):
             fixture_root = ROOT if developer else ROOT / "_build/pages"
             if not (fixture_root / "navigator/dist/reader-core.js").is_file():
                 raise RuntimeError("Build/compile the Navigator and public site before running browser fixtures.")
@@ -70,6 +70,8 @@ def main() -> None:
             html = re.sub(r"<script\b[^>]*>.*?</script>", "", html, flags=re.S)
             html = re.sub(r"<link\b[^>]*rel=\"stylesheet\"[^>]*>", "", html)
             css = (fixture_root / "navigator/styles.css").read_text(encoding="utf-8")
+            if render_math:
+                css += (fixture_root / "navigator/vendor/katex/katex.min.css").read_text(encoding="utf-8")
             html = html.replace("</head>", f"<style>{css}</style></head>")
 
             page = browser.new_page(
@@ -86,6 +88,8 @@ def main() -> None:
                     return {"body": base64.b64encode(data).decode("ascii"), "status": 200}
                 raw = unquote(urlsplit(url).path)
                 rel = posixpath.normpath(posixpath.join("navigator", raw))
+                if source_overrides and rel in source_overrides:
+                    return {"body": base64.b64encode(source_overrides[rel].encode("utf-8")).decode("ascii"), "status": 200}
                 target = (fixture_root / rel).resolve()
                 if not target.is_relative_to(fixture_root.resolve()) or not target.is_file():
                     return {"body": "", "status": 404}
@@ -119,12 +123,17 @@ def main() -> None:
                 name: (fixture_root / "navigator/dist" / f"{name}.js").read_text(encoding="utf-8")
                 for name in ["search-core", "graph-core", "language-core", "reader-core", "app"]
             }
+            if render_math:
+                modules = {"katex": (fixture_root / "navigator/vendor/katex/katex.mjs").read_text(encoding="utf-8"), **modules}
             page.evaluate(
                 r"""async (modules) => {
                     const urls = {};
                     for (const [name, source] of Object.entries(modules)) {
-                        const code = source.replace(/from\s+["']\.\/([\w-]+)\.js["']/g,
+                        let code = source.replace(/from\s+["']\.\/([\w-]+)\.js["']/g,
                             (_, dependency) => `from "${urls[dependency]}"`);
+                        if (name === 'app' && urls.katex) {
+                            code = code.replace('import("../vendor/katex/katex.mjs")', `import("${urls.katex}")`);
+                        }
                         urls[name] = URL.createObjectURL(new Blob([code], {type:'text/javascript'}));
                     }
                     await import(urls.app);
@@ -337,6 +346,142 @@ def main() -> None:
         developer_source.wait_for_selector(".reader-article")
         check("Dependency role:" in developer_source.locator(".reader-article").inner_text(), "Developer reader must retain the source header")
         developer_source.close()
+
+        # Real source fixtures: all four editions, no source rewriting.
+        analysis_path = "01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md"
+        audit_path = "01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md"
+        for path, english_path, fixture_name in [
+            (analysis_path, "01_Sat_Truth/Between_Analysis_and_Generation.en.md", "analysis"),
+            (audit_path, "01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md", "audit"),
+        ]:
+            for lang in ("ja", "en"):
+                pathname = path if lang == "ja" else english_path
+                authored = (ROOT / pathname).read_text(encoding="utf-8")
+                expected_labels = set(re.findall(r"^ {0,3}\[\^([^\]\s]+)\]:", authored, re.M))
+                page = launch(lang, width=390, render_math=True)
+                route(page, lang=lang, read=path)
+                page.wait_for_selector(".reader-footnote-list")
+                refs = page.locator(".reader-footnote-ref")
+                items = page.locator(".reader-footnote-item")
+                rendered_labels = set(items.evaluate_all("els => els.map(el => el.dataset.footnoteLabel)"))
+                unused_labels = set(page.locator(".reader-footnote-unused-label").evaluate_all("els => els.map(el => el.textContent.slice(2,-1))"))
+                check(expected_labels and rendered_labels.isdisjoint(unused_labels) and rendered_labels | unused_labels == expected_labels, f"{lang}: source footnote inventory differs for {path}")
+                ordered_ids = items.evaluate_all("els => els.map(el => el.id)")
+                seen = {}
+                for i in range(refs.count()):
+                    ref = refs.nth(i)
+                    ref_id = ref.get_attribute("id")
+                    note_id = ref.get_attribute("data-footnote-jump")
+                    if note_id not in seen:
+                        seen[note_id] = len(seen) + 1
+                    check(ref.inner_text() == str(seen[note_id]) and ordered_ids[seen[note_id] - 1] == note_id, "Reference does not identify its definition in first-reference order")
+                    ref.click()
+                    check(page.evaluate("document.activeElement.id") == note_id, "Reference did not move focus to the correct note")
+                    items.nth(seen[note_id] - 1).locator(".reader-footnote-back").click()
+                    check(page.evaluate("document.activeElement.id") == ref_id, "Return did not reach its reference")
+                check(set(ordered_ids) == set(seen), "Numbered definition without a visible reference")
+                no_overflow(page, f"footnotes {lang} {path}")
+                shot(page, f"footnotes-{fixture_name}-{lang}")
+                page.close()
+
+        # Synthetic source is a fetch double for a real catalog path. It exercises
+        # cases absent from the present four documents without editing their bytes.
+        fixture = r"""# Footnote fixture [^hidden-title]
+
+> Layer: local [^hidden]
+> Status: draft
+
+## Anchor heading
+
+First [^b], then **[^a]**, then [^b].
+
+Literal `$x$ [^b]` and ``literal ` [^a]`` and \[^b]. Missing [^missing]; ambiguous [^dup].
+
+~~~markdown
+[^literal]: This is fenced code, not a definition.
+[^a]
+~~~
+
+[^a]: Inline $x^2$, [same heading](#anchor-heading), [other document](./Boundary_Realism_Principle.md), [external](https://example.com).
+
+    Second paragraph with \(y^2\).
+
+    $$
+    z^2
+    $$
+
+    - continuation list
+    - second item
+
+[^b]: B text with a nested reference [^nested].
+
+[^nested]: Nested note.
+
+[^hidden]: Hidden-header reference.
+
+[^hidden-title]: Removed-source-title reference.
+
+[^orphan]: Unreferenced text is retained.
+
+[^dup]: First ambiguous definition.
+[^dup]: Second ambiguous definition.
+"""
+        page = launch("ja", width=320, render_math=True, source_overrides={analysis_path: fixture})
+        route(page, lang="ja", read=analysis_path)
+        page.wait_for_selector(".reader-footnote-list")
+        check(page.locator(".reader-footnote-ref").all_inner_texts() == ["1", "2", "1", "3"], "Visible first-reference numbering, reuse, or nested reference failed")
+        check(page.locator(".reader-footnote-item").evaluate_all("els => els.map(el => el.dataset.footnoteLabel)") == ["b", "a", "nested"], "Definition order overrode reading order or hidden reference consumed a number")
+        check(page.locator(".reader-footnote-token").count() == 0, "Unresolved internal placeholders escaped finalization")
+        check(page.locator(".reader-footnote-unused .reader-footnote-body").count() == 3, "Unreferenced definitions were silently discarded or numbered")
+        check("Unreferenced text is retained." in page.locator(".reader-footnote-unused").inner_text(), "Unreferenced content lost")
+        body = page.locator(".reader-article")
+        check("[^missing]" in body.inner_text() and "[^dup]" in body.inner_text(), "Missing/duplicate definition was falsely resolved")
+        check("First ambiguous definition." in body.inner_text() and "Second ambiguous definition." in body.inner_text(), "Conflicting definitions were lost")
+        check(body.locator(".reader-inline-code").all_inner_texts()[:2] == ["$x$ [^b]", "literal ` [^a]"], "Inline code content was interpreted as footnotes or TeX")
+        check(body.locator(".reader-code .reader-footnote-ref").count() == 0, "Fenced code became a footnote reference")
+        check("[^literal]: This is fenced code" in body.locator(".reader-code").inner_text(), "Fenced code was extracted as a footnote definition")
+        note_a = page.locator('[id="fn:a"]')
+        check(note_a.locator('.reader-math[data-math-status="rendered"]').count() == 3, "Footnote inline/display TeX did not use KaTeX")
+        check(note_a.locator('.reader-math-block .katex-display').count() == 1, "Footnote display math did not render as a block")
+        check(note_a.locator('.reader-list li').count() == 2, "Multiline footnote list was lost")
+        check(note_a.locator('a[href="https://example.com"]').get_attribute("rel") == "noopener noreferrer", "External link lost its safety boundary")
+        check(len(page.locator(".reader-article [id]").evaluate_all("els => [...new Set(els.map(el=>el.id))]")) == page.locator(".reader-article [id]").count(), "Footnote anchors collided")
+        second_b = page.locator('[id="fnref:b:2"]')
+        note_b = page.locator('[id="fn:b"]')
+        second_b.click()
+        check(page.evaluate("document.activeElement.id") == "fn:b", "Repeated reference failed to reach shared definition")
+        check(page.evaluate("new URLSearchParams(location.hash.slice(1)).get('footnoteFrom')") == "fnref:b:2", "Origin is not retained in the Reader route")
+        check(note_b.locator(".reader-footnote-occurrence").all_inner_texts() == ["1", "2"], "Every repeated reference must have an explicit backlink")
+        note_b.locator(".reader-footnote-back").click()
+        check(page.evaluate("document.activeElement.id") == "fnref:b:2", "Primary return did not reach the exact second reference")
+        route(page, lang="ja", read=analysis_path, section="fn:b", footnoteFrom="fnref:b:2")
+        page.wait_for_function("document.activeElement.id === 'fn:b'")
+        note_b.locator(".reader-footnote-back").click()
+        check(page.evaluate("document.activeElement.id") == "fnref:b:2", "Deep link did not restore exact return origin")
+        second_b.click()
+        note_b.locator(".reader-footnote-occurrence").first.click()
+        check(page.evaluate("document.activeElement.id") == "fnref:b:1", "Explicit first-occurrence backlink failed")
+        note_a.locator("a", has_text="same heading").click()
+        check(page.evaluate("document.activeElement.id") == "anchor-heading", "Footnote's internal heading link failed")
+        no_overflow(page, "synthetic notes 320px")
+        shot(page, "footnotes-synthetic-ja-320")
+        note_a.locator("a", has_text="other document").click()
+        page.wait_for_function("new URLSearchParams(location.hash.slice(1)).get('read') === '01_Sat_Truth/Boundary_Realism_Principle.md'")
+        page.wait_for_function("document.querySelector('.reader-article') && !document.querySelector('.reader-footnote-list')")
+        check(page.locator(".reader-footnote-list").count() == 0, "Footnote state leaked into the next document")
+        page.close()
+        developer_notes = launch("ja", developer=True, render_math=True)
+        route(developer_notes, lang="ja", read=analysis_path)
+        developer_notes.wait_for_selector(".reader-footnote-list")
+        check(developer_notes.locator(".reader-footnote-item").count() > 0, "Developer Reader footnote resolution failed")
+        first = developer_notes.locator(".reader-footnote-ref").first
+        first_id = first.get_attribute("id")
+        note_id = first.get_attribute("data-footnote-jump")
+        first.click()
+        check(developer_notes.evaluate("document.activeElement.id") == note_id, "Developer footnote jump failed")
+        developer_notes.locator(".reader-footnote-item").first.locator(".reader-footnote-back").click()
+        check(developer_notes.evaluate("document.activeElement.id") == first_id, "Developer footnote return failed")
+        developer_notes.close()
 
         # Developer: every public-catalog document, including README, is selectable.
         dev = launch("ja", developer=True)

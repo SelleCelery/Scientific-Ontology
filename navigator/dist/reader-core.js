@@ -91,7 +91,7 @@ export function fragmentFromLink(href) {
         return fragment;
     }
 }
-function isEscaped(text, index) {
+export function isEscaped(text, index) {
     let slashes = 0;
     for (let i = index - 1; i >= 0 && text[i] === "\\"; i -= 1)
         slashes += 1;
@@ -131,6 +131,19 @@ export function splitInlineMath(text) {
             output.push({ kind: "text", value: text.slice(cursor, end) });
     };
     while (i < text.length) {
+        // A matching backtick run protects literal TeX and footnote examples.
+        if (text[i] === "`" && !isEscaped(text, i) && text[i - 1] !== "`") {
+            const run = text.slice(i).match(/^`+/)[0];
+            const close = new RegExp(`(?<!\x60)${run}(?!\x60)`, "g");
+            close.lastIndex = i + run.length;
+            const end = close.exec(text);
+            if (end) {
+                i = end.index + run.length;
+                continue;
+            }
+            i += run.length;
+            continue;
+        }
         if (text[i] === "\\" && text[i + 1] === "(" && !isEscaped(text, i)) {
             const close = findInlineParenClose(text, i);
             if (close >= 0) {
@@ -208,6 +221,82 @@ export function displayMathBlockAt(lines, start) {
 export function isDisplayMathStart(line) {
     const trimmed = line.trim();
     return trimmed === "$$" || /^\$\$.+\$\$$/.test(trimmed) || trimmed === "\\[" || /^\\\[.+\\\]$/.test(trimmed);
+}
+export function markdownFenceAt(line) {
+    const match = line.match(/^ {0,3}(`{3,}|~{3,})[ \t]*(.*)$/);
+    if (!match || (match[1][0] === "`" && match[2].includes("`")))
+        return null;
+    return { marker: match[1], language: match[2].trim().split(/\s+/)[0] ?? "" };
+}
+export function isMarkdownFenceClose(line, fence) {
+    const match = line.match(/^ {0,3}(`{3,}|~{3,})[ \t]*$/);
+    return Boolean(match && match[1][0] === fence.marker[0] && match[1].length >= fence.marker.length);
+}
+/** Document-local definitions, not a general Markdown AST or link inventory.
+ * Keep ambiguous/empty definitions in the original body. Code/math are literal.
+ * Four-space or tab continuation lines can contain normal block Markdown.
+ */
+export function extractFootnotes(text) {
+    const lines = text.replace(/\r\n?/g, "\n").split("\n");
+    const candidates = [];
+    const counts = new Map();
+    let fence = null;
+    for (let i = 0; i < lines.length;) {
+        if (fence) {
+            if (isMarkdownFenceClose(lines[i], fence))
+                fence = null;
+            i += 1;
+            continue;
+        }
+        fence = markdownFenceAt(lines[i]);
+        if (fence) {
+            i += 1;
+            continue;
+        }
+        const math = displayMathBlockAt(lines, i);
+        if (math) {
+            i = math.nextIndex;
+            continue;
+        }
+        const match = lines[i].match(/^ {0,3}\[\^([^\]\s]+)\]:[ \t]*(.*)$/);
+        if (!match) {
+            i += 1;
+            continue;
+        }
+        const start = i++;
+        const label = match[1];
+        const content = [match[2]];
+        while (i < lines.length) {
+            const continuation = lines[i].match(/^(?: {4}|\t)(.*)$/);
+            if (continuation) {
+                content.push(continuation[1]);
+                i += 1;
+                continue;
+            }
+            if (!lines[i].trim()) {
+                let next = i + 1;
+                while (next < lines.length && !lines[next].trim())
+                    next += 1;
+                if (next < lines.length && /^(?: {4}|\t)/.test(lines[next])) {
+                    content.push(...lines.slice(i, next).map(() => ""));
+                    i = next;
+                    continue;
+                }
+            }
+            break;
+        }
+        counts.set(label, (counts.get(label) ?? 0) + 1);
+        candidates.push({ label, start, end: i, content: content.join("\n") });
+    }
+    const definitions = new Map();
+    for (const candidate of candidates) {
+        if (counts.get(candidate.label) !== 1 || !candidate.content.trim())
+            continue;
+        definitions.set(candidate.label, candidate.content);
+        for (let i = candidate.start; i < candidate.end; i += 1)
+            lines[i] = "";
+    }
+    return { body: lines.join("\n"), definitions };
 }
 // null: not a recognized legacy header (preserve everything).
 // []: pure legacy header; otherwise return substantive note lines to retain.

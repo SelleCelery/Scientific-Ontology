@@ -26,7 +26,7 @@ import {
   publicDocumentTitle, publicLinkLabel, readerText, sectionSlug,
   fragmentFromLink, sourceHeaderPresentation, documentForEditorialId, documentKey,
   readingChannelEntries, readingChannels, sameEditorialSelection, splitInlineMath,
-  displayMathBlockAt, isDisplayMathStart, type ReadingTextKey,
+  displayMathBlockAt, isDisplayMathStart, extractFootnotes, markdownFenceAt, isMarkdownFenceClose, isEscaped, type ReadingTextKey,
 } from "./reader-core.js";
 
 type KatexRenderer = {
@@ -345,6 +345,7 @@ function setLanguage(lang: "ja" | "en"): void {
         // JA/EN section identities are not assumed to correspond.
         if (params.has("section")) {
           params.delete("section");
+          params.delete("footnoteFrom");
           params.set("editionChanged", "1");
         }
         changed = true;
@@ -1302,7 +1303,7 @@ function appendMath(parent: HTMLElement, tex: string, displayMode: boolean, deli
 }
 
 function appendInlineMarkdownText(parent: HTMLElement, text: string, sourcePath: string): void {
-  const token = /(!?\[[^\]]*\]\([^)]+\)|`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*)/g;
+  const token = /!?\[[^\]]*\]\([^)]+\)|(?<!`)(`+)(?!`)[\s\S]*?(?<!`)\1(?!`)|\*\*[^*]+\*\*|\*[^*]+\*|\[\^[^\]\s]+\](?!:)/g;
   let cursor = 0;
   for (const match of text.matchAll(token)) {
     const index = match.index ?? 0;
@@ -1324,6 +1325,14 @@ function appendInlineMarkdownText(parent: HTMLElement, text: string, sourcePath:
         } else {
           parent.append(document.createTextNode(alt ? `[${alt}]` : "[image]"));
         }
+      }
+    } else if (/^\[\^[^\]\s]+\]$/.test(value)) {
+      if (isEscaped(text, index)) parent.append(document.createTextNode(value));
+      else {
+        // Resolve only after the Public Reader has removed invisible source metadata.
+        const reference = el("span", "reader-footnote-token", value);
+        reference.dataset.footnoteLabel = value.slice(2, -1);
+        parent.append(reference);
       }
     } else if (value.startsWith("[")) {
       const parsed = value.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
@@ -1370,7 +1379,8 @@ function appendInlineMarkdownText(parent: HTMLElement, text: string, sourcePath:
         parent.append(a);
       }
     } else if (value.startsWith("`")) {
-      parent.append(el("code", "reader-inline-code", value.slice(1, -1)));
+      const delimiterLength = match[1]?.length ?? 1;
+      parent.append(el("code", "reader-inline-code", value.slice(delimiterLength, -delimiterLength)));
     } else if (value.startsWith("**")) {
       const strong = el("strong");
       appendInlineMarkdown(strong, value.slice(2, -2), sourcePath);
@@ -1419,8 +1429,17 @@ function markSourceHeader(node: HTMLElement, text: string): void {
   if (retained !== null) publicHeaderNotes.set(node, retained);
 }
 
+const readerFootnoteDefinitions = new WeakMap<HTMLElement, Map<string, string>>();
+
 function renderMarkdown(text: string, sourcePath: string): HTMLElement {
   const article = el("article", "reader-article");
+  const { body, definitions } = extractFootnotes(text);
+  readerFootnoteDefinitions.set(article, definitions);
+  renderMarkdownBlocks(article, body, sourcePath);
+  return article;
+}
+
+function renderMarkdownBlocks(article: HTMLElement, text: string, sourcePath: string, headingPrefix = ""): void {
   const lines = text.replace(/\r\n?/g, "\n").split("\n");
   const headingIds = new Map<string, number>();
   let i = 0;
@@ -1436,12 +1455,12 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
       i = mathBlock.nextIndex;
       continue;
     }
-    const fence = line.match(/^\s*```\s*([^\s`]*)\s*$/);
+    const fence = markdownFenceAt(line);
     if (fence) {
-      const language = fence[1];
+      const language = fence.language;
       const codeLines: string[] = [];
       i += 1;
-      while (i < lines.length && !/^\s*```\s*$/.test(lines[i])) {
+      while (i < lines.length && !isMarkdownFenceClose(lines[i], fence)) {
         codeLines.push(lines[i]);
         i += 1;
       }
@@ -1457,7 +1476,7 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
       const level = Math.min(6, heading[1].length) as 1 | 2 | 3 | 4 | 5 | 6;
       const h = el(`h${level}`, `reader-h reader-h${level}`);
       appendInlineMarkdown(h, heading[2], sourcePath);
-      h.id = headingId(heading[2], headingIds);
+      h.id = headingPrefix + headingId(heading[2], headingIds);
       article.append(h);
       i += 1;
       continue;
@@ -1505,7 +1524,7 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
         if (index) quote.append(document.createElement("br"));
         appendInlineMarkdown(quote, quoteLine, sourcePath);
       }
-      markSourceHeader(quote, quoteLines.join("\n"));
+      if (!headingPrefix) markSourceHeader(quote, quoteLines.join("\n"));
       article.append(quote);
       continue;
     }
@@ -1530,7 +1549,7 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
       const candidate = lines[i];
       if (paragraphLines.length && (
         /^#{1,6}\s+/.test(candidate) ||
-        /^\s*```/.test(candidate) ||
+        markdownFenceAt(candidate) ||
         /^\s*>/.test(candidate) ||
         /^\s*([-*+] |\d+[.)] )/.test(candidate) ||
         /^\s*(---+|\*\*\*+)\s*$/.test(candidate) ||
@@ -1542,10 +1561,116 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
     }
     const paragraph = el("p", "reader-paragraph");
     appendInlineMarkdown(paragraph, paragraphLines.join("\n"), sourcePath);
-    markSourceHeader(paragraph, paragraphLines.join("\n"));
+    if (!headingPrefix) markSourceHeader(paragraph, paragraphLines.join("\n"));
     article.append(paragraph);
   }
-  return article;
+}
+
+// Footnote anchors use a colon-separated namespace outside heading slugs.
+// Their destinations stay within the current Reader route and source edition.
+function footnoteHref(path: string, section: string, origin?: string): string {
+  return `#${new URLSearchParams({ read: path, section, lang: displayLang, ...(origin ? { footnoteFrom: origin } : {}) }).toString()}`;
+}
+
+function footnoteJump(path: string, section: string, className: string, text: string, origin?: string): HTMLAnchorElement {
+  const link = el("a", className, text);
+  link.dataset.footnoteJump = section;
+  if (origin) link.dataset.footnoteOrigin = origin;
+  link.href = footnoteHref(path, section, origin);
+  link.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    scrollToReaderSection(link.closest(".reader-article"), link.dataset.footnoteJump!, path, true, link.dataset.footnoteOrigin);
+  });
+  return link;
+}
+
+function finalizeFootnotes(article: HTMLElement, sourcePath: string): void {
+  const definitions = readerFootnoteDefinitions.get(article) ?? new Map<string, string>();
+  type Entry = { label: string; number: number; id: string; refs: HTMLAnchorElement[]; item?: HTMLLIElement };
+  const entries = new Map<string, Entry>();
+  const ordered: Entry[] = [];
+  const resolve = (container: HTMLElement, enabled = true) => {
+    for (const token of container.querySelectorAll<HTMLElement>(".reader-footnote-token")) {
+      const label = token.dataset.footnoteLabel ?? "";
+      if (!enabled || !definitions.has(label)) {
+        token.replaceWith(document.createTextNode(token.textContent ?? ""));
+        continue;
+      }
+      let entry = entries.get(label);
+      if (!entry) {
+        entry = { label, number: ordered.length + 1, id: `fn:${encodeURIComponent(label)}`, refs: [] };
+        entries.set(label, entry);
+        ordered.push(entry);
+      }
+      const id = `fnref:${encodeURIComponent(label)}:${entry.refs.length + 1}`;
+      const link = footnoteJump(sourcePath, entry.id, "reader-footnote-ref", String(entry.number), id);
+      link.id = id;
+      link.setAttribute("role", "doc-noteref");
+      link.setAttribute("aria-label", displayLang === "ja" ? `脚注 ${entry.number}` : `Footnote ${entry.number}`);
+      const sup = el("sup", "reader-footnote-marker");
+      sup.append(link);
+      entry.refs.push(link);
+      token.replaceWith(sup);
+    }
+  };
+  resolve(article);
+  if (!definitions.size) return;
+  const section = el("section", "reader-footnotes");
+  section.setAttribute("role", "doc-endnotes");
+  const heading = el("h2", "reader-h reader-footnotes-title", displayLang === "ja" ? "脚注" : "Footnotes");
+  heading.id = "fn-section:notes";
+  section.setAttribute("aria-labelledby", heading.id);
+  section.append(heading);
+  if (ordered.length) {
+    const list = el("ol", "reader-footnote-list");
+    // Footnotes may refer to other footnotes. Queue newly reached definitions once;
+    // repeated/cyclic references cannot recursively expand or duplicate bodies.
+    for (let i = 0; i < ordered.length; i += 1) {
+      const entry = ordered[i];
+      const item = el("li", "reader-footnote-item");
+      item.id = entry.id;
+      item.dataset.footnoteLabel = entry.label;
+      const body = el("div", "reader-footnote-body");
+      renderMarkdownBlocks(body, definitions.get(entry.label)!, sourcePath, `${entry.id}:heading:`);
+      resolve(body);
+      item.append(body);
+      entry.item = item;
+      list.append(item);
+    }
+    for (const entry of ordered) {
+      const links = el("div", "reader-footnote-returns");
+      const back = footnoteJump(sourcePath, entry.refs[0].id, "reader-footnote-back", displayLang === "ja" ? "↩ 参照元へ戻る" : "↩ Back to reference");
+      back.setAttribute("role", "doc-backlink");
+      links.append(back);
+      if (entry.refs.length > 1) {
+        for (const [i, ref] of entry.refs.entries()) {
+          const occurrence = footnoteJump(sourcePath, ref.id, "reader-footnote-occurrence", String(i + 1));
+          occurrence.setAttribute("aria-label", displayLang === "ja" ? `脚注 ${entry.number} の参照箇所 ${i + 1} へ戻る` : `Return to reference ${i + 1} of footnote ${entry.number}`);
+          occurrence.setAttribute("role", "doc-backlink");
+          links.append(occurrence);
+        }
+      }
+      entry.item!.append(links);
+    }
+    section.append(list);
+  }
+  // Unlike silently dropping an unreferenced definition, keep its authored text
+  // visible and explicitly unnumbered. It is not evidence of a resolved reference.
+  const unused = [...definitions].filter(([label]) => !entries.has(label));
+  if (unused.length) {
+    const unreferenced = el("div", "reader-footnote-unused");
+    unreferenced.append(el("h3", "reader-footnote-unused-title", displayLang === "ja" ? "未参照の脚注" : "Unreferenced footnotes"));
+    for (const [label, content] of unused) {
+      const body = el("div", "reader-footnote-body");
+      body.append(el("p", "reader-footnote-unused-label", `[^${label}]`));
+      renderMarkdownBlocks(body, content, sourcePath, `fn-unused:${encodeURIComponent(label)}:heading:`);
+      resolve(body, false);
+      unreferenced.append(body);
+    }
+    section.append(unreferenced);
+  }
+  article.append(section);
 }
 
 async function fetchUtf8Strict(path: string): Promise<{ text: string; contentType: string }> {
@@ -1644,24 +1769,34 @@ try {
   if (savedTheme && ["system", "light", "dark", "paper"].includes(savedTheme)) readingTheme = savedTheme;
 } catch { /* Storage is optional. */ }
 
-function scrollToReaderSection(article: Element | null, section: string, path: string, updateUrl = true): boolean {
+function scrollToReaderSection(article: Element | null, section: string, path: string, updateUrl = true, footnoteFrom?: string): boolean {
   if (!article || !section) return false;
   const headings = Array.from(article.querySelectorAll<HTMLElement>(".reader-h"));
-  const target = headings.find((h) => h.id === section)
-    ?? headings.find((h) => sectionSlug(h.textContent ?? "") === sectionSlug(section));
+  const notes = Array.from(article.querySelectorAll<HTMLElement>(".reader-footnote-item, .reader-footnote-ref"));
+  const target = [...headings, ...notes].find((node) => node.id === section)
+    ?? (!section.startsWith("fn:") && !section.startsWith("fnref:") && !section.startsWith("fn-section:")
+      ? headings.find((h) => sectionSlug(h.textContent ?? "") === sectionSlug(section)) : undefined);
   if (!target) return false;
-  if (updateUrl) {
-    const params = new URLSearchParams({ read: path, section: target.id, lang: displayLang });
-    history.replaceState(null, "", `#${params.toString()}`);
+  const origin = footnoteFrom && target.classList.contains("reader-footnote-item")
+    ? notes.find((node) => node.id === footnoteFrom && node.dataset.footnoteJump === target.id) : undefined;
+  if (origin) {
+    const back = target.querySelector<HTMLAnchorElement>(".reader-footnote-back");
+    if (back) {
+      back.dataset.footnoteJump = origin.id;
+      back.href = footnoteHref(path, origin.id);
+    }
   }
-  target.tabIndex = -1;
+  if (updateUrl) {
+    history.replaceState(null, "", footnoteHref(path, target.id, origin?.id));
+  }
+  if (target.tagName !== "A") target.tabIndex = -1;
   target.focus({ preventScroll: true });
-  target.scrollIntoView({ block: "start", behavior: "instant" });
+  target.scrollIntoView({ block: target.classList.contains("reader-footnote-ref") ? "center" : "start", behavior: "instant" });
   return true;
 }
 
 function readerContents(article: HTMLElement, path: string): HTMLElement | null {
-  const headings = Array.from(article.querySelectorAll<HTMLElement>("h2, h3"));
+  const headings = Array.from(article.querySelectorAll<HTMLElement>(".reader-h2, .reader-h3, .reader-footnotes-title")).filter((h) => !h.closest(".reader-footnote-body"));
   if (!headings.length) return null;
   const details = el("details", "reader-toc reader-toolbar-popover");
   details.append(el("summary", "reader-toc-title reader-toolbar-button", readingText("toc")));
@@ -1806,6 +1941,7 @@ function selectionSearchTools(article: HTMLElement): HTMLElement {
 function prepareReaderPresentation(shell: HTMLElement, article: HTMLElement, path: string, visibleTitle: string): HTMLElement[] {
   removePublicSourceHeader(article, path);
   removeDuplicateReaderTitle(article, visibleTitle);
+  finalizeFootnotes(article, path);
   const toolbar = el("div", "reader-toolbar");
   const contents = readerContents(article, path);
   if (contents) toolbar.append(contents);
@@ -1957,7 +2093,14 @@ function renderReader(path: string): HTMLElement {
           el("span", "muted", `Content-Type: ${contentType || "(not declared)"}`),
           el("span", "muted", `${new TextEncoder().encode(text).length.toLocaleString()} bytes decoded`),
         );
-        shell.replaceChildren(meta, renderMarkdown(text, path));
+        const article = renderMarkdown(text, path);
+        finalizeFootnotes(article, path);
+        shell.replaceChildren(meta, article);
+        const params = route();
+        const section = params.get("section") ?? "";
+        if (section && !scrollToReaderSection(article, section, path, false, params.get("footnoteFrom") ?? undefined)) {
+          shell.prepend(el("p", "reader-anchor-note", readingText("chapterNotFound")));
+        }
       } else {
         const article = renderMarkdown(text, path);
         const sourceLanguage = doc ? documentLanguage(doc) : "und";
@@ -1966,7 +2109,7 @@ function renderReader(path: string): HTMLElement {
         if (doc) page.append(readModelMetadata(doc));
         const params = route();
         const section = params.get("section") ?? "";
-        if (section && !scrollToReaderSection(article, section, path, false)) {
+        if (section && !scrollToReaderSection(article, section, path, false, params.get("footnoteFrom") ?? undefined)) {
           shell.prepend(el("p", "reader-anchor-note", readingText("chapterNotFound")));
         }
         if (params.get("editionChanged")) shell.prepend(el("p", "reader-anchor-note", readingText("sectionAfterLanguage")));

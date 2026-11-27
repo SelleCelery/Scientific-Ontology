@@ -305,6 +305,21 @@ a { color: inherit; }
 .reader-image { display: block; max-width: 100%; height: auto; margin: 1.3em auto; border-radius: 10px; }
 .reader-article a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .15em; }
 .reader-article hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+.reader-footnote-marker { font-size: .76em; vertical-align: super; line-height: 0; margin-inline: .14em; }
+.reader-footnote-ref { font-family: ui-sans-serif, system-ui, sans-serif; font-weight: 650; white-space: nowrap; }
+.reader-footnotes { margin-top: 2em; font-size: .92em; }
+.reader-footnotes-title { font-size: 1.3em; margin: 0 0 .7em; }
+.reader-footnote-list { padding-inline-start: 2.1em; margin: 0; }
+.reader-footnote-item { padding-inline-start: .25em; margin: 1em 0 1.3em; scroll-margin-top: 150px; }
+.reader-footnote-body > :first-child { margin-top: 0; }
+.reader-footnote-body > :last-child { margin-bottom: .35em; }
+.reader-footnote-returns { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35em .8em; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .88em; }
+.reader-footnote-ref:focus, .reader-footnote-item:focus, .reader-footnote-returns a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.reader-footnote-unused { margin-top: 1.5em; }
+.reader-footnote-unused-title { font-size: 1.05em; }
+.reader-footnote-unused-label { font-family: ui-monospace, monospace; color: var(--muted); }
+@media print { .reader-footnote-returns { display: none; } }
+
 
 .error { color: var(--danger); border: 1px solid var(--danger); background: var(--danger-soft); padding: 14px; border-radius: 12px; }
 .empty { color: var(--muted); }

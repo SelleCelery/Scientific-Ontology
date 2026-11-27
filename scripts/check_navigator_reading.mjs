@@ -8,7 +8,7 @@ import {
   publicDocumentTitle, publicLinkLabel, isTechnicalLabel,
   readingChannels, readingChannelEntries, documentForEditorialId,
   sectionSlug, fragmentFromLink, sourceHeaderPresentation, readerText,
-  splitInlineMath, displayMathBlockAt, isDisplayMathStart,
+  splitInlineMath, displayMathBlockAt, isDisplayMathStart, extractFootnotes, markdownFenceAt, isMarkdownFenceClose,
 } from '../navigator/dist/reader-core.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -116,6 +116,59 @@ check(Boolean(displayBlock), 'Display $$...$$ block must be detected');
 check(displayBlock?.tex === '\\Omega_t \\neq \\text{World}', 'Display TeX source must be preserved');
 check(displayBlock?.nextIndex === 3, 'Display block must consume the closing delimiter');
 check(isDisplayMathStart('$$') && isDisplayMathStart('$$ x = y $$') && isDisplayMathStart('\\['), 'Display math starts must be recognized');
+
+// Footnote extraction is local and conservative: no implicit repair or source edits.
+const notes = extractFootnotes([
+  'Second first[^b], then [^a], then [^b].',
+  '[^a]: A',
+  '',
+  '    second paragraph [Link](other.md)',
+  '    $$',
+  '    x^2',
+  '    $$',
+  '[^b]: B',
+  '~~~markdown',
+  '[^code]: not a footnote',
+  '~~~',
+  '````markdown',
+  '```',
+  '[^nested-code]: not a footnote',
+  '````',
+  '$$',
+  '[^math]: literal formula',
+  '$$',
+  '> [^quote]: literal quote',
+  '[^dup]: first',
+  '[^dup]: second',
+  '[^empty]:',
+].join('\r\n'));
+check([...notes.definitions.keys()].join(',') === 'a,b', 'Only valid unique top-level definitions are collected');
+check(notes.definitions.get('a') === 'A\n\nsecond paragraph [Link](other.md)\n$$\nx^2\n$$', 'Multiline note preserves block math and links');
+check(notes.body.includes('Second first[^b], then [^a], then [^b].') && !notes.body.includes('[^a]: A'), 'Extraction must retain references and remove collected definitions from prose');
+for (const literal of ['[^code]: not a footnote', '[^nested-code]: not a footnote', '[^math]: literal formula', '> [^quote]: literal quote', '[^dup]: first', '[^dup]: second', '[^empty]:']) {
+  check(notes.body.includes(literal), `Literal or ambiguous source lost: ${literal}`);
+}
+check(extractFootnotes('[^日本語]: 日本語\n\t続き').definitions.get('日本語') === '日本語\n続き', 'Unicode labels and tab continuations');
+check(extractFootnotes('    [^indented]: indented example').definitions.size === 0, 'Indented code cannot supply a top-level footnote definition');
+check(extractFootnotes('ordinary text').body === 'ordinary text', 'Footnote-free text remains unchanged');
+check(markdownFenceAt('~~~md')?.marker === '~~~' && !isMarkdownFenceClose('```', markdownFenceAt('~~~md')), 'Fence delimiter types must not be mixed');
+check(splitInlineMath('`$x$ [^a]` then $y$').filter(part => part.kind === 'math').map(part => part.value).join(',') === 'y', 'Inline code protects literal math and footnote examples');
+check(splitInlineMath('`` literal ` and $x$ [^a] `` then $y$').filter(part => part.kind === 'math').map(part => part.value).join(',') === 'y', 'Multi-backtick literal examples are protected');
+for (const pathname of [
+  '01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md',
+  '01_Sat_Truth/Between_Analysis_and_Generation.en.md',
+  '01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md',
+  '01_Sat_Truth/Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md',
+]) {
+  const source = fs.readFileSync(path.join(root, pathname), 'utf8');
+  const extracted = extractFootnotes(source);
+  // Current authored fixtures use unique top-level definitions. Derive their
+  // inventory rather than freezing a release-specific count in the gate.
+  const expected = [...source.matchAll(/^ {0,3}\[\^([^\]\s]+)\]:/gm)].map(match => match[1]);
+  check(expected.length > 0 && extracted.definitions.size === new Set(expected).size && expected.every(label => extracted.definitions.has(label)), `Real footnote definitions missing or ambiguous: ${pathname}`);
+  const labels = [...extracted.body.matchAll(/\[\^([^\]\s]+)\](?!:)/g)].map(match => match[1]);
+  check(labels.some(label => extracted.definitions.has(label)), `Real source fixture has no resolvable body reference: ${pathname}`);
+}
 
 const app = fs.readFileSync(path.join(root,'navigator/src/app.ts'),'utf8');
 check(app.includes('if (!page.isConnected) return;'), 'Detached-reader race protection is required');
