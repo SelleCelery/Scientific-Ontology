@@ -3159,66 +3159,6 @@ documents:
     review_state: unreviewed
   legacy_metadata:
     internal_profile_semantics: pre-document-contract labels; not approved assessment results
-- path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
-  doc_id: 01_sat_truth_amp_introduction
-  document_type: assertion_document
-  title_ja: AMP入門
-  title_en: AMP Introduction
-  layer: 01_Sat_Truth
-  status: Introduction
-  scope: AMP
-  public_profile: P1-P2
-  state: legacy
-  registration_state: provisional
-  role_ja: 存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である
-  role_en: It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary
-    become possible
-  language_relation:
-    language: ja+en
-    role: integrated_japanese_authoritative
-    counterpart_path:
-    coverage: not_applicable
-    authoritative_path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
-  discovery:
-    topics:
-    - boundary
-    - epistemology
-    - meaning
-    - ethics
-    aliases:
-      ja:
-      - AMP
-      en:
-      - AMP
-    reader_questions:
-      ja:
-      - AMPとは何か
-      - 根源的実体とは何か
-      - 精神と自然はどう分離するか
-      - 観測はなぜ分離と接触なのか
-      - AMPは存在境界論とどう接続するか
-      en:
-      - What is AMP?
-      - What is the primordial entity?
-      - How are mind and nature separated?
-      - Why is observation both separation and contact?
-      - How does AMP connect to Scientific Ontology?
-    entry_level: foundation
-    searchable: true
-    visibility: secondary
-    primary_question:
-      ja:
-      en:
-  document_role: historical_record
-  catalog_document: true
-  assessment:
-    applicability: not_applicable
-    review_state: not_applicable
-    protocol:
-      id: claim-classification-pilot
-      revision: 2026-08-23-b
-  legacy_metadata:
-    internal_profile_semantics: pre-document-contract labels; not approved assessment results
 - path: 01_Sat_Truth/Boundary_Epistemological_Critique.en.md
   doc_id: boundary_epistemological_critique_en
   document_type: assertion_document
@@ -11035,6 +10975,17 @@ documents:
     applicability: not_applicable
     review_state: not_applicable
 managed_assets:
+- asset_id: 01_sat_truth_amp_introduction
+  path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
+  document_role: historical_support
+  catalog_document: false
+  access: repository
+  language_relation:
+    language: ja+en
+    role: integrated_japanese_authoritative
+    counterpart_path: null
+    coverage: not_applicable
+    authoritative_path: 01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md
 - asset_id: euclid_book1_48_reference_spine_research_ja
   path: 05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/Euclid_BookI_48_ReferenceSpine_Study.ja.md
   document_role: historical_support

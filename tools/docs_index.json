@@ -2,7 +2,7 @@
   "schema_version": "0.2",
   "search_spec_version": "0.2",
   "source": {
-    "manifest_sha256": "c7af14776c15af0046379735cbfeccaf4d73eb683404f257adfd9effcecef339",
+    "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "coverage": "role-aware-current-inventory",
     "visibility_profile": "preview"

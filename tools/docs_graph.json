@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "source": {
-    "manifest_sha256": "c7af14776c15af0046379735cbfeccaf4d73eb683404f257adfd9effcecef339",
+    "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "graph_config_sha256": "e714e8fa7c87f8b108367d0ee280758fb3bd984f4964b9867c2685a47ebeec78",
     "visibility_profile": "preview",
@@ -4074,18 +4074,6 @@
         "ja": "視覚資料",
         "en": "Visual Materials"
       }
-    },
-    {
-      "id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "type": "observed_document",
-      "key": "01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
-      "title": {
-        "ja": "AMP Introduction / AMP入門",
-        "en": "AMP Introduction / AMP入門"
-      },
-      "state": "observed_unregistered",
-      "identity_source": "path_fallback_sha256"
     },
     {
       "id": "term:absence",
@@ -9315,18 +9303,6 @@
     },
     {
       "from": "doc:01_sat_truth_boundary_realism_principle",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Boundary_Realism_Principle.md",
-          "locator": "L256"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -9341,18 +9317,6 @@
       "from": "doc:01_sat_truth_boundary_realism_principle",
       "relation": "related_to",
       "to": "doc:01_sat_truth_four_axioms_of_existence",
-      "provenance": [
-        {
-          "source_type": "manifest",
-          "source_path": "tools/docs_manifest.yml",
-          "locator": "documents[path=01_Sat_Truth/Boundary_Realism_Principle.md].related"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_boundary_realism_principle",
-      "relation": "related_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
       "provenance": [
         {
           "source_type": "manifest",
@@ -9676,28 +9640,6 @@
     },
     {
       "from": "doc:01_sat_truth_generative_metaphysics_formation_history_en",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
-          "locator": "L117"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
-          "locator": "L227"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
-          "locator": "L25"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_generative_metaphysics_formation_history_en",
       "relation": "placed_in",
       "to": "layer:sat_truth",
       "provenance": [
@@ -9918,28 +9860,6 @@
       "relation": "links_to",
       "to": "doc:glossary",
       "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L222"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_generative_metaphysics_formation_history_ja",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L112"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
-          "locator": "L20"
-        },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
@@ -10624,23 +10544,6 @@
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
           "locator": "L75"
-        }
-      ]
-    },
-    {
-      "from": "doc:01_sat_truth_readme",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/README.md",
-          "locator": "L172"
-        },
-        {
-          "source_type": "markdown",
-          "source_path": "01_Sat_Truth/README.md",
-          "locator": "L84"
         }
       ]
     },
@@ -36195,18 +36098,6 @@
     },
     {
       "from": "doc:scientific_ontology_concept_network",
-      "relation": "concept_network_reference",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "concept_network",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L752"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network",
       "relation": "delegates",
       "to": "doc:00_overview_truth_management_and_boundary_pdca_ja",
       "provenance": [
@@ -37071,18 +36962,6 @@
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
           "locator": "L940"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L752"
         }
       ]
     },
@@ -37959,18 +37838,6 @@
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
           "locator": "L938"
-        }
-      ]
-    },
-    {
-      "from": "doc:scientific_ontology_concept_network_en",
-      "relation": "links_to",
-      "to": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "provenance": [
-        {
-          "source_type": "markdown",
-          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L753"
         }
       ]
     },
@@ -40730,18 +40597,6 @@
       ]
     },
     {
-      "from": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-      "relation": "placed_in",
-      "to": "layer:sat_truth",
-      "provenance": [
-        {
-          "source_type": "filesystem",
-          "source_path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
-          "locator": "layer placement"
-        }
-      ]
-    },
-    {
       "from": "term:absence",
       "relation": "definition_owner_reference",
       "to": "doc:01_sat_truth_correctness_individuality_absence_and_cut_en",
@@ -41960,12 +41815,7 @@
   "diagnostics": {
     "unresolved_document_references": [],
     "unresolved_concept_references": [],
-    "observed_unregistered_documents": [
-      {
-        "node_id": "observed:01_sat_truth_transcendent_source_arcive_amp_introduction_a1ff687677a35e2b",
-        "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
-      }
-    ],
+    "observed_unregistered_documents": [],
     "excluded_references": [
       {
         "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
@@ -41989,6 +41839,26 @@
       },
       {
         "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+        "relation": "links_to",
+        "reason": "managed_asset_or_retired_identity"
+      },
+      {
+        "source_path": "01_Sat_Truth/Boundary_Realism_Principle.md",
+        "relation": "links_to",
+        "reason": "managed_asset_or_retired_identity"
+      },
+      {
+        "source_path": "01_Sat_Truth/README.md",
+        "relation": "links_to",
+        "reason": "managed_asset_or_retired_identity"
+      },
+      {
+        "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/Formation_History_of_Generative_Metaphysics.en.md",
+        "relation": "links_to",
+        "reason": "managed_asset_or_retired_identity"
+      },
+      {
+        "source_path": "01_Sat_Truth/Transcendent_Source/Formation_History/生成形而上学の形成史.ja.md",
         "relation": "links_to",
         "reason": "managed_asset_or_retired_identity"
       },
@@ -42040,6 +41910,11 @@
       {
         "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
         "relation": "map_reference",
+        "reason": "managed_asset_or_retired_identity"
+      },
+      {
+        "source_path": "01_Sat_Truth/Boundary_Realism_Principle.md",
+        "relation": "related_to",
         "reason": "managed_asset_or_retired_identity"
       }
     ]

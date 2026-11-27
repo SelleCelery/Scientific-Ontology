@@ -3,15 +3,15 @@
     "schema_version": "0.3",
     "source": {
       "manifest_path": "tools/docs_manifest.yml",
-      "manifest_sha256": "c7af14776c15af0046379735cbfeccaf4d73eb683404f257adfd9effcecef339",
+      "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
       "graph_path": "tools/docs_graph.json",
-      "graph_sha256": "155e6adbcaa11590e937e1df515c269103a609e794d1e5ae79f6100b8cd5d88c",
+      "graph_sha256": "9116e96647ad3f63eff96ea3a15d27ea2b8b7c91e13911c19e743b58a6bbfaa9",
       "revision_proposals_path": "tools/docs_revision_proposals.yml",
       "revision_proposals_sha256": "e3854091b43f8f84de454861a30c69a6a10185d87652f6a905c5f3d166e3d564",
       "preview_contract": "manifest-backed Developer read model; browser writes no canonical YAML"
     },
     "summary": {
-      "provisional_documents": 174,
+      "provisional_documents": 173,
       "registered_documents": 30,
       "registered_revision_proposals": 28
     },
@@ -1179,81 +1179,6 @@
               "en": []
             },
             "entry_level": ""
-          }
-        }
-      },
-      {
-        "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
-        "doc_id": "01_sat_truth_amp_introduction",
-        "baseline": {
-          "path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md",
-          "doc_id": "01_sat_truth_amp_introduction",
-          "document_type": "assertion_document",
-          "title_ja": "AMP入門",
-          "title_en": "AMP Introduction",
-          "layer": "01_Sat_Truth",
-          "status": "Introduction",
-          "scope": "AMP",
-          "public_profile": "P1-P2",
-          "state": "legacy",
-          "registration_state": "provisional",
-          "role_ja": "存在境界論｜Scientific Ontology の形而上学的基礎として AMP を紹介する公開用入門である",
-          "role_en": "It is a conceptual foundation for asking how existence, observation, meaning, ethics, and boundary become possible",
-          "language_relation": {
-            "language": "ja+en",
-            "role": "integrated_japanese_authoritative",
-            "counterpart_path": null,
-            "coverage": "not_applicable",
-            "authoritative_path": "01_Sat_Truth/Transcendent_Source/Arcive/AMP_Introduction.md"
-          },
-          "document_role": "historical_record",
-          "catalog_document": true,
-          "assessment": {
-            "applicability": "not_applicable",
-            "review_state": "not_applicable",
-            "protocol": {
-              "id": "claim-classification-pilot",
-              "revision": "2026-08-23-b"
-            }
-          },
-          "discovery": {
-            "topics": [
-              "boundary",
-              "epistemology",
-              "meaning",
-              "ethics"
-            ],
-            "aliases": {
-              "ja": [
-                "AMP"
-              ],
-              "en": [
-                "AMP"
-              ]
-            },
-            "reader_questions": {
-              "ja": [
-                "AMPとは何か",
-                "根源的実体とは何か",
-                "精神と自然はどう分離するか",
-                "観測はなぜ分離と接触なのか",
-                "AMPは存在境界論とどう接続するか"
-              ],
-              "en": [
-                "What is AMP?",
-                "What is the primordial entity?",
-                "How are mind and nature separated?",
-                "Why is observation both separation and contact?",
-                "How does AMP connect to Scientific Ontology?"
-              ]
-            },
-            "entry_level": "foundation",
-            "searchable": true,
-            "visibility": "secondary",
-            "primary_question": {
-              "ja": null,
-              "en": null
-            }
           }
         }
       },
