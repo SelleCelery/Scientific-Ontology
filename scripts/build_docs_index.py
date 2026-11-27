@@ -22,7 +22,7 @@ try:
 except Exception as exc:  # pragma: no cover
     raise SystemExit("PyYAML is required: python -m pip install pyyaml") from exc
 
-from document_contract import enabled, validate_manifest, catalog_entry, public_assessment
+from document_contract import enabled, validate_manifest, catalog_entry, public_assessment, project_reader_header_policy
 
 SCHEMA_VERSION = "0.2"
 DOC_ID_RE = re.compile(r"^[a-z0-9]+(?:_[a-z0-9]+)*$")
@@ -308,12 +308,14 @@ def build_document(
 
 
 def validate_index(index: Mapping[str, Any]) -> None:
-    required = {"schema_version", "search_spec_version", "source", "search_profile", "topics", "query_expansions", "documents"}
+    required = {"schema_version", "search_spec_version", "source", "search_profile", "topics", "query_expansions", "documents", "header_policy"}
     missing = sorted(required - set(index.keys()))
     if missing:
         raise ValueError("Index missing top-level fields: " + ", ".join(missing))
     if index.get("schema_version") != SCHEMA_VERSION:
         raise ValueError("Unexpected schema_version")
+    if project_reader_header_policy(index.get("header_policy")) != index.get("header_policy"):
+        raise ValueError("Index header_policy must contain only the presentation dictionary")
     source = index.get("source")
     if not isinstance(source, dict):
         raise ValueError("source must be an object")
@@ -385,6 +387,7 @@ def compile_index(root: Path, manifest_path: Path, search_path: Path, visibility
             "coverage": str(manifest.get("manifest", {}).get("coverage", "")),
             "visibility_profile": visibility,
         },
+        "header_policy": project_reader_header_policy(manifest.get("manifest", {}).get("header_policy")),
         "search_profile": {
             "normalization": search.get("normalization", {}),
             "query_mode": search.get("query_mode", {}),

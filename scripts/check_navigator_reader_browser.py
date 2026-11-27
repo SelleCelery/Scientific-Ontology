@@ -313,6 +313,31 @@ def main() -> None:
                 shot(page, f"search-from-selection-{lang}-{width}")
                 page.close()
 
+        # Actual legacy-header and mixed-note regressions (both public languages).
+        extended_path = "05_Research_Notes/Metaphysical_Approach/現代科学の因果関係を拡張する.ja.md"
+        for lang in ["ja", "en"]:
+            page = launch(lang)
+            route(page, lang=lang, read=extended_path)
+            page.wait_for_selector(".reader-article")
+            for marker in ("Dependency role:", "Source boundary:", "Formation provenance:"):
+                check(marker not in page.locator(".reader-article").inner_text(), f"{lang}: extended legacy header leaked {marker}")
+            shot(page, f"legacy-header-hidden-{lang}")
+            page.close()
+        mixed_path = "01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md"
+        page = launch("en")
+        route(page, lang="en", read=mixed_path)
+        page.wait_for_selector(".reader-article")
+        mixed_text = page.locator(".reader-article").inner_text()
+        check("Status: Draft" not in mixed_text, "mixed header leaked administrative status")
+        check("Reading note:" in mixed_text and "empirically established" in mixed_text, "mixed header lost substantive reading note")
+        shot(page, "mixed-reader-note-retained")
+        page.close()
+        developer_source = launch("ja", developer=True)
+        route(developer_source, lang="ja", read=extended_path)
+        developer_source.wait_for_selector(".reader-article")
+        check("Dependency role:" in developer_source.locator(".reader-article").inner_text(), "Developer reader must retain the source header")
+        developer_source.close()
+
         # Developer: every public-catalog document, including README, is selectable.
         dev = launch("ja", developer=True)
         route(dev, lang="ja", view="reading-editor")

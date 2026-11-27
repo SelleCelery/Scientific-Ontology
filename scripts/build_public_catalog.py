@@ -14,6 +14,8 @@ import argparse, copy, json, re, sys
 from pathlib import Path
 from typing import Any
 
+from document_contract import project_reader_header_policy
+
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_CONTRACT_VERSION = "0.4"
 
@@ -141,6 +143,7 @@ def main() -> int:
         public_keys = {"schema_version", "search_spec_version", "search_profile", "topics", "query_expansions", "external_artifacts"}
         out = {k: copy.deepcopy(v) for k, v in index.items() if k in public_keys}
         out["catalog_contract_version"] = CATALOG_CONTRACT_VERSION
+        out["header_policy"] = project_reader_header_policy(index.get("header_policy"))
         index_source = copy.deepcopy(index.get("source") or {})
         out["source"] = {
             "coverage": str(index_source.get("coverage") or ""),

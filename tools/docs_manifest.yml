@@ -113,6 +113,83 @@ manifest:
     mode: manifest_owned
     legacy_headers: preserved_as_historical_annotations_not_read_as_current_metadata
     reader: hide_recognized_header_blocks_only; do_not_parse_them_for_profile
+    # Transitional display dictionary; never a source of current document metadata.
+    legacy_header_fields:
+    - Document ID
+    - Doc ID
+    - Status
+    - State
+    - Scope
+    - Language
+    - Claim strength
+    - Layer
+    - Authority
+    - Public profile
+    - Public handling
+    - Primary question
+    - Search terms
+    - Document role
+    - Publication layer
+    - Maturity
+    - Version
+    - Last updated
+    - Japanese authoritative source
+    - Lifecycle
+    - Maintenance
+    - Canonical scope
+    - Role
+    - Domain
+    - Non-claim boundary
+    - Non-claim
+    - Claim posture
+    - Language relation
+    - Claim boundary
+    - Definition ownership
+    - Related application
+    - Legal status
+    - English commensuration
+    - Rule
+    - Version-specific DOI
+    - Formation provenance
+    - Reading rule
+    - Physical-near handling
+    - Note
+    - Source of release facts
+    - Synchronizer
+    - Target version
+    - Commensuration note
+    - Principle
+    - Research program
+    - Research context
+    - Open philosophical questions
+    - Period covered
+    - Derivation
+    - Revision
+    - Dependency role
+    - Source boundary
+    - Revision rule
+    - Notation rule
+    - Revision note
+    - Lineage
+    - Current definition owner
+    - 状態
+    - 層
+    - 言語
+    - 適用範囲
+    - 権限
+    - 非主張
+    # Explicitly retain substantive notes in mixed metadata/reading-note blocks.
+    reader_note_fields:
+    - Document position
+    - Reference text
+    - Reading note
+    - Reading scope
+    - Non-claims
+    - Publication position
+    - Related readings
+    - Object
+    - Status of claims
+    - Reference date for source verification
     primary_question: discovery.primary_question; optional; do_not_infer_missing_question
     search_terms: derived_from_discovery.aliases_and_topics; no_second_store
     v6_transition: >-

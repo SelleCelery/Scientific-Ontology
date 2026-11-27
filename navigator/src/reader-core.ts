@@ -225,10 +225,42 @@ export function isDisplayMathStart(line: string): boolean {
   return trimmed === "$$" || /^\$\$.+\$\$$/.test(trimmed) || trimmed === "\\[" || /^\\\[.+\\\]$/.test(trimmed);
 }
 
-export function sourceHeaderLines(text: string): boolean {
-  const lines = text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
-  const field = /^(?:Document ID|Doc ID|Status|State|Scope|Language|Claim strength|Layer|Authority|Public profile|Public handling|Primary question|Search terms|Document role|Publication layer|Maturity|Version|Last updated|Japanese authoritative source|Lifecycle|Maintenance|Canonical scope|Role|Domain|Non-claim boundary|Non-claim|Claim posture|Language relation|Claim boundary|Definition ownership|Related application|Legal status|English commensuration|Rule|Version-specific DOI|Formation provenance|Reading rule|Physical-near handling|Note|Source of release facts|Synchronizer|Target version|Commensuration note|Principle|Research program|Research context|Open philosophical questions|Period covered|Derivation)\s*:/i;
-  return lines.length >= 2 && lines.every((line) => field.test(line));
+// null: not a recognized legacy header (preserve everything).
+// []: pure legacy header; otherwise return substantive note lines to retain.
+// A missing/stale policy fails open, never guesses fields from document prose.
+export function sourceHeaderPresentation(text: string, policy: unknown): string[] | null {
+  if (!policy || typeof policy !== "object") return null;
+  const config = policy as Record<string, unknown>;
+  const key = (value: string) => value.normalize("NFKC").trim().toLowerCase();
+  if (!Array.isArray(config.legacy_header_fields) || !Array.isArray(config.reader_note_fields)) return null;
+  const metadata = new Set<string>();
+  const notes = new Set<string>();
+  for (const [values, target] of [[config.legacy_header_fields, metadata], [config.reader_note_fields, notes]] as const) {
+    for (const value of values) {
+      if (typeof value !== "string" || value !== value.trim() || !key(value) || /[:*\r\n]/.test(key(value))) return null;
+      const name = key(value);
+      if (metadata.has(name) || notes.has(name)) return null;
+      target.add(name);
+    }
+  }
+  if (!metadata.size) return null;
+  const recognized = new Set<string>();
+  const retained: string[] = [];
+  let separator = false;
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.trim()) { separator = retained.length > 0; continue; }
+    // Accept plain and bold field names, including full-width colons.
+    const match = line.trim().match(/^(?:\*\*([^*:：]+?)[：:]\*\*|\*\*([^*:：]+?)\*\*\s*[：:]|([^*:：]+?)\s*[：:])/);
+    if (!match) return null;
+    const name = key(match[1] ?? match[2] ?? match[3]);
+    if (metadata.has(name)) { recognized.add(name); continue; }
+    if (!notes.has(name)) return null;
+    if (separator) retained.push("");
+    retained.push(line);
+    separator = false;
+  }
+  // Never treat a lone label or an ordinary quotation as a managed header.
+  return recognized.size >= 2 ? retained : null;
 }
 
 export function documentKey(doc: JsonObject): string {

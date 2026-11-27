@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import unicodedata
 from pathlib import Path, PurePosixPath
 from typing import Any, Mapping
 
@@ -40,6 +41,34 @@ def load_manifest(root: Path) -> dict[str, Any]:
 
 def enabled(manifest: Mapping[str, Any]) -> bool:
     return manifest.get('manifest', {}).get('metadata_contract') == CONTRACT_VERSION
+
+
+def project_reader_header_policy(policy: Any) -> dict[str, list[str]]:
+    """Public presentation dictionary, not a parser of document metadata.
+
+    Only field names cross the read-model boundary. Validate normalized names so
+    a field cannot be both masked and retained; do not project other policy data.
+    """
+    if not isinstance(policy, Mapping):
+        raise ValueError('header_policy must be a mapping')
+    projected: dict[str, list[str]] = {}
+    seen: set[str] = set()
+    for key in ('legacy_header_fields', 'reader_note_fields'):
+        values = policy.get(key)
+        if not isinstance(values, list) or (key == 'legacy_header_fields' and not values):
+            raise ValueError(f'header_policy.{key} must be a list of field names' + (' (non-empty)' if key == 'legacy_header_fields' else ''))
+        projected[key] = []
+        for value in values:
+            if not isinstance(value, str) or not value or value != value.strip():
+                raise ValueError(f'header_policy.{key}: invalid field name: {value!r}')
+            normalized = unicodedata.normalize('NFKC', value).lower()
+            if not normalized.strip() or any(c in normalized for c in ':*\r\n') or any(unicodedata.category(c).startswith('C') for c in normalized):
+                raise ValueError(f'header_policy.{key}: invalid field name: {value!r}')
+            if normalized in seen:
+                raise ValueError(f'header_policy.{key}: duplicate or conflicting field name: {value!r}')
+            seen.add(normalized)
+            projected[key].append(value)
+    return projected
 
 
 def catalog_entry(entry: Mapping[str, Any]) -> bool:
@@ -168,6 +197,10 @@ def validate_manifest(
     errors = schema_errors(root, manifest)
     warnings: list[str] = []
     if errors: return errors, warnings
+    try:
+        project_reader_header_policy(manifest.get('manifest', {}).get('header_policy'))
+    except ValueError as exc:
+        return [str(exc)], warnings
     docs = manifest.get('documents', [])
     assets = manifest.get('managed_assets', [])
     entries = [*docs, *assets]

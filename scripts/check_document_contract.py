@@ -14,7 +14,7 @@ import yaml
 from jsonschema import Draft202012Validator
 
 from document_contract import (load_manifest, validate_manifest, public_assessment, resolve_repo_path, sha256, asset_bytes_match,
-                               historical_manifest_status, historical_attestation_errors)
+                               historical_manifest_status, historical_attestation_errors, project_reader_header_policy)
 from historical_attestation import observe_historical_attestation, load_policy, evaluate_policy
 from assessment_registration import summaries_from_review
 from rebuild_document_read_models import transactional_rebuild, GENERATED_FILES, BUILD_DIRECTORY
@@ -45,6 +45,27 @@ class ContractTests(unittest.TestCase):
     def setUp(self):self.manifest=load_manifest(ROOT)
     def errors(self,m):return validate_manifest(ROOT,m)[0]
     def test_current_manifest_and_coverage(self):self.assertEqual(self.errors(self.manifest),[])
+    def test_header_policy_projection(self):
+        policy=self.manifest['manifest']['header_policy']
+        projected=project_reader_header_policy(policy)
+        self.assertEqual(set(projected), {'legacy_header_fields', 'reader_note_fields'})
+        self.assertEqual(projected['legacy_header_fields'], policy['legacy_header_fields'])
+        self.assertEqual(projected['reader_note_fields'], policy['reader_note_fields'])
+        changed=copy.deepcopy(policy);changed['legacy_header_fields'].append('Synthetic display field')
+        self.assertIn('Synthetic display field', project_reader_header_policy(changed)['legacy_header_fields'])
+
+    def test_invalid_header_policy_rejected(self):
+        policy=self.manifest['manifest']['header_policy']
+        for key, value in [('legacy_header_fields', []), ('legacy_header_fields', 'Status'),
+                           ('legacy_header_fields', ['Status','status']), ('legacy_header_fields', ['Scope: value']),
+                           ('reader_note_fields', [policy['legacy_header_fields'][0].lower()]),
+                           ('reader_note_fields', [None])]:
+            changed=copy.deepcopy(policy);changed[key]=value
+            with self.subTest(key=key,value=value),self.assertRaises(ValueError):
+                project_reader_header_policy(changed)
+        m=copy.deepcopy(self.manifest);m['manifest']['header_policy'].pop('legacy_header_fields')
+        self.assertTrue(any('header_policy' in x and 'legacy_header_fields' in x for x in self.errors(m)))
+
     def test_ids_unique(self):
         m=copy.deepcopy(self.manifest);m['documents'][1]['doc_id']=m['documents'][0]['doc_id'];self.assertTrue(self.errors(m))
     def test_missing_path_rejected(self):

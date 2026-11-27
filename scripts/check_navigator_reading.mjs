@@ -7,13 +7,15 @@ import { fileURLToPath } from 'node:url';
 import {
   publicDocumentTitle, publicLinkLabel, isTechnicalLabel,
   readingChannels, readingChannelEntries, documentForEditorialId,
-  sectionSlug, fragmentFromLink, sourceHeaderLines, readerText,
+  sectionSlug, fragmentFromLink, sourceHeaderPresentation, readerText,
   splitInlineMath, displayMathBlockAt, isDisplayMathStart,
 } from '../navigator/dist/reader-core.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'));
-const docs = read('tools/docs_public_catalog.json').documents;
+const catalog = read('tools/docs_public_catalog.json');
+const docs = catalog.documents;
+const headerPolicy = catalog.header_policy;
 const content = read('navigator/public-content.json');
 let assertions = 0;
 function check(condition, message) { assertions++; assert.ok(condition, message); }
@@ -61,10 +63,45 @@ check(sectionSlug('Chapter I. Definitions') === 'chapter-i-definitions', 'Englis
 check(sectionSlug('第1章 境界') === '第1章-境界', 'Japanese section slug');
 check(fragmentFromLink('file.md#chapter%20one') === 'chapter one', 'Decoded section fragment');
 check(fragmentFromLink('#bad%escape') === 'bad%escape', 'Invalid URL escape must not crash');
-check(sourceHeaderLines('Status: Draft\nScope: conceptual model\nLanguage: en'), 'Known metadata must be masked');
-check(sourceHeaderLines('Status: Literary essay\nLayer: 07_Creative_Offshoots / Literary_Essays\nScope: holiday reading\nLanguage: Japanese authoritative; English commensuration pending\nClaim strength: S1-S2/E1/U0/P1/V0\nAuthority: Creative offshoot; not a concept-definition owner\nPublic handling: not a scientific proof'), 'Full public metadata header must be recognized');
-check(!sourceHeaderLines('Status: Draft\nThis is not an empirical claim.'), 'Unstructured caveats must not be masked as metadata');
-check(!sourceHeaderLines('A quotation\nwith two lines'), 'Ordinary quotation must not be masked');
+const header = (text, policy = headerPolicy) => sourceHeaderPresentation(text, policy);
+check(Boolean(headerPolicy), 'Catalog must project the manifest header dictionary');
+check(JSON.stringify(headerPolicy) === JSON.stringify(read('tools/docs_index.json').header_policy), 'Index and catalog header policy must agree');
+check(Object.keys(headerPolicy).sort().join(',') === 'legacy_header_fields,reader_note_fields', 'Only presentation dictionary crosses public boundary');
+check(header('Status: Draft\nScope: conceptual model\nLanguage: en')?.length === 0, 'Known metadata must be masked');
+check(header('Status: Literary essay\nLayer: 07_Creative_Offshoots / Literary_Essays\nScope: holiday reading\nLanguage: Japanese authoritative; English commensuration pending\nClaim strength: S1-S2/E1/U0/P1/V0\nAuthority: Creative offshoot; not a concept-definition owner\nPublic handling: not a scientific proof')?.length === 0, 'Full public metadata header must be recognized');
+check(header('Layer: 05\nStatus: Draft\nRevision: R2\nDependency role: upstream\nSource boundary: local\nRevision rule: keep history')?.length === 0, 'Extended legacy header must be masked');
+check(header('状態: 草稿\n**層**：05\n**言語:** 日本語')?.length === 0, 'Japanese and bold metadata names must be recognized');
+check(header('Status: Draft\nScope: local\n\n**Reading note:** Not an empirical claim.\n\n**Reference text:** [Record](record.md)')?.join('\n') === '**Reading note:** Not an empirical claim.\n\n**Reference text:** [Record](record.md)', 'Mixed block must retain authored notes and links');
+check(header('Status: Draft\nScope: local\nThis is not an empirical claim.') === null, 'Unstructured caveats must not be masked as metadata');
+check(header('Status: Draft\nScope: local\nUnregistered field: keep everything') === null, 'Unknown field must fail open');
+check(header('A quotation\nwith two lines') === null, 'Ordinary quotation must not be masked');
+check(header('Status: Draft') === null && header('Status: one\nStatus: two') === null, 'One field is not a header');
+check(sourceHeaderPresentation('Status: Draft\nScope: local', undefined) === null, 'Missing policy must fail open');
+check(header('Status: Draft\nScope: local', {...headerPolicy, reader_note_fields:['scope']}) === null, 'Overlapping fields must fail open');
+const extendedPolicy = {...headerPolicy, legacy_header_fields:[...headerPolicy.legacy_header_fields, 'Synthetic display field']};
+check(header('Status: Draft\nSynthetic display field: local') === null, 'Unregistered field must not be guessed');
+check(header('Status: Draft\nSynthetic display field: local', extendedPolicy)?.length === 0, 'Policy extension must work without code change');
+
+// Real-source regression: read the initial quote from each existing fixture.
+function initialQuote(pathname) {
+  const lines = fs.readFileSync(path.join(root, pathname), 'utf8').split(/\r?\n/);
+  const start = lines.findIndex((line) => /^\s*>/.test(line));
+  check(start >= 0 && start < 20, `Initial quote fixture missing: ${pathname}`);
+  const quote = [];
+  for (let i = start; i < lines.length && /^\s*>/.test(lines[i]); i++) quote.push(lines[i].replace(/^\s*>\s?/, ''));
+  return quote.join('\n');
+}
+for (const pathname of [
+  '05_Research_Notes/Metaphysical_Approach/現代科学の因果関係を拡張する.ja.md',
+  '05_Research_Notes/Metaphysical_Approach/Extending_Causality_in_Modern_Science.en.md',
+  '05_Research_Notes/Metaphysical_Approach/光の読み方とそれに伴うアポリアの再配置.ja.md',
+  '05_Research_Notes/Metaphysical_Approach/Engineering Research on Correctness/α監査_構造仕様と計算機LLM分担設計.ja.md',
+]) check(header(initialQuote(pathname))?.length === 0, `Legacy header not fully masked: ${pathname}`);
+const mixedFixture = '01_Sat_Truth/Transcendent_Source/Applied_Metaphysics_System_Generative_Record.en.md';
+const retainedFixture = header(initialQuote(mixedFixture));
+check(Boolean(retainedFixture?.some(line => line.includes('**Reading note:**'))) && !retainedFixture.some(line => line.startsWith('Status:')), 'Real commensuration must keep the reading note, not its administrative header');
+const headerlessFixture = '05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md';
+check(header(initialQuote(headerlessFixture)) === null, 'Headerless EU reader context must not be treated as legacy metadata');
 
 
 const inlineMath = splitInlineMath('At $t$, compare $\\Omega_t$ with prose.');
@@ -82,7 +119,7 @@ check(isDisplayMathStart('$$') && isDisplayMathStart('$$ x = y $$') && isDisplay
 
 const app = fs.readFileSync(path.join(root,'navigator/src/app.ts'),'utf8');
 check(app.includes('if (!page.isConnected) return;'), 'Detached-reader race protection is required');
-check(app.includes('removePublicSourceHeader(article)'), 'Public source metadata must be removed from the reading surface');
+check(app.includes('removePublicSourceHeader(article, path)'), 'Public source metadata must be removed from the reading surface');
 check(app.includes('selectionSearchTools(article)'), 'Selection-to-search assistance is required');
 check(app.includes('function renderReadingEditor()'), 'Developer reading editor is required');
 check(app.includes('import("../vendor/katex/katex.mjs")'), 'Reader must load vendored KaTeX locally');

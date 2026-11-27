@@ -24,7 +24,7 @@ import {
 
 import {
   publicDocumentTitle, publicLinkLabel, readerText, sectionSlug,
-  fragmentFromLink, sourceHeaderLines, documentForEditorialId, documentKey,
+  fragmentFromLink, sourceHeaderPresentation, documentForEditorialId, documentKey,
   readingChannelEntries, readingChannels, sameEditorialSelection, splitInlineMath,
   displayMathBlockAt, isDisplayMathStart, type ReadingTextKey,
 } from "./reader-core.js";
@@ -1411,6 +1411,14 @@ function headingId(text: string, seen: Map<string, number>): string {
   return count ? `${base}-${count + 1}` : base;
 }
 
+const publicHeaderNotes = new WeakMap<HTMLElement, string[]>();
+
+function markSourceHeader(node: HTMLElement, text: string): void {
+  if (isDeveloper()) return;
+  const retained = sourceHeaderPresentation(text, docsIndex.header_policy);
+  if (retained !== null) publicHeaderNotes.set(node, retained);
+}
+
 function renderMarkdown(text: string, sourcePath: string): HTMLElement {
   const article = el("article", "reader-article");
   const lines = text.replace(/\r\n?/g, "\n").split("\n");
@@ -1497,7 +1505,7 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
         if (index) quote.append(document.createElement("br"));
         appendInlineMarkdown(quote, quoteLine, sourcePath);
       }
-      quote.dataset.sourceHeader = sourceHeaderLines(quoteLines.join("\n")) ? "true" : "false";
+      markSourceHeader(quote, quoteLines.join("\n"));
       article.append(quote);
       continue;
     }
@@ -1534,7 +1542,7 @@ function renderMarkdown(text: string, sourcePath: string): HTMLElement {
     }
     const paragraph = el("p", "reader-paragraph");
     appendInlineMarkdown(paragraph, paragraphLines.join("\n"), sourcePath);
-    paragraph.dataset.sourceHeader = sourceHeaderLines(paragraphLines.join("\n")) ? "true" : "false";
+    markSourceHeader(paragraph, paragraphLines.join("\n"));
     article.append(paragraph);
   }
   return article;
@@ -1678,18 +1686,33 @@ function normalizeVisibleHeading(value: string): string {
   return value.normalize("NFKC").replace(/\s+/g, " ").trim().toLocaleLowerCase("ja-JP");
 }
 
-function removePublicSourceHeader(article: HTMLElement): void {
-  // Public reading starts with the prose, not repository metadata. Developer mode
-  // keeps source bytes untouched and visible through its own Reader.
+function removePublicSourceHeader(article: HTMLElement, sourcePath: string): void {
+  // Only the initial presentation region is eligible. Developer mode and the
+  // original source remain unchanged; no header value supplies document metadata.
+  let masked = false;
   for (const child of Array.from(article.children).slice(0, 10)) {
-    if (/^H[12]$/.test(child.tagName) || child.tagName === "HR") continue;
-    // A subtitle paragraph may sit between the source title and its header.
-    // Keep the subtitle itself; only hide recognized structured metadata.
-    if (child.tagName === "P" && child.previousElementSibling?.tagName === "H1") continue;
-    if (child instanceof HTMLElement && child.dataset.sourceHeader === "true") {
-      child.remove();
+    if (child instanceof HTMLElement && publicHeaderNotes.has(child)) {
+      const retained = publicHeaderNotes.get(child)!;
+      if (!retained.length) child.remove();
+      else {
+        child.replaceChildren();
+        for (const [index, line] of retained.entries()) {
+          if (index) child.append(document.createElement("br"));
+          appendInlineMarkdown(child, line, sourcePath);
+        }
+        // A substantive reading note is the end of the removable prefix.
+        break;
+      }
+      masked = true;
       continue;
     }
+    if (/^H[12]$/.test(child.tagName) || child.tagName === "HR") {
+      if (masked) break;
+      continue;
+    }
+    // An authored subtitle may precede a header. Do not skip a recognized
+    // metadata paragraph here, or search through body prose after a header.
+    if (!masked && child.tagName === "P" && child.previousElementSibling?.tagName === "H1") continue;
     break;
   }
 }
@@ -1781,7 +1804,7 @@ function selectionSearchTools(article: HTMLElement): HTMLElement {
 }
 
 function prepareReaderPresentation(shell: HTMLElement, article: HTMLElement, path: string, visibleTitle: string): HTMLElement[] {
-  removePublicSourceHeader(article);
+  removePublicSourceHeader(article, path);
   removeDuplicateReaderTitle(article, visibleTitle);
   const toolbar = el("div", "reader-toolbar");
   const contents = readerContents(article, path);
