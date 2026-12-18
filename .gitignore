@@ -101,3 +101,5 @@ desktop.ini
 *~
 ~$*.*
 .~lock.*#
+# Local research and temporary files
+/tmp/
