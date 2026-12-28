@@ -1,8 +1,8 @@
 {
-  "title": "Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.0",
+  "title": "Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.1",
   "upload_type": "publication",
   "publication_type": "other",
-  "description": "Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.0 develops two distinct research routes: analysis of the supporting conditions of established proposition systems and generation from differentiation toward relations, structures, and observation. It includes the Applied Metaphysics System record and explanatory texts, formative histories, a computational alpha/beta audit of Euclid’s Elements with interactive Navigator guidance, and a study of the contact between the routes. An independent comparison with EU institutional design examines the interfaces between communication, review, structural change, local release, and resource recovery. Expanded English commensurations, documentation, and manifest-owned metadata support reading and re-collation. The edition distinguishes retained support from truth, computational experiments from validation of metaphysics, and institutional descriptions from research hypotheses.",
+  "description": "Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.1 is an interim update retaining the v5.2.0 research corpus and adding two cross-cutting works in Japanese and English: Introduction to the Three Audits, a qualitative methodology for establishment, resource use and contact between knowledge systems; and Number and Nature — A History of Unearthing Relations (fourth edition), independent foundational research on differentiation, relations, operations, law and technique, and commensuration. The works explore how contact can generate new functions or lead to structural loss, and how mathematical representations preserve some relations while leaving others unread. Their placement in Overview provides a common reading entrance and a foothold for future research, including the formalization of the Three Audits and the unearthing of a shared descriptive language without forced identity. The existing computational audit, concept ownership, and distinctions between mathematical results, interpretations, and hypotheses are retained.",
   "creators": [
     {
       "name": "万土, 華凜",
@@ -11,7 +11,7 @@
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "5.2.0",
+  "version": "5.2.1",
   "keywords": [
     "Scientific Ontology",
     "存在境界論",
@@ -44,12 +44,15 @@
     "Institutional Design",
     "Proposition-System Audit",
     "Computational Philosophy",
-    "Applied Metaphysics"
+    "Applied Metaphysics",
+    "Three Audits",
+    "Number and Nature",
+    "Mathematical Foundations"
   ],
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.23658812",
+      "identifier": "10.5281/zenodo.24562272",
       "relation": "isNewVersionOf",
       "scheme": "doi"
     },
@@ -59,6 +62,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "The computational experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules. H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical connection settings, not runtime measurements; gamma is exploratory. No claim is made that all theorems have been formally deduced, physical hypotheses empirically established, or institutional reforms validated. The public edition inventory comprises 203 documents and 74 Japanese-English pair families. Private core materials, held 000-prefixed files, and DSSI/ConnectBits product code remain excluded.",
-  "publication_date": "2026-11-28"
+  "notes": "The generated public catalog comprises 207 documents and 76 Japanese-English pair families (four documents and two families added to v5.2.0). The retained Euclid experiment uses 607 recorded items and operates on 465 propositions under stated graph and admission rules; H and X are research counts, not thermodynamic quantities; C1/C2 are hypothetical settings, not runtime measurements. Gamma calibration, general alpha extraction from beta/gamma, mathematical formalization of resource potential and impedance, and natural-formation hypotheses remain research tasks. No repository-wide alpha/beta audit completion, validation of all mathematical claims, empirical institutional-effectiveness verification, or completed v6 re-foundation is claimed. Private core materials, held 000-prefixed files, DSSI/ConnectBits product code, internal application and writing procedures, and the internal v6 research map remain excluded."
 }

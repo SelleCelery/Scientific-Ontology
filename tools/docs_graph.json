@@ -4,7 +4,7 @@
     "manifest_sha256": "6b4823c137d73f05517ce1753e2e2831b19c3838b9f63579d7f5f7513bd0ad28",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "graph_config_sha256": "e714e8fa7c87f8b108367d0ee280758fb3bd984f4964b9867c2685a47ebeec78",
-    "visibility_profile": "public",
+    "visibility_profile": "preview",
     "glossary_sha256": "56bc12f38209aa3d0999e3fe086a19a188788b181fe50947a5b1373b304396f7",
     "system_map_sha256": "7aaab6cf870858a3439987c4c0277a81d47f4291fdfe1be762718380d10ad4b9",
     "concept_network_sha256": "2211d7bafeb3581ebf999a9bc8f676d787d78ee19f63c89b73afd667e82e74f2"
@@ -26403,7 +26403,7 @@
         {
           "source_type": "markdown",
           "source_path": "CITATION.md",
-          "locator": "L76"
+          "locator": "L87"
         }
       ]
     },
@@ -34509,12 +34509,77 @@
     {
       "from": "doc:readme",
       "relation": "links_to",
-      "to": "doc:00_overview_scientific_ontology_operational_outline_en",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L137"
+        }
+      ]
+    },
+    {
+      "from": "doc:readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L182"
+        }
+      ]
+    },
+    {
+      "from": "doc:readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L138"
+        }
+      ]
+    },
+    {
+      "from": "doc:readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L183"
+        }
+      ]
+    },
+    {
+      "from": "doc:readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_readme",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "README.md",
           "locator": "L135"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L180"
+        }
+      ]
+    },
+    {
+      "from": "doc:readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_scientific_ontology_operational_outline_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "README.md",
+          "locator": "L142"
         }
       ]
     },
@@ -34526,12 +34591,12 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L351"
+          "locator": "L367"
         },
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L402"
+          "locator": "L418"
         }
       ]
     },
@@ -34555,7 +34620,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L169"
+          "locator": "L176"
         }
       ]
     },
@@ -34579,7 +34644,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L169"
+          "locator": "L176"
         }
       ]
     },
@@ -34603,7 +34668,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L169"
+          "locator": "L176"
         }
       ]
     },
@@ -34615,7 +34680,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L167"
+          "locator": "L174"
         }
       ]
     },
@@ -34627,7 +34692,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L296"
+          "locator": "L312"
         }
       ]
     },
@@ -34639,7 +34704,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L299"
+          "locator": "L315"
         }
       ]
     },
@@ -34651,7 +34716,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L300"
+          "locator": "L316"
         }
       ]
     },
@@ -34675,7 +34740,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L157"
+          "locator": "L164"
         }
       ]
     },
@@ -34687,7 +34752,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L157"
+          "locator": "L164"
         }
       ]
     },
@@ -34711,7 +34776,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L194"
+          "locator": "L210"
         }
       ]
     },
@@ -34723,7 +34788,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L167"
+          "locator": "L174"
         }
       ]
     },
@@ -34735,7 +34800,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L352"
+          "locator": "L368"
         }
       ]
     },
@@ -34747,7 +34812,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L167"
+          "locator": "L174"
         }
       ]
     },
@@ -34759,7 +34824,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L434"
+          "locator": "L450"
         }
       ]
     },
@@ -34771,7 +34836,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L353"
+          "locator": "L369"
         }
       ]
     },
@@ -34783,7 +34848,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L297"
+          "locator": "L313"
         }
       ]
     },
@@ -34795,7 +34860,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L256"
+          "locator": "L272"
         }
       ]
     },
@@ -34807,7 +34872,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L396"
+          "locator": "L412"
         }
       ]
     },
@@ -34819,7 +34884,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L137"
+          "locator": "L144"
         }
       ]
     },
@@ -34831,7 +34896,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L301"
+          "locator": "L317"
         }
       ]
     },
@@ -34843,7 +34908,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L139"
+          "locator": "L146"
         }
       ]
     },
@@ -34855,7 +34920,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L257"
+          "locator": "L273"
         }
       ]
     },
@@ -34879,7 +34944,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L169"
+          "locator": "L176"
         }
       ]
     },
@@ -34891,7 +34956,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L136"
+          "locator": "L143"
         }
       ]
     },
@@ -34903,7 +34968,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L398"
+          "locator": "L414"
         }
       ]
     },
@@ -34915,7 +34980,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L138"
+          "locator": "L145"
         }
       ]
     },
@@ -34927,7 +34992,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L302"
+          "locator": "L318"
         }
       ]
     },
@@ -34939,7 +35004,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L259"
+          "locator": "L275"
         }
       ]
     },
@@ -34951,7 +35016,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L258"
+          "locator": "L274"
         }
       ]
     },
@@ -34963,7 +35028,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L193"
+          "locator": "L209"
         }
       ]
     },
@@ -34975,17 +35040,17 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L392"
+          "locator": "L408"
         },
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L395"
+          "locator": "L411"
         },
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L406"
+          "locator": "L422"
         }
       ]
     },
@@ -34997,7 +35062,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L354"
+          "locator": "L370"
         }
       ]
     },
@@ -35009,7 +35074,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L350"
+          "locator": "L366"
         }
       ]
     },
@@ -35021,7 +35086,7 @@
         {
           "source_type": "markdown",
           "source_path": "README.md",
-          "locator": "L298"
+          "locator": "L314"
         }
       ]
     },
@@ -35640,12 +35705,60 @@
     {
       "from": "doc:roadmap",
       "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "Roadmap.md",
+          "locator": "L614"
+        }
+      ]
+    },
+    {
+      "from": "doc:roadmap",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "Roadmap.md",
+          "locator": "L128"
+        }
+      ]
+    },
+    {
+      "from": "doc:roadmap",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "Roadmap.md",
+          "locator": "L615"
+        }
+      ]
+    },
+    {
+      "from": "doc:roadmap",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "Roadmap.md",
+          "locator": "L129"
+        }
+      ]
+    },
+    {
+      "from": "doc:roadmap",
+      "relation": "links_to",
       "to": "doc:00_overview_truth_management_and_boundary_pdca_ja",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L304"
+          "locator": "L314"
         }
       ]
     },
@@ -35657,7 +35770,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L592"
+          "locator": "L604"
         }
       ]
     },
@@ -35669,7 +35782,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L117"
+          "locator": "L118"
         }
       ]
     },
@@ -35681,7 +35794,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L593"
+          "locator": "L605"
         }
       ]
     },
@@ -35693,7 +35806,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L118"
+          "locator": "L119"
         }
       ]
     },
@@ -35705,7 +35818,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L230"
+          "locator": "L240"
         }
       ]
     },
@@ -35717,7 +35830,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L197"
+          "locator": "L207"
         }
       ]
     },
@@ -35729,7 +35842,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L591"
+          "locator": "L603"
         }
       ]
     },
@@ -35741,7 +35854,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L116"
+          "locator": "L117"
         }
       ]
     },
@@ -35753,7 +35866,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L253"
+          "locator": "L263"
         }
       ]
     },
@@ -35765,7 +35878,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L199"
+          "locator": "L209"
         }
       ]
     },
@@ -35777,7 +35890,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L200"
+          "locator": "L210"
         }
       ]
     },
@@ -35789,7 +35902,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L201"
+          "locator": "L211"
         }
       ]
     },
@@ -35801,7 +35914,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L308"
+          "locator": "L318"
         }
       ]
     },
@@ -35813,7 +35926,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L306"
+          "locator": "L316"
         }
       ]
     },
@@ -35825,7 +35938,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L307"
+          "locator": "L317"
         }
       ]
     },
@@ -35837,7 +35950,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L309"
+          "locator": "L319"
         }
       ]
     },
@@ -35849,7 +35962,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L158"
+          "locator": "L168"
         }
       ]
     },
@@ -35861,7 +35974,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L231"
+          "locator": "L241"
         }
       ]
     },
@@ -35873,7 +35986,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L233"
+          "locator": "L243"
         }
       ]
     },
@@ -35885,7 +35998,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L232"
+          "locator": "L242"
         }
       ]
     },
@@ -35897,7 +36010,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L162"
+          "locator": "L172"
         }
       ]
     },
@@ -35933,7 +36046,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L254"
+          "locator": "L264"
         }
       ]
     },
@@ -35945,7 +36058,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L594"
+          "locator": "L606"
         }
       ]
     },
@@ -35957,7 +36070,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L119"
+          "locator": "L120"
         }
       ]
     },
@@ -35969,7 +36082,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L159"
+          "locator": "L169"
         }
       ]
     },
@@ -36005,7 +36118,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L198"
+          "locator": "L208"
         }
       ]
     },
@@ -36017,7 +36130,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L274"
+          "locator": "L284"
         }
       ]
     },
@@ -36029,7 +36142,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L275"
+          "locator": "L285"
         }
       ]
     },
@@ -36041,7 +36154,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L234"
+          "locator": "L244"
         }
       ]
     },
@@ -36053,7 +36166,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L568"
+          "locator": "L579"
         },
         {
           "source_type": "markdown",
@@ -36070,7 +36183,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L340"
+          "locator": "L350"
         },
         {
           "source_type": "markdown",
@@ -36087,7 +36200,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L310"
+          "locator": "L320"
         }
       ]
     },
@@ -36099,7 +36212,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L160"
+          "locator": "L170"
         }
       ]
     },
@@ -36111,7 +36224,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L161"
+          "locator": "L171"
         }
       ]
     },
@@ -36123,7 +36236,7 @@
         {
           "source_type": "markdown",
           "source_path": "Roadmap.md",
-          "locator": "L305"
+          "locator": "L315"
         }
       ]
     },

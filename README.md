@@ -132,6 +132,13 @@ v5.0 is the opening release of that living series, not the completion of v5.
 
 Having correct information, receiving it, understanding it, changing a judgment, and having that change operate at the next occasion are distinct problems. [From Communication to Structural Change](05_Research_Notes/Social_Boundary_Notes/From_Communication_to_Structural_Change_EU_Institutions_and_Lock_Dismantling_Costs.en.md) compares EU institutional arrangements and related research with a candidate model of reception, review, structural change, local release, and resource recovery. It does not claim that the EU lacks mechanisms of return or establish the effectiveness of a policy. The natural/artificial intelligence comparison, formation and re-formation of habits, and the performance of explorers under finite resources remain research directions. v5.2.0 provides a foothold for these questions rather than a completed v6 reconstruction.
 
+**v5.2.1 — foundational research and audit methodology (release candidate).** This interim update retains the v5.2.0 research routes and opens two independent, mutually connected reading paths in [Overview](00_Overview/README.md):
+
+- [Introduction to the Three Audits](00_Overview/Introduction_to_the_Three_Audits.en.md) — a qualitative methodology for examining a knowledge system's conditions of establishment (α), the use and maintenance of its resources (β), and the functions and losses that arise through contact with other systems (γ). It distinguishes suspending resource allocation from eliminating a structure, and asks how β and γ may inform the re-extraction of a Spine. It does not replace the existing computational audit or establish a general quantitative measure.
+- [Number and Nature — A History of Unearthing Relations](00_Overview/Number_and_Nature.en.md) — an independent foundational research work, fourth edition, on differentiation, relations, operations, law and technique, and commensuration. It examines what a mathematical operation preserves and what it leaves unread, and supplies research material for the future formalization of the Three Audits and for a shared language across research domains. Mathematical results, interpretations, and hypotheses about natural formation remain distinct.
+
+Their placement in Overview provides a cross-cutting reading entrance, not a transfer of definition ownership or a settled v6 architecture. The two works are research assets for forming and revising knowledge systems, not a claim that the next system has already been established.
+
 - [`Scientific Ontology Operational Outline`](00_Overview/Scientific_Ontology_Operational_Outline.en.md)
 - [`Language, Meaning, and Communication Phase Studies`](05_Research_Notes/Language_Meaning_and_Communication_Phase_Studies/README.md)
 - [`Consent Boundary and Sentence/Bit Asymmetry`](05_Research_Notes/Cross_Domain_Ontological_Notes/Consent_Boundary_and_Sentence_Bit_Asymmetry.ja.md)
@@ -164,9 +171,18 @@ DSSIについてここに含まれるのは、研究上の位置づけと実装�
 
 v5.2.0では、すでに成立した命題体系からその支持条件へ遡る分析と、根源を先に言葉で確定せず、分化から関係・構造・認識の生成を考える方向を対置します。ユークリッド『原論』を用いた計算実験は、参照関係の切断、保持した命題の資源的価値、計算を成立させる採録・判断条件を検討する足場です。生成形而上学との一致を証明したものではありません。
 
-今回の研究内容については、[01 真理](01_Sat_Truth/README.md)の生成・分析の二経路とその接触面、[05 研究ノート](05_Research_Notes/README.md)の形成源・監査工学を参照してください。[社会境界ノート](05_Research_Notes/Social_Boundary_Notes/README.md)では、EUの制度設計を比較対象として、異議や差分を受け取ることと、それによって制度を変更できることの違いも研究します。自然知能・人工知能の形成、通信、習慣と再形成は、この先の研究課題です。
+v5.2.0の研究内容については、[01 真理](01_Sat_Truth/README.md)の生成・分析の二経路とその接触面、[05 研究ノート](05_Research_Notes/README.md)の形成源・監査工学を参照してください。[社会境界ノート](05_Research_Notes/Social_Boundary_Notes/README.md)では、EUの制度設計を比較対象として、異議や差分を受け取ることと、それによって制度を変更できることの違いも研究します。自然知能・人工知能の形成、通信、習慣と再形成は、この先の研究課題です。
 
 [生成記録稿](01_Sat_Truth/Transcendent_Source/応用形而上学体系_生成記録稿.md)では公理Ⅰを空白に保ち、公理Ⅱから定理列を記述します。[命題体系のαβ監査](01_Sat_Truth/Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md)では記録された参照関係の失効と、別の証明による導出可能性を区別します。γは研究上の試作指標であり、真理の確定器ではありません。[分析と生成のあいだ](01_Sat_Truth/分析と生成のあいだ_存在境界と体系の展開.ja.md)は二経路の接触面です。[EU制度との比較研究](05_Research_Notes/Social_Boundary_Notes/通信から構造変更へ――EU制度設計との比較通約とロック解体費用.md)も、既存制度の返りを否定するのではなく、通信と構造変更の接合部を検討するものです。計算実験の成立、文書登録、主張の確定、体系の再構成はそれぞれ別です。
+
+### 日本語｜v5.2.1――関係の発掘と三監査（公開候補）
+
+v5.2.0の分析と生成の二経路を保持しながら、体系を形成し、展開し、他の体系と接触させるための研究を先行公開する臨時更新です。[Overview](00_Overview/README.md)に、相互に接続する二つの独立した研究資産を置きます。
+
+- [三監査入門](00_Overview/三監査入門.ja.md)：体系の成立条件（α）、資源の維持と有効利用（β）、他体系との接触による機能の生成と喪失（γ）を調べる定性的な方法論。資源配分の見合わせと構造の排除を区別し、β・γを通じたSpineの再抽出を研究します。既存の監査計算を置き換えるものでも、一般的な計量化を確立したものでもありません。
+- [数と自然――関係の発掘史](00_Overview/数と自然_関係の発掘史.ja.md)（第四版）：分化、関係、操作、法と術、通約を扱う独立した基礎研究書。数学的な操作が何を保存し、何を読まなかったのかを問い、三監査の定式化や異なる研究領域を接続する言語の発掘に研究材料を返します。数学的成果、独自の読み、自然的形成の仮説は区別します。
+
+このOverviewへの配置は、全体系を横断する読解の入口です。定義所有の変更やv6の恒久的な体系構造の確定ではありません。二書は研究成果であると同時に、次の知識体系を形成し、改めていくための研究資産です。
 
 ---
 
@@ -389,25 +405,25 @@ This exception does **not** make the README a definition owner. Where wording af
 
 ## Current release, citation, and public boundary / 現行版・引用・公開境界
 
-- This edition: **v5.2.0 — version DOI: [10.5281/zenodo.24562272](https://doi.org/10.5281/zenodo.24562272)**. Publication state and date are recorded in [`RELEASE_NOTES.md`](RELEASE_NOTES.md).
-- Previous public version: **v5.1.1 — published 2026-10-26; version DOI: [10.5281/zenodo.23658812](https://doi.org/10.5281/zenodo.23658812)**
+- This working edition: **v5.2.1 — release candidate; version-specific DOI and publication date pending**. Publication state and date are recorded in [`RELEASE_NOTES.md`](RELEASE_NOTES.md).
+- Latest published version: **v5.2.0 — published 2026-11-28; version DOI: [10.5281/zenodo.24562272](https://doi.org/10.5281/zenodo.24562272)**
 - All versions DOI: [10.5281/zenodo.20665197](https://doi.org/10.5281/zenodo.20665197)
 - [`RELEASE_NOTES.md`](RELEASE_NOTES.md)
 - [`CITATION.md`](CITATION.md)
 - [`CITATION.cff`](CITATION.cff)
 - [`LICENSE.md`](LICENSE.md)
 
-This repository is a public interface. It does not include the full AMP Core, the full ITS system, private axiomatic source texts, or private runtime and persona specifications. Private lineage does not function as public definition authority.
+This repository is a public interface. It does not include the full AMP Core, the full ITS system, private axiomatic source texts, or private runtime and persona specifications. Private lineage does not function as public definition authority. Detailed application methods, local writing heuristics, private formation materials, and the internal v6 research map are not added in v5.2.1.
 
 For document placement and public exclusions, see the [`System Map`](00_Overview/Scientific_Ontology_System_Map.md) and [`99_Private_Core_Not_Included`](99_Private_Core_Not_Included/README.md).
 
 ### 日本語｜現行版・引用・公開境界
 
-- 本版：**v5.2.0 — 版固有DOI：[10.5281/zenodo.24562272](https://doi.org/10.5281/zenodo.24562272)**。公開状態と公開日は[`RELEASE_NOTES.md`](RELEASE_NOTES.md)に同期する。
-- 直前の公開版：**v5.1.1 — 2026-10-26公開・版固有DOI：[10.5281/zenodo.23658812](https://doi.org/10.5281/zenodo.23658812)**。
+- 本作業版：**v5.2.1 — 公開候補（版固有DOI・公開日未確定）**。公開状態と公開日は[`RELEASE_NOTES.md`](RELEASE_NOTES.md)に同期する。
+- 最新の公開済み版：**v5.2.0 — 2026-11-28公開・版固有DOI：[10.5281/zenodo.24562272](https://doi.org/10.5281/zenodo.24562272)**。
 - 全版DOI：[10.5281/zenodo.20665197](https://doi.org/10.5281/zenodo.20665197)
 
-このリポジトリは公開インターフェースです。AMP Core、ITS全体系、非公開公理原典、私的ランタイムや人格仕様は含みません。
+このリポジトリは公開インターフェースです。AMP Core、ITS全体系、非公開公理原典、私的ランタイムや人格仕様は含みません。v5.2.1でも具体的な応用手順・内部の執筆方法・非公開形成原資料・v6の内部研究構想は追加しません。
 
 ---
 
@@ -419,7 +435,7 @@ The Navigator begins with this root README as **START HERE**. If this README is 
 
 The v5.0 public inventory recorded **128 catalog-backed documents**: 28 registered entries and 100 entries marked `registration_state: provisional`. `Provisional` describes metadata-review state; it is not a quality, truth, or confidence score. Japanese/English counterpart families follow the current interface language when a counterpart exists.
 
-The published v5.1.0 public catalog contained **157 documents**, including **49 Japanese-English pair families**. The published **v5.1.1 catalog contained 183 documents and 62 Japanese-English pair families**. The v5.2.0 manifest and trial public catalog identify **203 documents and 74 Japanese-English pair families**; the final generated inventory is checked separately. These counts do not imply a single maturity or evidentiary level; role, language relation, assessment, and publication state remain separate metadata concerns.
+The published v5.1.0 public catalog contained **157 documents**, including **49 Japanese-English pair families**. The published **v5.1.1 catalog contained 183 documents and 62 Japanese-English pair families**. The v5.2.0 public inventory recorded **203 documents and 74 Japanese-English pair families**. The v5.2.1 candidate adds four documents in two bilingual families, for **207 documents and 76 Japanese-English pair families** in the generated catalog; publication remains a separate decision. These counts do not imply a single maturity or evidentiary level; role, language relation, assessment, and publication state remain separate metadata concerns.
 
 Developer Navigator and internal review data remain outside the default public entrance.
 
@@ -429,7 +445,7 @@ Navigatorの先頭には、このルートREADMEが**START HERE**として置か
 
 v5.0の公開目録は、登録済み28文書と`registration_state: provisional`の100文書、計**128文書**で構成されます。`provisional`はメタデータ監査の状態であり、内容の品質、真偽、確信度の評価ではありません。日本語・英語の対文書がある場合は、現在の表示言語に合わせて解決されます。
 
-公開済みv5.1.0のPublic catalogは**157文書**、日英**49 pair families**でした。公開済み**v5.1.1のPublic catalogは183文書・日英62 pair families**でした。v5.2.0のmanifestと試験カタログでは**203文書・日英74組**を確認しています。正式生成物は別途検証します。これらの件数は、すべての文書が同じ成熟度・主張強度・証拠水準にあることを意味しません。
+公開済みv5.1.0のPublic catalogは**157文書**、日英**49 pair families**でした。公開済み**v5.1.1のPublic catalogは183文書・日英62 pair families**でした。v5.2.0の公開目録は**203文書・日英74組**でした。v5.2.1候補では日英2組4文書を追加し、生成カタログは**207文書・日英76組**となります。実際の公開は別の判断です。これらの件数は、すべての文書が同じ成熟度・主張強度・証拠水準にあることを意味しません。
 
 操作案内と原論命題Navigatorの実践編は、[06 視覚資料](06_Visual_Materials/README.md)を参照してください。文書の表示と計算結果の解釈を、理論上の承認と混同しません。
 
