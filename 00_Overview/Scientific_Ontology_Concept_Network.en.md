@@ -806,6 +806,8 @@ The shortest reading route is:
 
 ### Entering Through Judgment, Audit, and Correctness
 
+- [Introduction to the Three Audits](./Introduction_to_the_Three_Audits.en.md): qualitative audit methodology and research return paths.
+- [Number and Nature — A History of Unearthing Relations](./Number_and_Nature.en.md): foundational mathematical research on measurement, commensuration, law, and technique.
 - [`SO Reflexive Philosophical Research`](../04_Applications/SO_Reflexive_Philosophical_Research/README.md)
 - [`Judgment Transparency Topology`](../04_Applications/SO_Reflexive_Philosophical_Research/volumes/Volume_01_DeRegistry_to_Judgment_Transparency/03_JUDGMENT_TRANSPARENCY_TOPOLOGY.ja.md)
 - [`Correctness, Logic, and Structural Studies`](../05_Research_Notes/Metaphysical_Approach/README.md)

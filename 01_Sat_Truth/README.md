@@ -89,6 +89,11 @@
 2. [命題体系のα・β監査――計算と読み方](./Transcendental_Analysis/命題体系のαβ監査_計算と読み方.ja.md) / [`en`](./Transcendental_Analysis/Proposition_System_Alpha_Beta_Audit_Computation_and_Reading.en.md)：『原論』を対象にした条件付き計算と解釈。参照上の失効と数学的な導出不可能性を区別する。
 3. [監査と計算哲学の形成史](./Transcendental_Analysis/Formation_History/監査と計算哲学の形成史.ja.md) / [`en`](./Transcendental_Analysis/Formation_History/Formation_History_of_Audit_and_Computational_Philosophy.en.md)：問題と実装の形成・採否・残差。現行の実装仕様や計算台帳ではない。
 
+### Overviewの横断研究への接続
+
+- [三監査入門](../00_Overview/三監査入門.ja.md) / [en](../00_Overview/Introduction_to_the_Three_Audits.en.md)：定性的な三監査の方法論。上記の正しさの定義・計算研究との関係を辿る。
+- [数と自然――関係の発掘史](../00_Overview/数と自然_関係の発掘史.ja.md) / [en](../00_Overview/Number_and_Nature.en.md)：関係の形成・操作・通約を研究する独立した数学的基礎研究書。生成・分析の双方への接触先。
+
 ### 二経路の接触
 
 - [分析と生成のあいだ――存在境界と体系の展開](./分析と生成のあいだ_存在境界と体系の展開.ja.md) / [`en`](./Between_Analysis_and_Generation.en.md)：二つの接近方法を対置し、成立条件と次の研究課題を示す総括。統合済みの証明ではない。
@@ -182,6 +187,11 @@ Not included:
 12. [Between Analysis and Generation](./Between_Analysis_and_Generation.en.md) / [JA](./分析と生成のあいだ_存在境界と体系の展開.ja.md)
 
 These six Japanese documents and their English counterparts are registered for the v5.2.0 public catalog; provisional metadata registration does not approve claims or change concept ownership. The generative record retains the reading conditions of its source.
+
+### Cross-cutting research in Overview
+
+- [Introduction to the Three Audits](../00_Overview/Introduction_to_the_Three_Audits.en.md) / [JA](../00_Overview/三監査入門.ja.md): qualitative audit methodology in contact with the definition of correctness and computational research above.
+- [Number and Nature — A History of Unearthing Relations](../00_Overview/Number_and_Nature.en.md) / [JA](../00_Overview/数と自然_関係の発掘史.ja.md): independent foundational mathematical research on formation, operations, and commensuration, with points of contact for both generative and analytical routes.
 
 ## 4. Return and Maintenance
 

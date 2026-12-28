@@ -515,6 +515,74 @@
       "identity_source": "explicit"
     },
     {
+      "id": "doc:00_overview_introduction_to_the_three_audits_en",
+      "type": "document",
+      "key": "00_overview_introduction_to_the_three_audits_en",
+      "path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+      "title": {
+        "ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+        "en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems"
+      },
+      "layer": "00_Overview",
+      "state": "public",
+      "role": {
+        "ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+        "en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership."
+      },
+      "identity_source": "explicit"
+    },
+    {
+      "id": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "type": "document",
+      "key": "00_overview_introduction_to_the_three_audits_ja",
+      "path": "00_Overview/三監査入門.ja.md",
+      "title": {
+        "ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+        "en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems"
+      },
+      "layer": "00_Overview",
+      "state": "public",
+      "role": {
+        "ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+        "en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership."
+      },
+      "identity_source": "explicit"
+    },
+    {
+      "id": "doc:00_overview_number_and_nature_en",
+      "type": "document",
+      "key": "00_overview_number_and_nature_en",
+      "path": "00_Overview/Number_and_Nature.en.md",
+      "title": {
+        "ja": "数と自然――関係の発掘史",
+        "en": "Number and Nature — A History of Unearthing Relations"
+      },
+      "layer": "00_Overview",
+      "state": "public",
+      "role": {
+        "ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+        "en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits."
+      },
+      "identity_source": "explicit"
+    },
+    {
+      "id": "doc:00_overview_number_and_nature_ja",
+      "type": "document",
+      "key": "00_overview_number_and_nature_ja",
+      "path": "00_Overview/数と自然_関係の発掘史.ja.md",
+      "title": {
+        "ja": "数と自然――関係の発掘史",
+        "en": "Number and Nature — A History of Unearthing Relations"
+      },
+      "layer": "00_Overview",
+      "state": "public",
+      "role": {
+        "ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+        "en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits."
+      },
+      "identity_source": "explicit"
+    },
+    {
       "id": "doc:00_overview_readme",
       "type": "document",
       "key": "00_overview_readme",
@@ -526,8 +594,8 @@
       "layer": "00_Overview",
       "state": "public",
       "role": {
-        "ja": "公開体系の全体像、概念配置、主張管理、物理対応へ案内するOverview層の入口",
-        "en": "Entry point to the Overview layer for system orientation, concept placement, claim control, and physics correspondence"
+        "ja": "公開体系の全体像、概念配置、主張管理、物理対応、横断的監査方法論と数学的基礎研究へ案内するOverview層の入口",
+        "en": "Entry point to the Overview layer for system orientation, concept placement, claim control, physics correspondence, cross-cutting audit methodology, and foundational mathematical research"
       },
       "identity_source": "explicit"
     },
@@ -6628,12 +6696,60 @@
     {
       "from": "artifact:system_map",
       "relation": "map_reference",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "system_map",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L599"
+        }
+      ]
+    },
+    {
+      "from": "artifact:system_map",
+      "relation": "map_reference",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "system_map",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L179"
+        }
+      ]
+    },
+    {
+      "from": "artifact:system_map",
+      "relation": "map_reference",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "system_map",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L600"
+        }
+      ]
+    },
+    {
+      "from": "artifact:system_map",
+      "relation": "map_reference",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "system_map",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L180"
+        }
+      ]
+    },
+    {
+      "from": "artifact:system_map",
+      "relation": "map_reference",
       "to": "doc:00_overview_scientific_ontology_operational_outline_en",
       "provenance": [
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L467"
+          "locator": "L471"
         }
       ]
     },
@@ -6650,7 +6766,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L461"
+          "locator": "L465"
         }
       ]
     },
@@ -6662,22 +6778,22 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L206"
+          "locator": "L210"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L400"
+          "locator": "L404"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L622"
+          "locator": "L630"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L816"
+          "locator": "L824"
         }
       ]
     },
@@ -6689,12 +6805,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L399"
+          "locator": "L403"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L815"
+          "locator": "L823"
         }
       ]
     },
@@ -6706,12 +6822,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L256"
+          "locator": "L260"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L401"
+          "locator": "L405"
         }
       ]
     },
@@ -6723,12 +6839,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L672"
+          "locator": "L680"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L817"
+          "locator": "L825"
         }
       ]
     },
@@ -6740,12 +6856,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L272"
+          "locator": "L276"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L688"
+          "locator": "L696"
         }
       ]
     },
@@ -6757,12 +6873,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L402"
+          "locator": "L406"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L818"
+          "locator": "L826"
         }
       ]
     },
@@ -6774,12 +6890,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L278"
+          "locator": "L282"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L694"
+          "locator": "L702"
         }
       ]
     },
@@ -6791,12 +6907,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L694"
+          "locator": "L702"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L819"
+          "locator": "L827"
         }
       ]
     },
@@ -6808,12 +6924,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L278"
+          "locator": "L282"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L403"
+          "locator": "L407"
         }
       ]
     },
@@ -6825,7 +6941,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -6837,7 +6953,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -6849,7 +6965,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -6861,7 +6977,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -6873,7 +6989,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -6885,7 +7001,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -6897,12 +7013,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L314"
+          "locator": "L318"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L730"
+          "locator": "L738"
         }
       ]
     },
@@ -6914,12 +7030,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L309"
+          "locator": "L313"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L725"
+          "locator": "L733"
         }
       ]
     },
@@ -6931,12 +7047,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L311"
+          "locator": "L315"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L727"
+          "locator": "L735"
         }
       ]
     },
@@ -6948,12 +7064,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L310"
+          "locator": "L314"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L726"
+          "locator": "L734"
         }
       ]
     },
@@ -6970,7 +7086,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L574"
+          "locator": "L578"
         }
       ]
     },
@@ -6992,12 +7108,12 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L439"
+          "locator": "L443"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L571"
+          "locator": "L575"
         }
       ]
     },
@@ -7014,7 +7130,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L575"
+          "locator": "L579"
         }
       ]
     },
@@ -7031,17 +7147,17 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L395"
+          "locator": "L399"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L570"
+          "locator": "L574"
         },
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L811"
+          "locator": "L819"
         }
       ]
     },
@@ -7058,7 +7174,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L573"
+          "locator": "L577"
         }
       ]
     },
@@ -7075,7 +7191,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L572"
+          "locator": "L576"
         }
       ]
     },
@@ -7087,7 +7203,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L395"
+          "locator": "L399"
         }
       ]
     },
@@ -7099,7 +7215,7 @@
         {
           "source_type": "system_map",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L811"
+          "locator": "L819"
         }
       ]
     },
@@ -7188,6 +7304,486 @@
       ]
     },
     {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:audit",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Introduction_to_the_Three_Audits.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:commensuration",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Introduction_to_the_Three_Audits.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:formation",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Introduction_to_the_Three_Audits.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:network",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Introduction_to_the_Three_Audits.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Introduction_to_the_Three_Audits.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "locator": "L4"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "locator": "L450"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_audit_computational_philosophy_formation_history_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "locator": "L449"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_correctness_individuality_absence_and_cut_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "locator": "L447"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_proposition_alpha_beta_audit_interpretation_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "locator": "L448"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_en",
+      "relation": "placed_in",
+      "to": "layer:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:audit",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/三監査入門.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:commensuration",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/三監査入門.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:formation",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/三監査入門.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:network",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/三監査入門.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/三監査入門.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/三監査入門.ja.md",
+          "locator": "L3"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/三監査入門.ja.md",
+          "locator": "L449"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_audit_computational_philosophy_formation_history_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/三監査入門.ja.md",
+          "locator": "L448"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_proposition_alpha_beta_audit_interpretation_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/三監査入門.ja.md",
+          "locator": "L447"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "links_to",
+      "to": "doc:correctness_individuality_absence_and_cut",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/三監査入門.ja.md",
+          "locator": "L446"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "relation": "placed_in",
+      "to": "layer:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:commensuration",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Number_and_Nature.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:formation",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Number_and_Nature.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:logical_depth",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Number_and_Nature.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Number_and_Nature.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "belongs_to_topic",
+      "to": "topic:science",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/Number_and_Nature.en.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Number_and_Nature.en.md",
+          "locator": "L2432"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Number_and_Nature.en.md",
+          "locator": "L6"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_applied_metaphysics_generative_record_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Number_and_Nature.en.md",
+          "locator": "L2286"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_en",
+      "relation": "placed_in",
+      "to": "layer:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:commensuration",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/数と自然_関係の発掘史.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:formation",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/数と自然_関係の発掘史.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:logical_depth",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/数と自然_関係の発掘史.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/数と自然_関係の発掘史.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "belongs_to_topic",
+      "to": "topic:science",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "documents[path=00_Overview/数と自然_関係の発掘史.ja.md].discovery.topics"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/数と自然_関係の発掘史.ja.md",
+          "locator": "L2442"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/数と自然_関係の発掘史.ja.md",
+          "locator": "L6"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "links_to",
+      "to": "doc:01_sat_truth_applied_metaphysics_generative_record_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/数と自然_関係の発掘史.ja.md",
+          "locator": "L2296"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_number_and_nature_ja",
+      "relation": "placed_in",
+      "to": "layer:overview",
+      "provenance": [
+        {
+          "source_type": "manifest",
+          "source_path": "tools/docs_manifest.yml",
+          "locator": "layer placement"
+        }
+      ]
+    },
+    {
       "from": "doc:00_overview_readme",
       "relation": "belongs_to_topic",
       "to": "topic:network",
@@ -7231,12 +7827,80 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L156"
+          "locator": "L172"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L70"
+          "locator": "L75"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L193"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L96"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L193"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L96"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L196"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L99"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L196"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/README.md",
+          "locator": "L99"
         }
       ]
     },
@@ -7248,12 +7912,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L159"
+          "locator": "L175"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L73"
+          "locator": "L78"
         }
       ]
     },
@@ -7265,12 +7929,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L165"
+          "locator": "L181"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L79"
+          "locator": "L84"
         }
       ]
     },
@@ -7282,12 +7946,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L168"
+          "locator": "L184"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L82"
+          "locator": "L87"
         }
       ]
     },
@@ -7299,7 +7963,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L18"
+          "locator": "L20"
         }
       ]
     },
@@ -7311,12 +7975,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L110"
+          "locator": "L123"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L20"
+          "locator": "L22"
         }
       ]
     },
@@ -7328,17 +7992,17 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L171"
+          "locator": "L187"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L47"
+          "locator": "L51"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L85"
+          "locator": "L90"
         }
       ]
     },
@@ -7350,12 +8014,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L171"
+          "locator": "L187"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L85"
+          "locator": "L90"
         }
       ]
     },
@@ -7367,12 +8031,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L174"
+          "locator": "L190"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L88"
+          "locator": "L93"
         }
       ]
     },
@@ -7384,12 +8048,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L174"
+          "locator": "L190"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L88"
+          "locator": "L93"
         }
       ]
     },
@@ -7401,12 +8065,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L162"
+          "locator": "L178"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L76"
+          "locator": "L81"
         }
       ]
     },
@@ -7418,12 +8082,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L162"
+          "locator": "L178"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L76"
+          "locator": "L81"
         }
       ]
     },
@@ -7435,12 +8099,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L159"
+          "locator": "L175"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L73"
+          "locator": "L78"
         }
       ]
     },
@@ -7452,12 +8116,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L168"
+          "locator": "L184"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/README.md",
-          "locator": "L82"
+          "locator": "L87"
         }
       ]
     },
@@ -7536,12 +8200,60 @@
     {
       "from": "doc:00_overview_scientific_ontology_system_map",
       "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L599"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_scientific_ontology_system_map",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L179"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_scientific_ontology_system_map",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L600"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_scientific_ontology_system_map",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
+          "locator": "L180"
+        }
+      ]
+    },
+    {
+      "from": "doc:00_overview_scientific_ontology_system_map",
+      "relation": "links_to",
       "to": "doc:00_overview_scientific_ontology_operational_outline_en",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L467"
+          "locator": "L471"
         }
       ]
     },
@@ -7558,7 +8270,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L461"
+          "locator": "L465"
         }
       ]
     },
@@ -7570,22 +8282,22 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L206"
+          "locator": "L210"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L400"
+          "locator": "L404"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L622"
+          "locator": "L630"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L816"
+          "locator": "L824"
         }
       ]
     },
@@ -7597,12 +8309,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L399"
+          "locator": "L403"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L815"
+          "locator": "L823"
         }
       ]
     },
@@ -7614,12 +8326,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L256"
+          "locator": "L260"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L401"
+          "locator": "L405"
         }
       ]
     },
@@ -7631,12 +8343,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L672"
+          "locator": "L680"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L817"
+          "locator": "L825"
         }
       ]
     },
@@ -7648,12 +8360,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L272"
+          "locator": "L276"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L688"
+          "locator": "L696"
         }
       ]
     },
@@ -7665,12 +8377,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L402"
+          "locator": "L406"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L818"
+          "locator": "L826"
         }
       ]
     },
@@ -7682,12 +8394,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L278"
+          "locator": "L282"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L694"
+          "locator": "L702"
         }
       ]
     },
@@ -7699,12 +8411,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L694"
+          "locator": "L702"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L819"
+          "locator": "L827"
         }
       ]
     },
@@ -7716,12 +8428,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L278"
+          "locator": "L282"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L403"
+          "locator": "L407"
         }
       ]
     },
@@ -7733,7 +8445,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -7745,7 +8457,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -7757,7 +8469,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -7769,7 +8481,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -7781,7 +8493,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L820"
+          "locator": "L828"
         }
       ]
     },
@@ -7793,7 +8505,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L404"
+          "locator": "L408"
         }
       ]
     },
@@ -7805,12 +8517,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L314"
+          "locator": "L318"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L730"
+          "locator": "L738"
         }
       ]
     },
@@ -7822,12 +8534,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L309"
+          "locator": "L313"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L725"
+          "locator": "L733"
         }
       ]
     },
@@ -7839,12 +8551,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L311"
+          "locator": "L315"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L727"
+          "locator": "L735"
         }
       ]
     },
@@ -7856,12 +8568,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L310"
+          "locator": "L314"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L726"
+          "locator": "L734"
         }
       ]
     },
@@ -7878,7 +8590,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L574"
+          "locator": "L578"
         }
       ]
     },
@@ -7900,12 +8612,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L439"
+          "locator": "L443"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L571"
+          "locator": "L575"
         }
       ]
     },
@@ -7922,7 +8634,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L575"
+          "locator": "L579"
         }
       ]
     },
@@ -7939,17 +8651,17 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L395"
+          "locator": "L399"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L570"
+          "locator": "L574"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L811"
+          "locator": "L819"
         }
       ]
     },
@@ -7966,7 +8678,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L573"
+          "locator": "L577"
         }
       ]
     },
@@ -7983,7 +8695,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L572"
+          "locator": "L576"
         }
       ]
     },
@@ -7995,7 +8707,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L395"
+          "locator": "L399"
         }
       ]
     },
@@ -8007,7 +8719,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_System_Map.md",
-          "locator": "L811"
+          "locator": "L819"
         }
       ]
     },
@@ -10054,12 +10766,80 @@
     {
       "from": "doc:01_sat_truth_readme",
       "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L193"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L94"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L193"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L94"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L194"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L95"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L194"
+        },
+        {
+          "source_type": "markdown",
+          "source_path": "01_Sat_Truth/README.md",
+          "locator": "L95"
+        }
+      ]
+    },
+    {
+      "from": "doc:01_sat_truth_readme",
+      "relation": "links_to",
       "to": "doc:01_sat_truth_applied_metaphysics_commentary_en",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L178"
+          "locator": "L183"
         },
         {
           "source_type": "markdown",
@@ -10076,7 +10856,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L178"
+          "locator": "L183"
         },
         {
           "source_type": "markdown",
@@ -10093,7 +10873,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L178"
+          "locator": "L183"
         },
         {
           "source_type": "markdown",
@@ -10110,7 +10890,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L178"
+          "locator": "L183"
         },
         {
           "source_type": "markdown",
@@ -10127,7 +10907,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L181"
+          "locator": "L186"
         },
         {
           "source_type": "markdown",
@@ -10144,7 +10924,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L181"
+          "locator": "L186"
         },
         {
           "source_type": "markdown",
@@ -10161,17 +10941,17 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L125"
+          "locator": "L130"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L182"
+          "locator": "L187"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L94"
+          "locator": "L99"
         }
       ]
     },
@@ -10183,7 +10963,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L182"
+          "locator": "L187"
         },
         {
           "source_type": "markdown",
@@ -10193,7 +10973,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L94"
+          "locator": "L99"
         }
       ]
     },
@@ -10205,7 +10985,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L171"
+          "locator": "L176"
         },
         {
           "source_type": "markdown",
@@ -10222,7 +11002,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L176"
+          "locator": "L181"
         },
         {
           "source_type": "markdown",
@@ -10239,7 +11019,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L173"
+          "locator": "L178"
         },
         {
           "source_type": "markdown",
@@ -10256,7 +11036,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L180"
+          "locator": "L185"
         },
         {
           "source_type": "markdown",
@@ -10273,7 +11053,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L180"
+          "locator": "L185"
         },
         {
           "source_type": "markdown",
@@ -10290,7 +11070,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L181"
+          "locator": "L186"
         },
         {
           "source_type": "markdown",
@@ -10307,7 +11087,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L181"
+          "locator": "L186"
         },
         {
           "source_type": "markdown",
@@ -10324,12 +11104,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L103"
+          "locator": "L108"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L190"
+          "locator": "L200"
         }
       ]
     },
@@ -10341,12 +11121,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L104"
+          "locator": "L109"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L191"
+          "locator": "L201"
         }
       ]
     },
@@ -10358,7 +11138,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L179"
+          "locator": "L184"
         },
         {
           "source_type": "markdown",
@@ -10375,7 +11155,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L179"
+          "locator": "L184"
         },
         {
           "source_type": "markdown",
@@ -10392,7 +11172,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L113"
+          "locator": "L118"
         }
       ]
     },
@@ -10404,12 +11184,12 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L105"
+          "locator": "L110"
         },
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L192"
+          "locator": "L202"
         }
       ]
     },
@@ -10421,7 +11201,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L113"
+          "locator": "L118"
         }
       ]
     },
@@ -10433,7 +11213,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L175"
+          "locator": "L180"
         },
         {
           "source_type": "markdown",
@@ -10450,7 +11230,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L177"
+          "locator": "L182"
         },
         {
           "source_type": "markdown",
@@ -10467,7 +11247,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L177"
+          "locator": "L182"
         },
         {
           "source_type": "markdown",
@@ -10484,7 +11264,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L175"
+          "locator": "L180"
         },
         {
           "source_type": "markdown",
@@ -10513,7 +11293,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L176"
+          "locator": "L181"
         },
         {
           "source_type": "markdown",
@@ -10530,7 +11310,7 @@
         {
           "source_type": "markdown",
           "source_path": "01_Sat_Truth/README.md",
-          "locator": "L174"
+          "locator": "L179"
         },
         {
           "source_type": "markdown",
@@ -35402,6 +36182,30 @@
     {
       "from": "doc:scientific_ontology_concept_network",
       "relation": "concept_network_reference",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "concept_network",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
+          "locator": "L810"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network",
+      "relation": "concept_network_reference",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "concept_network",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
+          "locator": "L811"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network",
+      "relation": "concept_network_reference",
       "to": "doc:00_overview_scientific_ontology_system_map",
       "provenance": [
         {
@@ -35429,7 +36233,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L942"
+          "locator": "L944"
         }
       ]
     },
@@ -35456,7 +36260,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L944"
+          "locator": "L946"
         }
       ]
     },
@@ -35500,7 +36304,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L947"
+          "locator": "L949"
         }
       ]
     },
@@ -35529,7 +36333,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L823"
+          "locator": "L825"
         }
       ]
     },
@@ -35645,12 +36449,12 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L810"
+          "locator": "L812"
         },
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L951"
+          "locator": "L953"
         }
       ]
     },
@@ -35662,7 +36466,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L811"
+          "locator": "L813"
         }
       ]
     },
@@ -35684,7 +36488,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L949"
+          "locator": "L951"
         }
       ]
     },
@@ -35708,12 +36512,12 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L812"
+          "locator": "L814"
         },
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L952"
+          "locator": "L954"
         }
       ]
     },
@@ -35737,12 +36541,12 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L816"
+          "locator": "L818"
         },
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L953"
+          "locator": "L955"
         }
       ]
     },
@@ -35771,7 +36575,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L954"
+          "locator": "L956"
         }
       ]
     },
@@ -35822,7 +36626,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L945"
+          "locator": "L947"
         }
       ]
     },
@@ -35839,7 +36643,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L943"
+          "locator": "L945"
         }
       ]
     },
@@ -35902,7 +36706,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L941"
+          "locator": "L943"
         }
       ]
     },
@@ -35936,7 +36740,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L946"
+          "locator": "L948"
         }
       ]
     },
@@ -35987,7 +36791,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L948"
+          "locator": "L950"
         }
       ]
     },
@@ -36004,12 +36808,12 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L822"
+          "locator": "L824"
         },
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L950"
+          "locator": "L952"
         }
       ]
     },
@@ -36026,7 +36830,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L824"
+          "locator": "L826"
         }
       ]
     },
@@ -36067,7 +36871,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L958"
+          "locator": "L960"
         }
       ]
     },
@@ -36084,7 +36888,7 @@
         {
           "source_type": "concept_network",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L940"
+          "locator": "L942"
         }
       ]
     },
@@ -36271,6 +37075,30 @@
     {
       "from": "doc:scientific_ontology_concept_network",
       "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
+          "locator": "L810"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_ja",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
+          "locator": "L811"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network",
+      "relation": "links_to",
       "to": "doc:00_overview_scientific_ontology_system_map",
       "provenance": [
         {
@@ -36298,7 +37126,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L942"
+          "locator": "L944"
         }
       ]
     },
@@ -36325,7 +37153,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L944"
+          "locator": "L946"
         }
       ]
     },
@@ -36369,7 +37197,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L947"
+          "locator": "L949"
         }
       ]
     },
@@ -36398,7 +37226,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L823"
+          "locator": "L825"
         }
       ]
     },
@@ -36514,12 +37342,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L810"
+          "locator": "L812"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L951"
+          "locator": "L953"
         }
       ]
     },
@@ -36531,7 +37359,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L811"
+          "locator": "L813"
         }
       ]
     },
@@ -36553,7 +37381,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L949"
+          "locator": "L951"
         }
       ]
     },
@@ -36577,12 +37405,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L812"
+          "locator": "L814"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L952"
+          "locator": "L954"
         }
       ]
     },
@@ -36606,12 +37434,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L816"
+          "locator": "L818"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L953"
+          "locator": "L955"
         }
       ]
     },
@@ -36640,7 +37468,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L954"
+          "locator": "L956"
         }
       ]
     },
@@ -36691,7 +37519,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L945"
+          "locator": "L947"
         }
       ]
     },
@@ -36708,7 +37536,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L943"
+          "locator": "L945"
         }
       ]
     },
@@ -36771,7 +37599,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L941"
+          "locator": "L943"
         }
       ]
     },
@@ -36805,7 +37633,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L946"
+          "locator": "L948"
         }
       ]
     },
@@ -36856,7 +37684,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L948"
+          "locator": "L950"
         }
       ]
     },
@@ -36873,12 +37701,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L822"
+          "locator": "L824"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L950"
+          "locator": "L952"
         }
       ]
     },
@@ -36895,7 +37723,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L824"
+          "locator": "L826"
         }
       ]
     },
@@ -36936,7 +37764,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L958"
+          "locator": "L960"
         }
       ]
     },
@@ -36953,7 +37781,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.ja.md",
-          "locator": "L940"
+          "locator": "L942"
         }
       ]
     },
@@ -37159,12 +37987,36 @@
     {
       "from": "doc:scientific_ontology_concept_network_en",
       "relation": "links_to",
+      "to": "doc:00_overview_introduction_to_the_three_audits_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
+          "locator": "L809"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network_en",
+      "relation": "links_to",
+      "to": "doc:00_overview_number_and_nature_en",
+      "provenance": [
+        {
+          "source_type": "markdown",
+          "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
+          "locator": "L810"
+        }
+      ]
+    },
+    {
+      "from": "doc:scientific_ontology_concept_network_en",
+      "relation": "links_to",
       "to": "doc:00_overview_scientific_ontology_operational_outline_en",
       "provenance": [
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L936"
+          "locator": "L938"
         }
       ]
     },
@@ -37203,7 +38055,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L940"
+          "locator": "L942"
         }
       ]
     },
@@ -37249,7 +38101,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L822"
+          "locator": "L824"
         }
       ]
     },
@@ -37365,12 +38217,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L809"
+          "locator": "L811"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L947"
+          "locator": "L949"
         }
       ]
     },
@@ -37382,7 +38234,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L810"
+          "locator": "L812"
         }
       ]
     },
@@ -37404,7 +38256,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L945"
+          "locator": "L947"
         }
       ]
     },
@@ -37428,12 +38280,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L811"
+          "locator": "L813"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L948"
+          "locator": "L950"
         }
       ]
     },
@@ -37457,12 +38309,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L815"
+          "locator": "L817"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L949"
+          "locator": "L951"
         }
       ]
     },
@@ -37491,7 +38343,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L950"
+          "locator": "L952"
         }
       ]
     },
@@ -37542,7 +38394,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L941"
+          "locator": "L943"
         }
       ]
     },
@@ -37559,7 +38411,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L939"
+          "locator": "L941"
         }
       ]
     },
@@ -37620,7 +38472,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L943"
+          "locator": "L945"
         }
       ]
     },
@@ -37637,7 +38489,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L937"
+          "locator": "L939"
         }
       ]
     },
@@ -37671,7 +38523,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L942"
+          "locator": "L944"
         }
       ]
     },
@@ -37722,7 +38574,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L944"
+          "locator": "L946"
         }
       ]
     },
@@ -37744,12 +38596,12 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L821"
+          "locator": "L823"
         },
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L946"
+          "locator": "L948"
         }
       ]
     },
@@ -37766,7 +38618,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L823"
+          "locator": "L825"
         }
       ]
     },
@@ -37829,7 +38681,7 @@
         {
           "source_type": "markdown",
           "source_path": "00_Overview/Scientific_Ontology_Concept_Network.en.md",
-          "locator": "L938"
+          "locator": "L940"
         }
       ]
     },

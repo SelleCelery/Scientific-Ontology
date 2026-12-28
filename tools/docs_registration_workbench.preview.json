@@ -3,15 +3,15 @@
     "schema_version": "0.3",
     "source": {
       "manifest_path": "tools/docs_manifest.yml",
-      "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
+      "manifest_sha256": "6b4823c137d73f05517ce1753e2e2831b19c3838b9f63579d7f5f7513bd0ad28",
       "graph_path": "tools/docs_graph.json",
-      "graph_sha256": "50f19fcddd25b301d07396cd274fa79181e2946e720e086e832735bc9f9f1b8b",
+      "graph_sha256": "d8ac9287db16391c4bbf0c8026cf17b28dc0d2fc252b2711cabf7a4bb631bd5f",
       "revision_proposals_path": "tools/docs_revision_proposals.yml",
       "revision_proposals_sha256": "e3854091b43f8f84de454861a30c69a6a10185d87652f6a905c5f3d166e3d564",
       "preview_contract": "manifest-backed Developer read model; browser writes no canonical YAML"
     },
     "summary": {
-      "provisional_documents": 173,
+      "provisional_documents": 177,
       "registered_documents": 30,
       "registered_revision_proposals": 28
     },
@@ -238,6 +238,156 @@
         }
       },
       {
+        "path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+        "doc_id": "00_overview_introduction_to_the_three_audits_en",
+        "baseline": {
+          "path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+          "doc_id": "00_overview_introduction_to_the_three_audits_en",
+          "document_type": "assertion_document",
+          "title_ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+          "title_en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems",
+          "layer": "00_Overview",
+          "status": "Introduction",
+          "scope": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+          "public_profile": "P1-P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+          "role_en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "00_Overview/三監査入門.ja.md",
+            "coverage": "full",
+            "authoritative_path": "00_Overview/三監査入門.ja.md"
+          },
+          "document_role": "methodological_governance",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "audit",
+              "commensuration",
+              "formation",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "三監査",
+                "αβγ監査",
+                "個性の圧縮",
+                "文書登録"
+              ],
+              "en": [
+                "Three Audits",
+                "alpha beta gamma audits",
+                "compression of individuality",
+                "document registration"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "三監査とは何か",
+                "知識体系をどう監査するか",
+                "評価による個性の圧縮をどう考えるか"
+              ],
+              "en": [
+                "What are the Three Audits?",
+                "How can knowledge systems be audited?",
+                "How can evaluation compress individuality?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "paired",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "00_Overview/Number_and_Nature.en.md",
+        "doc_id": "00_overview_number_and_nature_en",
+        "baseline": {
+          "path": "00_Overview/Number_and_Nature.en.md",
+          "doc_id": "00_overview_number_and_nature_en",
+          "document_type": "research_note",
+          "title_ja": "数と自然――関係の発掘史",
+          "title_en": "Number and Nature — A History of Unearthing Relations",
+          "layer": "00_Overview",
+          "status": "Research note",
+          "scope": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+          "public_profile": "P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+          "role_en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits.",
+          "language_relation": {
+            "language": "en",
+            "role": "commensuration",
+            "counterpart_path": "00_Overview/数と自然_関係の発掘史.ja.md",
+            "coverage": "full",
+            "authoritative_path": "00_Overview/数と自然_関係の発掘史.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "commensuration_only",
+            "review_state": "unreviewed"
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "science",
+              "formation",
+              "commensuration",
+              "logical_depth"
+            ],
+            "aliases": {
+              "ja": [
+                "数と自然",
+                "関係の発掘史",
+                "素なる形成",
+                "法と術",
+                "ゼロの逆像"
+              ],
+              "en": [
+                "Number and Nature",
+                "Unearthing Relations",
+                "prime formation",
+                "law and technique",
+                "preimage of zero"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "数と自然の関係とは何か",
+                "関係の成立と計量をどう区別するか",
+                "法と術は何を保存するか"
+              ],
+              "en": [
+                "What is the relation between number and nature?",
+                "How do the formation and measurement of relations differ?",
+                "What do law and technique preserve?"
+              ]
+            },
+            "entry_level": "advanced",
+            "searchable": true,
+            "visibility": "paired",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
         "path": "00_Overview/Physics_Correspondence_Policy.en.md",
         "doc_id": "physics_correspondence_policy_en",
         "baseline": {
@@ -380,12 +530,12 @@
           "title_en": "Overview",
           "layer": "00_Overview",
           "status": "README",
-          "scope": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence",
+          "scope": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence / cross-cutting audit methodology and foundational mathematical research",
           "public_profile": "P0-P1",
           "state": "public",
           "registration_state": "provisional",
-          "role_ja": "公開体系の全体像、概念配置、主張管理、物理対応へ案内するOverview層の入口",
-          "role_en": "Entry point to the Overview layer for system orientation, concept placement, claim control, and physics correspondence",
+          "role_ja": "公開体系の全体像、概念配置、主張管理、物理対応、横断的監査方法論と数学的基礎研究へ案内するOverview層の入口",
+          "role_en": "Entry point to the Overview layer for system orientation, concept placement, claim control, physics correspondence, cross-cutting audit methodology, and foundational mathematical research",
           "language_relation": {
             "language": "ja+en",
             "role": "integrated_japanese_authoritative",
@@ -614,6 +764,164 @@
               ]
             },
             "entry_level": "intermediate",
+            "searchable": true,
+            "visibility": "paired",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "00_Overview/三監査入門.ja.md",
+        "doc_id": "00_overview_introduction_to_the_three_audits_ja",
+        "baseline": {
+          "path": "00_Overview/三監査入門.ja.md",
+          "doc_id": "00_overview_introduction_to_the_three_audits_ja",
+          "document_type": "assertion_document",
+          "title_ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+          "title_en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems",
+          "layer": "00_Overview",
+          "status": "Introduction",
+          "scope": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+          "public_profile": "P1-P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+          "role_en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+            "coverage": "full",
+            "authoritative_path": "00_Overview/三監査入門.ja.md"
+          },
+          "document_role": "methodological_governance",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed",
+            "protocol": {
+              "id": "claim-classification-pilot",
+              "revision": "2026-08-23-b"
+            }
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "audit",
+              "commensuration",
+              "formation",
+              "network"
+            ],
+            "aliases": {
+              "ja": [
+                "三監査",
+                "αβγ監査",
+                "個性の圧縮",
+                "文書登録"
+              ],
+              "en": [
+                "Three Audits",
+                "alpha beta gamma audits",
+                "compression of individuality",
+                "document registration"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "三監査とは何か",
+                "知識体系をどう監査するか",
+                "評価による個性の圧縮をどう考えるか"
+              ],
+              "en": [
+                "What are the Three Audits?",
+                "How can knowledge systems be audited?",
+                "How can evaluation compress individuality?"
+              ]
+            },
+            "entry_level": "foundation",
+            "searchable": true,
+            "visibility": "paired",
+            "primary_question": {
+              "ja": null,
+              "en": null
+            }
+          }
+        }
+      },
+      {
+        "path": "00_Overview/数と自然_関係の発掘史.ja.md",
+        "doc_id": "00_overview_number_and_nature_ja",
+        "baseline": {
+          "path": "00_Overview/数と自然_関係の発掘史.ja.md",
+          "doc_id": "00_overview_number_and_nature_ja",
+          "document_type": "research_note",
+          "title_ja": "数と自然――関係の発掘史",
+          "title_en": "Number and Nature — A History of Unearthing Relations",
+          "layer": "00_Overview",
+          "status": "Research note",
+          "scope": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+          "public_profile": "P2",
+          "state": "public",
+          "registration_state": "provisional",
+          "role_ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+          "role_en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits.",
+          "language_relation": {
+            "language": "ja",
+            "role": "authoritative",
+            "counterpart_path": "00_Overview/Number_and_Nature.en.md",
+            "coverage": "full",
+            "authoritative_path": "00_Overview/数と自然_関係の発掘史.ja.md"
+          },
+          "document_role": "research_note",
+          "catalog_document": true,
+          "assessment": {
+            "applicability": "current_claim",
+            "review_state": "unreviewed",
+            "protocol": {
+              "id": "claim-classification-pilot",
+              "revision": "2026-08-23-b"
+            }
+          },
+          "discovery": {
+            "topics": [
+              "overview",
+              "science",
+              "formation",
+              "commensuration",
+              "logical_depth"
+            ],
+            "aliases": {
+              "ja": [
+                "数と自然",
+                "関係の発掘史",
+                "素なる形成",
+                "法と術",
+                "ゼロの逆像"
+              ],
+              "en": [
+                "Number and Nature",
+                "Unearthing Relations",
+                "prime formation",
+                "law and technique",
+                "preimage of zero"
+              ]
+            },
+            "reader_questions": {
+              "ja": [
+                "数と自然の関係とは何か",
+                "関係の成立と計量をどう区別するか",
+                "法と術は何を保存するか"
+              ],
+              "en": [
+                "What is the relation between number and nature?",
+                "How do the formation and measurement of relations differ?",
+                "What do law and technique preserve?"
+              ]
+            },
+            "entry_level": "advanced",
             "searchable": true,
             "visibility": "paired",
             "primary_question": {

@@ -807,6 +807,8 @@ AMPとITSは、境界実在論が留保した先を、あえて記述する非�
 
 ### 判断・監査・正しさから入る
 
+- [三監査入門](./三監査入門.ja.md)：定性的な監査方法と研究上の返路。
+- [数と自然――関係の発掘史](./数と自然_関係の発掘史.ja.md)：計量・通約・法と術の数学的基礎研究。
 - [`SO再帰的哲学研究`](../04_Applications/SO_Reflexive_Philosophical_Research/README.md)
 - [`判断透明性トポロジー`](../04_Applications/SO_Reflexive_Philosophical_Research/volumes/Volume_01_DeRegistry_to_Judgment_Transparency/03_JUDGMENT_TRANSPARENCY_TOPOLOGY.ja.md)
 - [`Correctness, Logic, and Structural Studies`](../05_Research_Notes/Metaphysical_Approach/README.md)

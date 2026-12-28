@@ -13,6 +13,8 @@
 
 `00_Overview`は、存在境界論の公開体系を読むための上位案内層である。個別理論を最初から展開するのではなく、概念と文書の接続、リポジトリ構造、研究動態、主張強度、物理近接語彙の接続条件を示す。
 
+v5.2.1では、特定の層に限定されない監査方法論と独立した数学的基礎研究を横断的な読解入口として併録する。これはv6移行期の公開配置であり、恒久的な理論分類や定義所有責任の変更ではない。
+
 この層は単なる事務的メタ層ではない。基礎概念が、境界認識批判、認識生成、認識運用、応用、返送へどう展開するかを示す読解面である。
 
 研究目的・概念関係・ファイル配置は同じ地図ではない。Concept Networkは概念と読解経路、System Mapは現行の配置と各層の責務、著者の研究姿勢と公開宣言は記述の動機と公開上の責任を案内する。今回の生成・分析の二経路とその接触面は[01のREADME](../01_Sat_Truth/README.md)から辿る。
@@ -31,7 +33,9 @@
   ├─ System Map
   ├─ Truth Management / Boundary PDCA
   ├─ Claim Strength Control
-  └─ Physics Correspondence Policy
+  ├─ Physics Correspondence Policy
+  ├─ Introduction to the Three Audits
+  └─ Number and Nature
   ↓
 01–03 中核三層
   ↓
@@ -57,6 +61,7 @@
 - 研究動態と目的循環
 - 主張強度・公開層の管理
 - 物理近接語彙の公開条件
+- 三監査の定性的運用と、関係・操作・通約に関する横断的な数学的基礎研究
 
 含まないもの：
 
@@ -88,6 +93,12 @@
 7. [`Physics_Correspondence_Policy.ja.md`](./Physics_Correspondence_Policy.ja.md) / [`en`](./Physics_Correspondence_Policy.en.md)
    物理近接語彙と標準物理学の非同一性、強い仮説の配置条件。
 
+8. [三監査入門](./三監査入門.ja.md) / [en](./Introduction_to_the_Three_Audits.en.md)
+   知識体系の成立・展開・接触と返路を監査する方法論。既存の監査計算・定義所有を置き換えない。
+
+9. [数と自然――関係の発掘史](./数と自然_関係の発掘史.ja.md) / [en](./Number_and_Nature.en.md)
+   素なる形成、法と術、通約、符号化、自然への返路を追う独立した基礎研究書。三監査の数学的な接触先を含むが、一般的な定量化の完成を主張しない。
+
 ## 5. Maintenance Notes / 運用メモ
 
 応用、反例、通約残差、実装結果は、Concept Network、Roadmap、主張強度表、または個別の公開定義所有文書へ返送する。
@@ -105,6 +116,8 @@
 
 `00_Overview` is the upper orientation layer for reading the public system of Scientific Ontology. Rather than developing each theory from the beginning, it shows concept-document relations, repository architecture, research dynamics, claim control, and the conditions for using physics-adjacent terminology.
 
+In v5.2.1, cross-cutting audit methodology and independent foundational mathematical research are included as reading entrances not confined to a single core layer. This is a public placement during the transition toward v6, not a permanent theoretical classification or a change in definition ownership.
+
 This is not merely an administrative metadata layer. It is a reading surface showing how foundational concepts extend through boundary epistemological critique, cognitive formation, cognitive operation, application, and return.
 
 Publication, commensuration, and terminology-collision governance belong to [`90_Repository_Governance`](../90_Repository_Governance/README.md).
@@ -121,7 +134,9 @@ Root README, Glossary, and Roadmap
   ├─ System Map
   ├─ Truth Management / Boundary PDCA
   ├─ Claim Strength Control
-  └─ Physics Correspondence Policy
+  ├─ Physics Correspondence Policy
+  ├─ Introduction to the Three Audits
+  └─ Number and Nature
   ↓
 Core layers 01–03
   ↓
@@ -142,7 +157,8 @@ Included:
 - repository system map;
 - research dynamics and purpose cycles;
 - claim-strength and publication-layer control;
-- public conditions for physics-adjacent vocabulary.
+- public conditions for physics-adjacent vocabulary;
+- qualitative use of the Three Audits and cross-cutting foundational mathematical research on relations, operations, and commensuration.
 
 Not included:
 
@@ -173,6 +189,12 @@ Not included:
 
 7. [`Physics_Correspondence_Policy.ja.md`](./Physics_Correspondence_Policy.ja.md) / [`en`](./Physics_Correspondence_Policy.en.md)
    Non-identity with standard physics and placement conditions for stronger hypotheses.
+
+8. [Introduction to the Three Audits](./Introduction_to_the_Three_Audits.en.md) / [JA](./三監査入門.ja.md)
+   Methodology for auditing the establishment, development, contact, and return paths of knowledge systems. It does not replace existing audit computations or definition ownership.
+
+9. [Number and Nature — A History of Unearthing Relations](./Number_and_Nature.en.md) / [JA](./数と自然_関係の発掘史.ja.md)
+   Independent foundational research tracing prime formation, law and technique, commensuration, encoding, and return to nature. It provides mathematical points of contact for the Three Audits without claiming a completed general quantification.
 
 ## 4. Return and Maintenance
 

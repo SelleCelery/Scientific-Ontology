@@ -2,7 +2,7 @@
   "schema_version": "0.2",
   "search_spec_version": "0.2",
   "source": {
-    "manifest_sha256": "167218caec77b80c1a88877cef19df0ef0cf2d9109f9a8acb2db5251bd5411cf",
+    "manifest_sha256": "6b4823c137d73f05517ce1753e2e2831b19c3838b9f63579d7f5f7513bd0ad28",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "coverage": "role-aware-current-inventory",
     "visibility_profile": "public"
@@ -865,6 +865,1238 @@
       }
     },
     {
+      "id": "00_overview_introduction_to_the_three_audits_en",
+      "id_source": "explicit",
+      "path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+      "title": {
+        "ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+        "en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems"
+      },
+      "layer": "00_Overview",
+      "document_type": "assertion_document",
+      "status": "Introduction",
+      "state": "public",
+      "registration_state": "provisional",
+      "scope": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+      "role": {
+        "ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+        "en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership."
+      },
+      "language_relation": {
+        "language": "en",
+        "role": "commensuration",
+        "counterpart_path": "00_Overview/三監査入門.ja.md",
+        "coverage": "full",
+        "authoritative_path": "00_Overview/三監査入門.ja.md"
+      },
+      "document_role": "methodological_governance",
+      "assessment_summary": {
+        "status": "unreviewed",
+        "applicability": "commensuration_only",
+        "unresolved": []
+      },
+      "artifact_relations": [],
+      "discovery": {
+        "topics": [
+          "overview",
+          "audit",
+          "commensuration",
+          "formation",
+          "network"
+        ],
+        "searchable": true,
+        "visibility": "paired",
+        "aliases": {
+          "ja": [
+            "三監査",
+            "αβγ監査",
+            "個性の圧縮",
+            "文書登録"
+          ],
+          "en": [
+            "Three Audits",
+            "alpha beta gamma audits",
+            "compression of individuality",
+            "document registration"
+          ]
+        },
+        "reader_questions": {
+          "ja": [
+            "三監査とは何か",
+            "知識体系をどう監査するか",
+            "評価による個性の圧縮をどう考えるか"
+          ],
+          "en": [
+            "What are the Three Audits?",
+            "How can knowledge systems be audited?",
+            "How can evaluation compress individuality?"
+          ]
+        },
+        "entry_level": "foundation"
+      },
+      "concepts": {
+        "owned": [],
+        "imports": [],
+        "exports": []
+      },
+      "relations": {
+        "related": [],
+        "tests": [],
+        "returns_to": [],
+        "delegates": []
+      },
+      "search_fields": {
+        "title": [
+          {
+            "lang": "ja",
+            "text": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+            "normalized": "三監査入門 知識体系を形成し 展開し 他の体系と接続する",
+            "compact": "三監査入門知識体系を形成し展開し他の体系と接続する"
+          },
+          {
+            "lang": "en",
+            "text": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems",
+            "normalized": "introduction to the three audits forming developing and connecting knowledge systems",
+            "compact": "introductiontothethreeauditsformingdevelopingandconnectingknowledgesystems"
+          }
+        ],
+        "owned_concept": [],
+        "aliases": [
+          {
+            "lang": "ja",
+            "text": "三監査",
+            "normalized": "三監査",
+            "compact": "三監査"
+          },
+          {
+            "lang": "ja",
+            "text": "αβγ監査",
+            "normalized": "αβγ監査",
+            "compact": "αβγ監査"
+          },
+          {
+            "lang": "ja",
+            "text": "個性の圧縮",
+            "normalized": "個性の圧縮",
+            "compact": "個性の圧縮"
+          },
+          {
+            "lang": "ja",
+            "text": "文書登録",
+            "normalized": "文書登録",
+            "compact": "文書登録"
+          },
+          {
+            "lang": "en",
+            "text": "Three Audits",
+            "normalized": "three audits",
+            "compact": "threeaudits"
+          },
+          {
+            "lang": "en",
+            "text": "alpha beta gamma audits",
+            "normalized": "alpha beta gamma audits",
+            "compact": "alphabetagammaaudits"
+          },
+          {
+            "lang": "en",
+            "text": "compression of individuality",
+            "normalized": "compression of individuality",
+            "compact": "compressionofindividuality"
+          },
+          {
+            "lang": "en",
+            "text": "document registration",
+            "normalized": "document registration",
+            "compact": "documentregistration"
+          }
+        ],
+        "topics": [
+          {
+            "lang": "und",
+            "text": "overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "ja",
+            "text": "全体像",
+            "normalized": "全体像",
+            "compact": "全体像"
+          },
+          {
+            "lang": "en",
+            "text": "Overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "und",
+            "text": "audit",
+            "normalized": "audit",
+            "compact": "audit"
+          },
+          {
+            "lang": "ja",
+            "text": "監査",
+            "normalized": "監査",
+            "compact": "監査"
+          },
+          {
+            "lang": "en",
+            "text": "Audit",
+            "normalized": "audit",
+            "compact": "audit"
+          },
+          {
+            "lang": "und",
+            "text": "commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "ja",
+            "text": "通約",
+            "normalized": "通約",
+            "compact": "通約"
+          },
+          {
+            "lang": "en",
+            "text": "Commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "und",
+            "text": "formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "ja",
+            "text": "形成",
+            "normalized": "形成",
+            "compact": "形成"
+          },
+          {
+            "lang": "en",
+            "text": "Formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "und",
+            "text": "network",
+            "normalized": "network",
+            "compact": "network"
+          },
+          {
+            "lang": "ja",
+            "text": "ネットワーク",
+            "normalized": "ネットワーク",
+            "compact": "ネットワーク"
+          },
+          {
+            "lang": "en",
+            "text": "Network",
+            "normalized": "network",
+            "compact": "network"
+          }
+        ],
+        "reader_questions": [
+          {
+            "lang": "ja",
+            "text": "三監査とは何か",
+            "normalized": "三監査とは何か",
+            "compact": "三監査とは何か"
+          },
+          {
+            "lang": "ja",
+            "text": "知識体系をどう監査するか",
+            "normalized": "知識体系をどう監査するか",
+            "compact": "知識体系をどう監査するか"
+          },
+          {
+            "lang": "ja",
+            "text": "評価による個性の圧縮をどう考えるか",
+            "normalized": "評価による個性の圧縮をどう考えるか",
+            "compact": "評価による個性の圧縮をどう考えるか"
+          },
+          {
+            "lang": "en",
+            "text": "What are the Three Audits?",
+            "normalized": "what are the three audits",
+            "compact": "whatarethethreeaudits"
+          },
+          {
+            "lang": "en",
+            "text": "How can knowledge systems be audited?",
+            "normalized": "how can knowledge systems be audited",
+            "compact": "howcanknowledgesystemsbeaudited"
+          },
+          {
+            "lang": "en",
+            "text": "How can evaluation compress individuality?",
+            "normalized": "how can evaluation compress individuality",
+            "compact": "howcanevaluationcompressindividuality"
+          }
+        ],
+        "role": [
+          {
+            "lang": "ja",
+            "text": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+            "normalized": "知識体系の成立 展開 接触を定性的に監査する方法論 既存計算や定義所有を変更しない",
+            "compact": "知識体系の成立展開接触を定性的に監査する方法論既存計算や定義所有を変更しない"
+          },
+          {
+            "lang": "en",
+            "text": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership.",
+            "normalized": "qualitative methodology for auditing the establishment development and contact of knowledge systems without changing existing computations or definition ownership",
+            "compact": "qualitativemethodologyforauditingtheestablishmentdevelopmentandcontactofknowledgesystemswithoutchangingexistingcomputationsordefinitionownership"
+          }
+        ],
+        "scope": [
+          {
+            "lang": "und",
+            "text": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+            "normalized": "qualitative alpha beta gamma audit resource dynamics contact and exclusion alpha extraction registration cycle research toward quantification",
+            "compact": "qualitativealphabetagammaauditresourcedynamicscontactandexclusionalphaextractionregistrationcycleresearchtowardquantification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00_overview_introduction_to_the_three_audits_ja",
+      "id_source": "explicit",
+      "path": "00_Overview/三監査入門.ja.md",
+      "title": {
+        "ja": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+        "en": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems"
+      },
+      "layer": "00_Overview",
+      "document_type": "assertion_document",
+      "status": "Introduction",
+      "state": "public",
+      "registration_state": "provisional",
+      "scope": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+      "role": {
+        "ja": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+        "en": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership."
+      },
+      "language_relation": {
+        "language": "ja",
+        "role": "authoritative",
+        "counterpart_path": "00_Overview/Introduction_to_the_Three_Audits.en.md",
+        "coverage": "full",
+        "authoritative_path": "00_Overview/三監査入門.ja.md"
+      },
+      "document_role": "methodological_governance",
+      "assessment_summary": {
+        "status": "unreviewed",
+        "applicability": "current_claim",
+        "unresolved": []
+      },
+      "artifact_relations": [],
+      "discovery": {
+        "topics": [
+          "overview",
+          "audit",
+          "commensuration",
+          "formation",
+          "network"
+        ],
+        "searchable": true,
+        "visibility": "paired",
+        "aliases": {
+          "ja": [
+            "三監査",
+            "αβγ監査",
+            "個性の圧縮",
+            "文書登録"
+          ],
+          "en": [
+            "Three Audits",
+            "alpha beta gamma audits",
+            "compression of individuality",
+            "document registration"
+          ]
+        },
+        "reader_questions": {
+          "ja": [
+            "三監査とは何か",
+            "知識体系をどう監査するか",
+            "評価による個性の圧縮をどう考えるか"
+          ],
+          "en": [
+            "What are the Three Audits?",
+            "How can knowledge systems be audited?",
+            "How can evaluation compress individuality?"
+          ]
+        },
+        "entry_level": "foundation"
+      },
+      "concepts": {
+        "owned": [],
+        "imports": [],
+        "exports": []
+      },
+      "relations": {
+        "related": [],
+        "tests": [],
+        "returns_to": [],
+        "delegates": []
+      },
+      "search_fields": {
+        "title": [
+          {
+            "lang": "ja",
+            "text": "三監査入門――知識体系を形成し、展開し、他の体系と接続する",
+            "normalized": "三監査入門 知識体系を形成し 展開し 他の体系と接続する",
+            "compact": "三監査入門知識体系を形成し展開し他の体系と接続する"
+          },
+          {
+            "lang": "en",
+            "text": "Introduction to the Three Audits — Forming, Developing, and Connecting Knowledge Systems",
+            "normalized": "introduction to the three audits forming developing and connecting knowledge systems",
+            "compact": "introductiontothethreeauditsformingdevelopingandconnectingknowledgesystems"
+          }
+        ],
+        "owned_concept": [],
+        "aliases": [
+          {
+            "lang": "ja",
+            "text": "三監査",
+            "normalized": "三監査",
+            "compact": "三監査"
+          },
+          {
+            "lang": "ja",
+            "text": "αβγ監査",
+            "normalized": "αβγ監査",
+            "compact": "αβγ監査"
+          },
+          {
+            "lang": "ja",
+            "text": "個性の圧縮",
+            "normalized": "個性の圧縮",
+            "compact": "個性の圧縮"
+          },
+          {
+            "lang": "ja",
+            "text": "文書登録",
+            "normalized": "文書登録",
+            "compact": "文書登録"
+          },
+          {
+            "lang": "en",
+            "text": "Three Audits",
+            "normalized": "three audits",
+            "compact": "threeaudits"
+          },
+          {
+            "lang": "en",
+            "text": "alpha beta gamma audits",
+            "normalized": "alpha beta gamma audits",
+            "compact": "alphabetagammaaudits"
+          },
+          {
+            "lang": "en",
+            "text": "compression of individuality",
+            "normalized": "compression of individuality",
+            "compact": "compressionofindividuality"
+          },
+          {
+            "lang": "en",
+            "text": "document registration",
+            "normalized": "document registration",
+            "compact": "documentregistration"
+          }
+        ],
+        "topics": [
+          {
+            "lang": "und",
+            "text": "overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "ja",
+            "text": "全体像",
+            "normalized": "全体像",
+            "compact": "全体像"
+          },
+          {
+            "lang": "en",
+            "text": "Overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "und",
+            "text": "audit",
+            "normalized": "audit",
+            "compact": "audit"
+          },
+          {
+            "lang": "ja",
+            "text": "監査",
+            "normalized": "監査",
+            "compact": "監査"
+          },
+          {
+            "lang": "en",
+            "text": "Audit",
+            "normalized": "audit",
+            "compact": "audit"
+          },
+          {
+            "lang": "und",
+            "text": "commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "ja",
+            "text": "通約",
+            "normalized": "通約",
+            "compact": "通約"
+          },
+          {
+            "lang": "en",
+            "text": "Commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "und",
+            "text": "formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "ja",
+            "text": "形成",
+            "normalized": "形成",
+            "compact": "形成"
+          },
+          {
+            "lang": "en",
+            "text": "Formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "und",
+            "text": "network",
+            "normalized": "network",
+            "compact": "network"
+          },
+          {
+            "lang": "ja",
+            "text": "ネットワーク",
+            "normalized": "ネットワーク",
+            "compact": "ネットワーク"
+          },
+          {
+            "lang": "en",
+            "text": "Network",
+            "normalized": "network",
+            "compact": "network"
+          }
+        ],
+        "reader_questions": [
+          {
+            "lang": "ja",
+            "text": "三監査とは何か",
+            "normalized": "三監査とは何か",
+            "compact": "三監査とは何か"
+          },
+          {
+            "lang": "ja",
+            "text": "知識体系をどう監査するか",
+            "normalized": "知識体系をどう監査するか",
+            "compact": "知識体系をどう監査するか"
+          },
+          {
+            "lang": "ja",
+            "text": "評価による個性の圧縮をどう考えるか",
+            "normalized": "評価による個性の圧縮をどう考えるか",
+            "compact": "評価による個性の圧縮をどう考えるか"
+          },
+          {
+            "lang": "en",
+            "text": "What are the Three Audits?",
+            "normalized": "what are the three audits",
+            "compact": "whatarethethreeaudits"
+          },
+          {
+            "lang": "en",
+            "text": "How can knowledge systems be audited?",
+            "normalized": "how can knowledge systems be audited",
+            "compact": "howcanknowledgesystemsbeaudited"
+          },
+          {
+            "lang": "en",
+            "text": "How can evaluation compress individuality?",
+            "normalized": "how can evaluation compress individuality",
+            "compact": "howcanevaluationcompressindividuality"
+          }
+        ],
+        "role": [
+          {
+            "lang": "ja",
+            "text": "知識体系の成立・展開・接触を定性的に監査する方法論。既存計算や定義所有を変更しない。",
+            "normalized": "知識体系の成立 展開 接触を定性的に監査する方法論 既存計算や定義所有を変更しない",
+            "compact": "知識体系の成立展開接触を定性的に監査する方法論既存計算や定義所有を変更しない"
+          },
+          {
+            "lang": "en",
+            "text": "Qualitative methodology for auditing the establishment, development, and contact of knowledge systems without changing existing computations or definition ownership.",
+            "normalized": "qualitative methodology for auditing the establishment development and contact of knowledge systems without changing existing computations or definition ownership",
+            "compact": "qualitativemethodologyforauditingtheestablishmentdevelopmentandcontactofknowledgesystemswithoutchangingexistingcomputationsordefinitionownership"
+          }
+        ],
+        "scope": [
+          {
+            "lang": "und",
+            "text": "qualitative alpha beta gamma audit / resource dynamics / contact and exclusion / alpha extraction / registration cycle / research toward quantification",
+            "normalized": "qualitative alpha beta gamma audit resource dynamics contact and exclusion alpha extraction registration cycle research toward quantification",
+            "compact": "qualitativealphabetagammaauditresourcedynamicscontactandexclusionalphaextractionregistrationcycleresearchtowardquantification"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00_overview_number_and_nature_en",
+      "id_source": "explicit",
+      "path": "00_Overview/Number_and_Nature.en.md",
+      "title": {
+        "ja": "数と自然――関係の発掘史",
+        "en": "Number and Nature — A History of Unearthing Relations"
+      },
+      "layer": "00_Overview",
+      "document_type": "research_note",
+      "status": "Research note",
+      "state": "public",
+      "registration_state": "provisional",
+      "scope": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+      "role": {
+        "ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+        "en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits."
+      },
+      "language_relation": {
+        "language": "en",
+        "role": "commensuration",
+        "counterpart_path": "00_Overview/数と自然_関係の発掘史.ja.md",
+        "coverage": "full",
+        "authoritative_path": "00_Overview/数と自然_関係の発掘史.ja.md"
+      },
+      "document_role": "research_note",
+      "assessment_summary": {
+        "status": "unreviewed",
+        "applicability": "commensuration_only",
+        "unresolved": []
+      },
+      "artifact_relations": [],
+      "discovery": {
+        "topics": [
+          "overview",
+          "science",
+          "formation",
+          "commensuration",
+          "logical_depth"
+        ],
+        "searchable": true,
+        "visibility": "paired",
+        "aliases": {
+          "ja": [
+            "数と自然",
+            "関係の発掘史",
+            "素なる形成",
+            "法と術",
+            "ゼロの逆像"
+          ],
+          "en": [
+            "Number and Nature",
+            "Unearthing Relations",
+            "prime formation",
+            "law and technique",
+            "preimage of zero"
+          ]
+        },
+        "reader_questions": {
+          "ja": [
+            "数と自然の関係とは何か",
+            "関係の成立と計量をどう区別するか",
+            "法と術は何を保存するか"
+          ],
+          "en": [
+            "What is the relation between number and nature?",
+            "How do the formation and measurement of relations differ?",
+            "What do law and technique preserve?"
+          ]
+        },
+        "entry_level": "advanced"
+      },
+      "concepts": {
+        "owned": [],
+        "imports": [],
+        "exports": []
+      },
+      "relations": {
+        "related": [],
+        "tests": [],
+        "returns_to": [],
+        "delegates": []
+      },
+      "search_fields": {
+        "title": [
+          {
+            "lang": "ja",
+            "text": "数と自然――関係の発掘史",
+            "normalized": "数と自然 関係の発掘史",
+            "compact": "数と自然関係の発掘史"
+          },
+          {
+            "lang": "en",
+            "text": "Number and Nature — A History of Unearthing Relations",
+            "normalized": "number and nature a history of unearthing relations",
+            "compact": "numberandnatureahistoryofunearthingrelations"
+          }
+        ],
+        "owned_concept": [],
+        "aliases": [
+          {
+            "lang": "ja",
+            "text": "数と自然",
+            "normalized": "数と自然",
+            "compact": "数と自然"
+          },
+          {
+            "lang": "ja",
+            "text": "関係の発掘史",
+            "normalized": "関係の発掘史",
+            "compact": "関係の発掘史"
+          },
+          {
+            "lang": "ja",
+            "text": "素なる形成",
+            "normalized": "素なる形成",
+            "compact": "素なる形成"
+          },
+          {
+            "lang": "ja",
+            "text": "法と術",
+            "normalized": "法と術",
+            "compact": "法と術"
+          },
+          {
+            "lang": "ja",
+            "text": "ゼロの逆像",
+            "normalized": "ゼロの逆像",
+            "compact": "ゼロの逆像"
+          },
+          {
+            "lang": "en",
+            "text": "Number and Nature",
+            "normalized": "number and nature",
+            "compact": "numberandnature"
+          },
+          {
+            "lang": "en",
+            "text": "Unearthing Relations",
+            "normalized": "unearthing relations",
+            "compact": "unearthingrelations"
+          },
+          {
+            "lang": "en",
+            "text": "prime formation",
+            "normalized": "prime formation",
+            "compact": "primeformation"
+          },
+          {
+            "lang": "en",
+            "text": "law and technique",
+            "normalized": "law and technique",
+            "compact": "lawandtechnique"
+          },
+          {
+            "lang": "en",
+            "text": "preimage of zero",
+            "normalized": "preimage of zero",
+            "compact": "preimageofzero"
+          }
+        ],
+        "topics": [
+          {
+            "lang": "und",
+            "text": "overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "ja",
+            "text": "全体像",
+            "normalized": "全体像",
+            "compact": "全体像"
+          },
+          {
+            "lang": "en",
+            "text": "Overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "und",
+            "text": "science",
+            "normalized": "science",
+            "compact": "science"
+          },
+          {
+            "lang": "ja",
+            "text": "科学",
+            "normalized": "科学",
+            "compact": "科学"
+          },
+          {
+            "lang": "en",
+            "text": "Science",
+            "normalized": "science",
+            "compact": "science"
+          },
+          {
+            "lang": "und",
+            "text": "formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "ja",
+            "text": "形成",
+            "normalized": "形成",
+            "compact": "形成"
+          },
+          {
+            "lang": "en",
+            "text": "Formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "und",
+            "text": "commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "ja",
+            "text": "通約",
+            "normalized": "通約",
+            "compact": "通約"
+          },
+          {
+            "lang": "en",
+            "text": "Commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "und",
+            "text": "logical_depth",
+            "normalized": "logical depth",
+            "compact": "logicaldepth"
+          },
+          {
+            "lang": "ja",
+            "text": "論理-深度",
+            "normalized": "論理 深度",
+            "compact": "論理深度"
+          },
+          {
+            "lang": "en",
+            "text": "Logical depth",
+            "normalized": "logical depth",
+            "compact": "logicaldepth"
+          }
+        ],
+        "reader_questions": [
+          {
+            "lang": "ja",
+            "text": "数と自然の関係とは何か",
+            "normalized": "数と自然の関係とは何か",
+            "compact": "数と自然の関係とは何か"
+          },
+          {
+            "lang": "ja",
+            "text": "関係の成立と計量をどう区別するか",
+            "normalized": "関係の成立と計量をどう区別するか",
+            "compact": "関係の成立と計量をどう区別するか"
+          },
+          {
+            "lang": "ja",
+            "text": "法と術は何を保存するか",
+            "normalized": "法と術は何を保存するか",
+            "compact": "法と術は何を保存するか"
+          },
+          {
+            "lang": "en",
+            "text": "What is the relation between number and nature?",
+            "normalized": "what is the relation between number and nature",
+            "compact": "whatistherelationbetweennumberandnature"
+          },
+          {
+            "lang": "en",
+            "text": "How do the formation and measurement of relations differ?",
+            "normalized": "how do the formation and measurement of relations differ",
+            "compact": "howdotheformationandmeasurementofrelationsdiffer"
+          },
+          {
+            "lang": "en",
+            "text": "What do law and technique preserve?",
+            "normalized": "what do law and technique preserve",
+            "compact": "whatdolawandtechniquepreserve"
+          }
+        ],
+        "role": [
+          {
+            "lang": "ja",
+            "text": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+            "normalized": "関係 操作 通約の成立条件を探る独立した数学的基礎研究書 三監査の定式化への接触先を含む",
+            "compact": "関係操作通約の成立条件を探る独立した数学的基礎研究書三監査の定式化への接触先を含む"
+          },
+          {
+            "lang": "en",
+            "text": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits.",
+            "normalized": "independent foundational mathematical research on conditions of relations operations and commensuration including points of contact for formalizing the three audits",
+            "compact": "independentfoundationalmathematicalresearchonconditionsofrelationsoperationsandcommensurationincludingpointsofcontactforformalizingthethreeaudits"
+          }
+        ],
+        "scope": [
+          {
+            "lang": "und",
+            "text": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+            "normalized": "formation of relations geometry and arithmetic prime formation law and technique encoding commensuration logical planes return to nature",
+            "compact": "formationofrelationsgeometryandarithmeticprimeformationlawandtechniqueencodingcommensurationlogicalplanesreturntonature"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00_overview_number_and_nature_ja",
+      "id_source": "explicit",
+      "path": "00_Overview/数と自然_関係の発掘史.ja.md",
+      "title": {
+        "ja": "数と自然――関係の発掘史",
+        "en": "Number and Nature — A History of Unearthing Relations"
+      },
+      "layer": "00_Overview",
+      "document_type": "research_note",
+      "status": "Research note",
+      "state": "public",
+      "registration_state": "provisional",
+      "scope": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+      "role": {
+        "ja": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+        "en": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits."
+      },
+      "language_relation": {
+        "language": "ja",
+        "role": "authoritative",
+        "counterpart_path": "00_Overview/Number_and_Nature.en.md",
+        "coverage": "full",
+        "authoritative_path": "00_Overview/数と自然_関係の発掘史.ja.md"
+      },
+      "document_role": "research_note",
+      "assessment_summary": {
+        "status": "unreviewed",
+        "applicability": "current_claim",
+        "unresolved": []
+      },
+      "artifact_relations": [],
+      "discovery": {
+        "topics": [
+          "overview",
+          "science",
+          "formation",
+          "commensuration",
+          "logical_depth"
+        ],
+        "searchable": true,
+        "visibility": "paired",
+        "aliases": {
+          "ja": [
+            "数と自然",
+            "関係の発掘史",
+            "素なる形成",
+            "法と術",
+            "ゼロの逆像"
+          ],
+          "en": [
+            "Number and Nature",
+            "Unearthing Relations",
+            "prime formation",
+            "law and technique",
+            "preimage of zero"
+          ]
+        },
+        "reader_questions": {
+          "ja": [
+            "数と自然の関係とは何か",
+            "関係の成立と計量をどう区別するか",
+            "法と術は何を保存するか"
+          ],
+          "en": [
+            "What is the relation between number and nature?",
+            "How do the formation and measurement of relations differ?",
+            "What do law and technique preserve?"
+          ]
+        },
+        "entry_level": "advanced"
+      },
+      "concepts": {
+        "owned": [],
+        "imports": [],
+        "exports": []
+      },
+      "relations": {
+        "related": [],
+        "tests": [],
+        "returns_to": [],
+        "delegates": []
+      },
+      "search_fields": {
+        "title": [
+          {
+            "lang": "ja",
+            "text": "数と自然――関係の発掘史",
+            "normalized": "数と自然 関係の発掘史",
+            "compact": "数と自然関係の発掘史"
+          },
+          {
+            "lang": "en",
+            "text": "Number and Nature — A History of Unearthing Relations",
+            "normalized": "number and nature a history of unearthing relations",
+            "compact": "numberandnatureahistoryofunearthingrelations"
+          }
+        ],
+        "owned_concept": [],
+        "aliases": [
+          {
+            "lang": "ja",
+            "text": "数と自然",
+            "normalized": "数と自然",
+            "compact": "数と自然"
+          },
+          {
+            "lang": "ja",
+            "text": "関係の発掘史",
+            "normalized": "関係の発掘史",
+            "compact": "関係の発掘史"
+          },
+          {
+            "lang": "ja",
+            "text": "素なる形成",
+            "normalized": "素なる形成",
+            "compact": "素なる形成"
+          },
+          {
+            "lang": "ja",
+            "text": "法と術",
+            "normalized": "法と術",
+            "compact": "法と術"
+          },
+          {
+            "lang": "ja",
+            "text": "ゼロの逆像",
+            "normalized": "ゼロの逆像",
+            "compact": "ゼロの逆像"
+          },
+          {
+            "lang": "en",
+            "text": "Number and Nature",
+            "normalized": "number and nature",
+            "compact": "numberandnature"
+          },
+          {
+            "lang": "en",
+            "text": "Unearthing Relations",
+            "normalized": "unearthing relations",
+            "compact": "unearthingrelations"
+          },
+          {
+            "lang": "en",
+            "text": "prime formation",
+            "normalized": "prime formation",
+            "compact": "primeformation"
+          },
+          {
+            "lang": "en",
+            "text": "law and technique",
+            "normalized": "law and technique",
+            "compact": "lawandtechnique"
+          },
+          {
+            "lang": "en",
+            "text": "preimage of zero",
+            "normalized": "preimage of zero",
+            "compact": "preimageofzero"
+          }
+        ],
+        "topics": [
+          {
+            "lang": "und",
+            "text": "overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "ja",
+            "text": "全体像",
+            "normalized": "全体像",
+            "compact": "全体像"
+          },
+          {
+            "lang": "en",
+            "text": "Overview",
+            "normalized": "overview",
+            "compact": "overview"
+          },
+          {
+            "lang": "und",
+            "text": "science",
+            "normalized": "science",
+            "compact": "science"
+          },
+          {
+            "lang": "ja",
+            "text": "科学",
+            "normalized": "科学",
+            "compact": "科学"
+          },
+          {
+            "lang": "en",
+            "text": "Science",
+            "normalized": "science",
+            "compact": "science"
+          },
+          {
+            "lang": "und",
+            "text": "formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "ja",
+            "text": "形成",
+            "normalized": "形成",
+            "compact": "形成"
+          },
+          {
+            "lang": "en",
+            "text": "Formation",
+            "normalized": "formation",
+            "compact": "formation"
+          },
+          {
+            "lang": "und",
+            "text": "commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "ja",
+            "text": "通約",
+            "normalized": "通約",
+            "compact": "通約"
+          },
+          {
+            "lang": "en",
+            "text": "Commensuration",
+            "normalized": "commensuration",
+            "compact": "commensuration"
+          },
+          {
+            "lang": "und",
+            "text": "logical_depth",
+            "normalized": "logical depth",
+            "compact": "logicaldepth"
+          },
+          {
+            "lang": "ja",
+            "text": "論理-深度",
+            "normalized": "論理 深度",
+            "compact": "論理深度"
+          },
+          {
+            "lang": "en",
+            "text": "Logical depth",
+            "normalized": "logical depth",
+            "compact": "logicaldepth"
+          }
+        ],
+        "reader_questions": [
+          {
+            "lang": "ja",
+            "text": "数と自然の関係とは何か",
+            "normalized": "数と自然の関係とは何か",
+            "compact": "数と自然の関係とは何か"
+          },
+          {
+            "lang": "ja",
+            "text": "関係の成立と計量をどう区別するか",
+            "normalized": "関係の成立と計量をどう区別するか",
+            "compact": "関係の成立と計量をどう区別するか"
+          },
+          {
+            "lang": "ja",
+            "text": "法と術は何を保存するか",
+            "normalized": "法と術は何を保存するか",
+            "compact": "法と術は何を保存するか"
+          },
+          {
+            "lang": "en",
+            "text": "What is the relation between number and nature?",
+            "normalized": "what is the relation between number and nature",
+            "compact": "whatistherelationbetweennumberandnature"
+          },
+          {
+            "lang": "en",
+            "text": "How do the formation and measurement of relations differ?",
+            "normalized": "how do the formation and measurement of relations differ",
+            "compact": "howdotheformationandmeasurementofrelationsdiffer"
+          },
+          {
+            "lang": "en",
+            "text": "What do law and technique preserve?",
+            "normalized": "what do law and technique preserve",
+            "compact": "whatdolawandtechniquepreserve"
+          }
+        ],
+        "role": [
+          {
+            "lang": "ja",
+            "text": "関係・操作・通約の成立条件を探る独立した数学的基礎研究書。三監査の定式化への接触先を含む。",
+            "normalized": "関係 操作 通約の成立条件を探る独立した数学的基礎研究書 三監査の定式化への接触先を含む",
+            "compact": "関係操作通約の成立条件を探る独立した数学的基礎研究書三監査の定式化への接触先を含む"
+          },
+          {
+            "lang": "en",
+            "text": "Independent foundational mathematical research on conditions of relations, operations, and commensuration, including points of contact for formalizing the Three Audits.",
+            "normalized": "independent foundational mathematical research on conditions of relations operations and commensuration including points of contact for formalizing the three audits",
+            "compact": "independentfoundationalmathematicalresearchonconditionsofrelationsoperationsandcommensurationincludingpointsofcontactforformalizingthethreeaudits"
+          }
+        ],
+        "scope": [
+          {
+            "lang": "und",
+            "text": "formation of relations / geometry and arithmetic / prime formation / law and technique / encoding / commensuration / logical planes / return to nature",
+            "normalized": "formation of relations geometry and arithmetic prime formation law and technique encoding commensuration logical planes return to nature",
+            "compact": "formationofrelationsgeometryandarithmeticprimeformationlawandtechniqueencodingcommensurationlogicalplanesreturntonature"
+          }
+        ]
+      }
+    },
+    {
       "id": "00_overview_readme",
       "id_source": "explicit",
       "path": "00_Overview/README.md",
@@ -877,10 +2109,10 @@
       "status": "README",
       "state": "public",
       "registration_state": "provisional",
-      "scope": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence",
+      "scope": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence / cross-cutting audit methodology and foundational mathematical research",
       "role": {
-        "ja": "公開体系の全体像、概念配置、主張管理、物理対応へ案内するOverview層の入口",
-        "en": "Entry point to the Overview layer for system orientation, concept placement, claim control, and physics correspondence"
+        "ja": "公開体系の全体像、概念配置、主張管理、物理対応、横断的監査方法論と数学的基礎研究へ案内するOverview層の入口",
+        "en": "Entry point to the Overview layer for system orientation, concept placement, claim control, physics correspondence, cross-cutting audit methodology, and foundational mathematical research"
       },
       "language_relation": {
         "language": "ja+en",
@@ -1033,23 +2265,23 @@
         "role": [
           {
             "lang": "ja",
-            "text": "公開体系の全体像、概念配置、主張管理、物理対応へ案内するOverview層の入口",
-            "normalized": "公開体系の全体像 概念配置 主張管理 物理対応へ案内するoverview層の入口",
-            "compact": "公開体系の全体像概念配置主張管理物理対応へ案内するoverview層の入口"
+            "text": "公開体系の全体像、概念配置、主張管理、物理対応、横断的監査方法論と数学的基礎研究へ案内するOverview層の入口",
+            "normalized": "公開体系の全体像 概念配置 主張管理 物理対応 横断的監査方法論と数学的基礎研究へ案内するoverview層の入口",
+            "compact": "公開体系の全体像概念配置主張管理物理対応横断的監査方法論と数学的基礎研究へ案内するoverview層の入口"
           },
           {
             "lang": "en",
-            "text": "Entry point to the Overview layer for system orientation, concept placement, claim control, and physics correspondence",
-            "normalized": "entry point to the overview layer for system orientation concept placement claim control and physics correspondence",
-            "compact": "entrypointtotheoverviewlayerforsystemorientationconceptplacementclaimcontrolandphysicscorrespondence"
+            "text": "Entry point to the Overview layer for system orientation, concept placement, claim control, physics correspondence, cross-cutting audit methodology, and foundational mathematical research",
+            "normalized": "entry point to the overview layer for system orientation concept placement claim control physics correspondence cross cutting audit methodology and foundational mathematical research",
+            "compact": "entrypointtotheoverviewlayerforsystemorientationconceptplacementclaimcontrolphysicscorrespondencecrosscuttingauditmethodologyandfoundationalmathematicalresearch"
           }
         ],
         "scope": [
           {
             "lang": "und",
-            "text": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence",
-            "normalized": "public orientation operational outline concept network system map research dynamics claim control physics correspondence",
-            "compact": "publicorientationoperationaloutlineconceptnetworksystemmapresearchdynamicsclaimcontrolphysicscorrespondence"
+            "text": "public orientation / operational outline / concept network / system map / research dynamics / claim control / physics correspondence / cross-cutting audit methodology and foundational mathematical research",
+            "normalized": "public orientation operational outline concept network system map research dynamics claim control physics correspondence cross cutting audit methodology and foundational mathematical research",
+            "compact": "publicorientationoperationaloutlineconceptnetworksystemmapresearchdynamicsclaimcontrolphysicscorrespondencecrosscuttingauditmethodologyandfoundationalmathematicalresearch"
           }
         ]
       }

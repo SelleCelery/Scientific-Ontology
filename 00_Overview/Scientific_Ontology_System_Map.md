@@ -176,6 +176,10 @@ Glossaryは統治文書の一種でもあるが、公開概念の横断入口と
 - Truth Management：目的、共有、世界形成、Boundary CA。
 - Claim Strength Table：主張強度、公開層、検証責任。
 - Physics Correspondence Policy：物理近接語彙との接触条件と誤読防止。
+- [三監査入門](./三監査入門.ja.md)：知識体系を横断して運用する定性的監査の方法論。
+- [数と自然](./数と自然_関係の発掘史.ja.md)：関係・操作・通約の独立した基礎研究。
+
+後二書はv6への移行期に横断的な公開入口として配置する。定義所有責任や恒久的な分類をこの配置によって変更するものではない。
 
 01の生成・分析の二経路、SO自身の判断履歴を監査する`04_Applications/SO_Reflexive_Philosophical_Research`、形成源と監査工学の研究を扱う`05_Research_Notes/Metaphysical_Approach`、外部表現との接触を扱う`07_Creative_Offshoots`などの責務が変化した場合、Overviewはそれらを定義し直すのではなく、接続と返路を更新する。
 
@@ -592,6 +596,10 @@ Its primary responsibilities are:
 - Truth Management: purpose, sharing, world formation, and Boundary CA.
 - Claim Strength Table: claim strength, publication layer, and validation responsibility.
 - Physics Correspondence Policy: conditions and safeguards for contact with physics-adjacent vocabulary.
+- [Introduction to the Three Audits](./Introduction_to_the_Three_Audits.en.md): qualitative audit methodology for use across knowledge systems.
+- [Number and Nature](./Number_and_Nature.en.md): independent foundational research on relations, operations, and commensuration.
+
+The latter two works are placed here as cross-cutting public entrances during the transition toward v6. This placement does not change definition ownership or establish permanent theoretical classification.
 
 When the responsibilities of the two routes in 01, `04_Applications/SO_Reflexive_Philosophical_Research`, `05_Research_Notes/Metaphysical_Approach`, or `07_Creative_Offshoots` change, Overview documents should update the connections and return paths rather than redefine the local material.
 
