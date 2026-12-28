@@ -260,8 +260,8 @@
         "en": "An editor-selected space for the documents to put forward now."
       },
       "documents": [
-        "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja",
-        "01_sat_truth_between_analysis_and_generation_ja"
+        "00_overview_number_and_nature_ja",
+        "00_overview_introduction_to_the_three_audits_ja"
       ]
     },
     {
@@ -282,11 +282,11 @@
         "en": "A curated sequence of documents for shaping a reading route."
       },
       "documents": [
-        "01_sat_truth_applied_metaphysics_generative_record_ja",
-        "05_research_notes_metaphysical_approach_applied_metaphysics_overview_ja",
+        "01_sat_truth_between_analysis_and_generation_ja",
         "01_sat_truth_applied_metaphysics_commentary_ja",
-        "05_research_notes_metaphysical_approach_modern_science_causality_ja",
-        "05_research_notes_metaphysical_approach_light_aporia_ja",
+        "01_sat_truth_applied_metaphysics_generative_record_ja",
+        "01_sat_truth_correctness_individuality_absence_and_cut_en",
+        "06_visual_materials_euclid_alpha_beta_gamma_navigator_guide_ja",
         "from_communication_to_structural_change_eu_institutions_and_lock_dismantling_costs_ja"
       ]
     },
