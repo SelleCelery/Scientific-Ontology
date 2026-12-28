@@ -26,11 +26,11 @@ release:
   display_version: v5.2.1
   series: v5
   role: foundational_research_and_audit_methodology
-  status: release_candidate
-  publication_date: null
+  status: published
+  publication_date: "2026-12-28"
   planned_publication_date: null
   title: 'Scientific Ontology (SO) / 存在境界論: Public Edition v5.2.1'
-  completion_claim: release_candidate_not_publication_or_repository_audit_completion
+  completion_claim: publication_complete_not_repository_audit_completion
   theme:
     ja: 境界に触れたあと、何を持ち帰り、何を直し、何を未解決として残すか。
     ja_authority: human
@@ -302,9 +302,9 @@ zenodo:
   record_resource_type: "publication-other"
   version_family_doi: "10.5281/zenodo.20665197"
   version_doi:
-    status: "pending" # No version-specific DOI has been supplied for v5.2.1.
-    value: null
-    url: null
+    status: "assigned" # Reserved in Zenodo; actual publication is a separate event.
+    value: "10.5281/zenodo.25707431"
+    url: "https://doi.org/10.5281/zenodo.25707431"
   related_identifiers:
     previous_release_relation: "isNewVersionOf"
     repository_relation: "isSupplementedBy"

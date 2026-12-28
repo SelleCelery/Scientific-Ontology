@@ -4,7 +4,7 @@
     "manifest_sha256": "6b4823c137d73f05517ce1753e2e2831b19c3838b9f63579d7f5f7513bd0ad28",
     "search_config_sha256": "2744701fb444b52f640f581c17c985be4974e8db5e07db809bc6f5813d4aafb1",
     "graph_config_sha256": "e714e8fa7c87f8b108367d0ee280758fb3bd984f4964b9867c2685a47ebeec78",
-    "visibility_profile": "preview",
+    "visibility_profile": "public",
     "glossary_sha256": "56bc12f38209aa3d0999e3fe086a19a188788b181fe50947a5b1373b304396f7",
     "system_map_sha256": "7aaab6cf870858a3439987c4c0277a81d47f4291fdfe1be762718380d10ad4b9",
     "concept_network_sha256": "2211d7bafeb3581ebf999a9bc8f676d787d78ee19f63c89b73afd667e82e74f2"
@@ -26403,7 +26403,7 @@
         {
           "source_type": "markdown",
           "source_path": "CITATION.md",
-          "locator": "L87"
+          "locator": "L76"
         }
       ]
     },

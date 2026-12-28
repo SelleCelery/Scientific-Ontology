@@ -1,18 +1,18 @@
 # Release Notes: Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.1
 
 
-> Status: Release notes / release_candidate
+> Status: Release notes / published
 > Scope: Public release metadata / research transition / repository change log
 > Language: English-first with Japanese release summary
-> Version-specific DOI: Pending
+> Version-specific DOI: 10.5281/zenodo.25707431
 
-Release date: Pending
+Release date: 2026-12-28
 
 ---
 
 ## Citation state
 
-Version-specific DOI: **pending**. Do not reuse the v5.2.0 DOI or the version-family DOI as the v5.2.1 DOI.
+Version-specific DOI: <https://doi.org/10.5281/zenodo.25707431>
 
 Public author: **万土華凜**
 ORCID: <https://orcid.org/0009-0001-5709-2669>
@@ -43,7 +43,7 @@ Scientific Ontology (SO) / 存在境界論 Public Edition v5.2.1 is an interim u
 
 v5.2.1 continues the investigation of correctness from metaphysical and engineering directions. The two new works are not substitutes for each other: Number and Nature supplies independent mathematical research, and the Three Audits offer a way to question how knowledge systems form, use resources, connect and revise their conditions of establishment. They provide return paths for research beyond v5 without establishing the v6 architecture or transferring canonical responsibility. The earlier published edition remains an independent fixed release.
 
-### Included in this release candidate
+### Included in this release
 
 - Add the bilingual Introduction to the Three Audits as qualitative methodology for establishment, resource use and contact between knowledge systems. Distinguish resource suspension from elimination, and retain the research status of alpha re-extraction and gamma quantification.
 - Add Number and Nature — A History of Unearthing Relations, fourth edition, in Japanese and English as independent foundational research on differentiation, relations, operations, law and technique, and commensuration.
@@ -66,7 +66,7 @@ v5.2.0の分析・生成・両者の接触と制度比較を保持し、三監�
 
 新規日英4文書を加えた生成カタログは207文書・日英76組である。既存の定義所有、命題体系αβ計算、探索的γ試作は変更しない。文書登録は主張の承認ではない。Overviewへの配置は横断的な読解入口であり、v6の恒久的な分類や再構成を先取りしない。具体的応用手順・内部執筆法・非公開形成原資料・v6の内部研究構想は今回収録しない。
 
-### 今回の公開候補に含むもの
+### 今回の公開版に含むもの
 
 - 三監査入門を日英で追加し、成立・資源利用・他体系との接触の定性的運用、資源配分の見合わせと排除の区別、αの再抽出とγの計量化に関する研究方向を示す。
 - 数と自然――関係の発掘史第四版を日英で追加し、分化・関係・操作・法と術・通約の独立した基礎研究として置く。
@@ -103,7 +103,7 @@ release_state.yml
     -> commit
 ```
 
-When Zenodo assigns the version-specific DOI, update `release_state.yml` first and rerun the synchronizer. No provisional or inferred DOI is generated.
+The version-specific DOI is assigned in `release_state.yml` and synchronized from that source. Any later DOI change must begin there; no provisional or inferred DOI is generated.
 
 ---
 
